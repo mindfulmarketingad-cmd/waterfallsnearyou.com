@@ -2,6 +2,7 @@
 // "Largest Waterfalls in [State] 2026" posts, one per state.
 import Base from '../../layouts/Base.astro';
 import PageBand from '../../components/PageBand.astro';
+import GearPicks from '../../components/GearPicks.astro';
 import Byline from '../../components/Byline.astro';
 import { getLargestStatePosts, HUB_URL } from '../../lib/largest-state-posts.mjs';
 import { SITE } from '../../config.mjs';
@@ -93,6 +94,9 @@ const schema = [
       <h2 id="visiting-tips">Visiting tips for 2026</h2>
       <p set:html={post.tips} />
 
+    </div>
+    <GearPicks place={post.name} />
+    <div class="prose">
       <h2 id="faq">Frequently asked questions</h2>
       {faqs.map((f) => (
         <>

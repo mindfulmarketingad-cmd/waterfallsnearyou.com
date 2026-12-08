@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Faq from '../../components/Faq.astro';
+import GearPicks from '../../components/GearPicks.astro';
 import PageBand from '../../components/PageBand.astro';
 import Byline from '../../components/Byline.astro';
 import { SITE } from '../../config.mjs';
@@ -282,6 +283,8 @@ const schema = [
       <p>Nothing here is a new survey. Contour-map estimates, especially on the Molokai cliffs and the untrailed North Cascades, can move by tens or hundreds of feet depending on where a compiler puts the top and the bottom. The state ranks prefer the dull, citable number over the exciting uncited one.</p>
       <p>Related reading: <a href="/blog/states-with-the-most-waterfalls">states with the most named waterfalls</a>, <a href="/blog/smallest-waterfalls-in-the-us">the smallest falls with a recorded height</a>, and <a href="/blog/waterfall-safety-tips">waterfall safety</a>. Park-by-park trail and fee notes are on the <a href="/national-parks">national park waterfall guides</a>.</p>
     </div>
+
+    <GearPicks />
 
     <Faq faqs={faqs} heading="Frequently asked questions" id="faq" />
   </article>

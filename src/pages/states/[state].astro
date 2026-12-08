@@ -5,6 +5,7 @@ import { findForState } from '../../lib/find.mjs';
 import PageBand from '../../components/PageBand.astro';
 import StateCard from '../../components/StateCard.astro';
 import Faq from '../../components/Faq.astro';
+import GearPicks from '../../components/GearPicks.astro';
 import { loadData } from '../../lib/core.mjs';
 import { fmtNum, fmtMiles, listJoin, countyUrl } from '../../lib/format.mjs';
 import { stateInsights, stateContent } from '../../lib/insights.mjs';
@@ -315,6 +316,8 @@ const schema = [
       ))}
     </section>
   )}
+
+  <section class="wrap section-sm"><GearPicks place={state.name} /></section>
 
   <section class="wrap section narrow"><Faq faqs={faqs} heading={`${state.name} waterfalls: FAQs`} /></section>
 </Base>

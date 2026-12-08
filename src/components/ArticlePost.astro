@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Faq from './Faq.astro';
+import GearPicks from './GearPicks.astro';
 import SearchForm from './SearchForm.astro';
 import { getPosts } from '../lib/blog.mjs';
 import { imageFor, loadData } from '../lib/core.mjs';
@@ -53,6 +54,7 @@ const schema = [
       )}
       <p class="lead">{post.description}</p>
       <div class="prose" set:html={post.html} />
+      <GearPicks />
       {post.faqs.length > 0 && <div style="margin-top:40px"><Faq faqs={post.faqs} heading="Frequently asked questions" /></div>}
       <div class="panel" style="margin:40px 0">
         <h2>Find Waterfalls Near You</h2>

@@ -1,0 +1,88 @@
+---
+// "Gear for Waterfall Hikes": Amazon affiliate product picks shown once per page,
+// just before the FAQ on high-traffic guides, state pages and waterfall detail pages.
+// Links are Amazon *search* URLs (with our Associates tag) so they never go dead like ASINs can.
+interface Props {
+  /** Optional place name, e.g. "Texas" or "Edge Falls", to fit the heading to the page. */
+  place?: string;
+}
+const { place } = Astro.props;
+
+const TAG = 'mindfulmar026-20';
+const amazon = (keywords: string) =>
+  `https://www.amazon.com/s?k=${encodeURIComponent(keywords).replace(/%20/g, '+')}&tag=${TAG}`;
+
+const picks = [
+  {
+    name: 'Waterproof hiking boots',
+    note: 'Waterfall trails are often wet and muddy, and the rock near the falls is slick. A waterproof boot with a grippy sole keeps your feet dry and steady.',
+    cta: 'See hiking boots',
+    href: amazon('waterproof hiking boots'),
+  },
+  {
+    name: 'Packable rain jacket or windbreaker',
+    note: 'Spray from the falls and sudden showers cool you down fast. A light shell that packs into its own pocket is easy to carry on short hikes.',
+    cta: 'See rain jackets',
+    href: amazon('packable rain jacket'),
+  },
+  {
+    name: 'Hiking daypack',
+    note: 'Carries water, snacks, a rain layer and a first-aid kit, and leaves your hands free for railings and rocky steps.',
+    cta: 'See daypacks',
+    href: amazon('hiking daypack'),
+  },
+  {
+    name: 'Trekking poles',
+    note: 'Extra balance on steep, slippery descents and wet creek crossings, and they take some strain off your knees on the way back up.',
+    cta: 'See trekking poles',
+    href: amazon('trekking poles'),
+  },
+  {
+    name: 'Water filter or filter bottle',
+    note: 'Lets you refill from streams along the trail instead of carrying every liter from the trailhead.',
+    cta: 'See water filters',
+    href: amazon('hiking water filter'),
+  },
+  {
+    name: 'Water shoes',
+    note: 'For wading in creeks and pools at the base of the falls. They drain fast and grip better than bare feet on wet rock.',
+    cta: 'See water shoes',
+    href: amazon('water shoes'),
+  },
+];
+const heading = place ? `Gear for Waterfall Hikes in ${place}` : 'Gear for Waterfall Hikes';
+---
+<aside class="gear-picks" aria-labelledby="gear-picks-h">
+  <div class="gear-picks-head">
+    <span class="eyebrow">Trail-ready kit</span>
+    <h2 id="gear-picks-h">{heading}</h2>
+    <p>A few things that make waterfall trails more comfortable, especially where the path is wet, muddy or slippery near the falls.</p>
+  </div>
+  <ul class="gear-picks-grid">
+    {picks.map((p) => (
+      <li class="gear-pick">
+        <h3>{p.name}</h3>
+        <p>{p.note}</p>
+        <a class="btn btn-green gear-pick-btn" href={p.href} rel="sponsored nofollow noopener" target="_blank">{p.cta} on Amazon</a>
+      </li>
+    ))}
+  </ul>
+  <p class="gear-picks-note">As an Amazon Associate we earn from qualifying purchases.</p>
+</aside>
+
+<style>
+  .gear-picks { background: var(--mist); border: 1px solid var(--line, #d9e2dd); border-radius: 14px; padding: 24px 26px; margin: 36px 0; }
+  .gear-picks-head h2 { margin: 4px 0 8px; font-size: 1.5rem; }
+  .gear-picks-head p { margin: 0 0 18px; color: var(--slate); }
+  .gear-picks-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .gear-pick { background: #fff; border: 1px solid var(--line, #d9e2dd); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .gear-pick h3 { margin: 0; font-size: 1.05rem; }
+  .gear-pick p { margin: 0; font-size: 0.93rem; color: var(--slate); flex: 1; }
+  .gear-pick-btn { align-self: flex-start; padding: 8px 14px; font-size: 0.88rem; margin-top: 4px; }
+  .gear-picks .gear-picks-note { margin: 14px 0 0; font-size: 0.8rem; color: var(--slate-soft); }
+  @media (max-width: 860px) { .gear-picks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) {
+    .gear-picks { padding: 20px 16px; }
+    .gear-picks-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

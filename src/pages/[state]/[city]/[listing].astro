@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import Icon from '../../../components/Icon.astro';
 import Faq from '../../../components/Faq.astro';
+import GearPicks from '../../../components/GearPicks.astro';
 import ListingCard from '../../../components/ListingCard.astro';
 import Photo from '../../../components/Photo.astro';
 import Weather from '../../../components/Weather.astro';
@@ -281,6 +282,8 @@ const maxScore = os?.reviewsPerScore ? Math.max(...Object.values(os.reviewsPerSc
           )}
         </div>
       )}
+
+      <GearPicks place={l.name} />
 
       <div style="margin-top:36px"><Faq faqs={faqs} /></div>
     </article>

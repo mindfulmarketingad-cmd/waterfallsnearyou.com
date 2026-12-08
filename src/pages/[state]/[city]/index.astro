@@ -5,6 +5,7 @@ import Listicle from '../../../components/Listicle.astro';
 import TripCta from '../../../components/TripCta.astro';
 import FilterChips from '../../../components/FilterChips.astro';
 import Faq from '../../../components/Faq.astro';
+import GearPicks from '../../../components/GearPicks.astro';
 import { loadData, imageFor } from '../../../lib/core.mjs';
 import { fmtMiles, listJoin } from '../../../lib/format.mjs';
 import { cityInsights, vary } from '../../../lib/insights.mjs';
@@ -165,6 +166,8 @@ const schema = [
       </ul>
     </section>
   )}
+
+  <section class="wrap section-sm"><GearPicks place={`${city.name}, ${state.name}`} /></section>
 
   <section class="wrap section narrow">
     <Faq faqs={faqs} heading={`Waterfalls Near ${city.name}: FAQs`} />
