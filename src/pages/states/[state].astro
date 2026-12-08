@@ -23,6 +23,7 @@ import { bookBySlug } from '../../lib/map-books.mjs';
 import { cityHref, listingHref, publishedCity, publishedListing } from '../../lib/publish.mjs';
 import { parksForState } from '../../lib/parks.mjs';
 import { getHowMany } from '../../lib/how-many.mjs';
+import { getLargestStatePosts } from '../../lib/largest-state-posts.mjs';
 import { stateRelated } from '../../lib/state-links.mjs';
 
 export function getStaticPaths() {
@@ -67,6 +68,7 @@ const tagLines = Object.entries(ins.tagCounts).filter(([, ls]) => ls.length).map
 const lead = ins.mostReviewed[0];
 const stateParks = parksForState(state.slug);
 const howMany = getHowMany(state.slug);
+const largestPost = getLargestStatePosts().find((p) => p.slug === state.slug);
 const countStudy = '/blog/states-with-the-most-waterfalls';
 const mapBook = bookBySlug(state.slug);
 const related = stateRelated(state, { skip: new Set(guides.concat(aboutState, generalGuides).map((g) => g.url)) });
@@ -208,6 +210,7 @@ const schema = [
     <ul class="guide-list">
       {pillar && !aboutState.includes(pillar) && <li><a href={pillar.url}>{pillar.title}</a></li>}
       {howMany && <li><a href={howMany.url}>How many waterfalls are in {state.name}?</a></li>}
+      {largestPost && <li><a href={largestPost.url}>{largestPost.title}</a></li>}
       {!howMany && <li><a href={countStudy}>Which state has the most waterfalls?</a></li>}
       {guides.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
       {aboutState.map((p) => <li><a href={p.url}>{p.title}</a></li>)}

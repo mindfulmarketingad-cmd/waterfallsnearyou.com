@@ -15,6 +15,7 @@ import { parkRecords } from './park-copy.mjs';
 import { howManyPaths } from './falls-census.mjs';
 import { publishedFoliagePaths } from '../content/foliage/index.mjs';
 import { fishPages } from './fish.mjs';
+import { largestStatePostPaths } from './largest-state-posts.mjs';
 // Read hub slugs directly (cityhubs.mjs imports this module).
 const hubUrls = () => JSON.parse(readFileSync(path.join(process.cwd(), 'data/city-hubs.json'), 'utf8')).map((h) => `/waterfalls-near/${h.slug}`);
 
@@ -36,6 +37,7 @@ export function indexableUrls() {
   set = new Set([
     ...staticPagePaths().filter((p) => !NOINDEX_STATIC.has(p)),
     ...getPosts().map((p) => p.url),
+    ...largestStatePostPaths(),
     getSmallest().url,
     getRoadside().url,
     '/find',

@@ -1,0 +1,4464 @@
+[
+ {
+  "slug": "alabama",
+  "name": "Alabama",
+  "intro": [
+   "Alabama’s tallest drops sit on the Cumberland Plateau in the northeast corner of the state, where creeks leave the plateau rim and fall into sandstone gorges and pits. This ranking uses the World Waterfall Database’s totals for named falls. Where the USGS gazetteer record behind our directory gives a different figure, both numbers are shown."
+  ],
+  "falls": [
+   {
+    "name": "Neversink Falls",
+    "feet": 162,
+    "place": "Kyles, Jackson County",
+    "desc": "A small spring-fed stream that drops into Neversink Pit, one of the deep pits of northeast Alabama. The World Waterfall Database lists it as unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Neversink-Falls-10058"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Thompson Falls",
+    "feet": 150,
+    "place": "Diamond, Marshall County",
+    "desc": "A stepped fall that loses about 150 feet over a run of roughly 600 feet. Lidar suggests at least four tiers, starting with a 20-foot drop and ending in a nearly vertical lower fall.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Thompson-Falls-10085"
+    ],
+    "approx": false,
+    "dir": "/states/alabama#wf-alabama--arab--thompson-falls",
+    "access": null
+   },
+   {
+    "name": "Grace’s High Falls",
+    "feet": 135,
+    "place": "Lickskillet, DeKalb County",
+    "desc": "A DeKalb County fall the database marks as confirmed by its own standards, though it has no written description yet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Graces-High-Falls-10022"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Griffin Falls",
+    "feet": 115,
+    "place": "Crossville, DeKalb County",
+    "desc": "A DeKalb County fall near Crossville, listed as unconfirmed in the World Waterfall Database.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Griffin-Falls-10028"
+    ],
+    "approx": false,
+    "dir": "/alabama/crossville/griffin-falls",
+    "access": null
+   },
+   {
+    "name": "De Soto Falls",
+    "feet": 104,
+    "place": "DeSoto Falls Park, DeKalb County",
+    "desc": "The popular park waterfall on the West Fork of the Little River. The USGS gazetteer gives 104 feet, while the World Waterfall Database measures about 88 feet from lidar and thinks the 104-foot figure includes a dam above the falls.",
+    "src": [
+     "USGS GNIS 150191",
+     "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/150191"
+    ],
+    "approx": false,
+    "dir": "/alabama/fort-payne/de-soto-falls",
+    "access": null
+   },
+   {
+    "name": "Piney Branch Falls",
+    "feet": 100,
+    "place": "Grant, Marshall County",
+    "desc": "A Marshall County fall on private property. The database says the landowner may allow visits if asked.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Piney-Branch-Falls-10064"
+    ],
+    "approx": false,
+    "dir": "/states/alabama#wf-alabama--new-hope--piney-branch-falls",
+    "access": "Private property"
+   },
+   {
+    "name": "Yellow Creek Falls",
+    "feet": 95,
+    "place": "Hopewell, Cherokee County",
+    "desc": "A confirmed entry in the World Waterfall Database in Cherokee County, with no written description yet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Yellow-Creek-Falls-10106"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Noccalula Falls",
+    "feet": 90,
+    "place": "Noccalula Falls Park, Gadsden",
+    "desc": "Gadsden’s city-park waterfall and the most reviewed Alabama fall in our directory. The USGS gazetteer says 90 feet; the database’s lidar figure is 79 feet.",
+    "src": [
+     "USGS GNIS 158172",
+     "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/158172"
+    ],
+    "approx": false,
+    "dir": "/alabama/gadsden/noccalula-falls",
+    "access": null
+   }
+  ],
+  "tips": "Northeast Alabama’s plateau falls run hardest after winter and spring rain, so a March or April trip gives the best odds of full flow. De Soto Falls and Noccalula Falls are the easy, developed picks for 2026. The taller plateau falls above them are less documented, and some, like Piney Branch Falls, are on private land, so check access before you go.",
+  "extra": [
+   "Left out of the ranking: King’s Shower, a 396-foot drop inside Tumbling Rock Cave in Jackson County. It is an underground fall that needs caving skills, so it is not comparable to the surface falls above."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "alaska",
+  "name": "Alaska",
+  "intro": [
+   "Alaska has some of the tallest waterfalls in the country, but most of them pour off glaciers and sea cliffs that you can only reach by boat or plane. The heights below are World Waterfall Database totals. Several are estimates from topographic data, and the database itself gives ranges for the top two."
+  ],
+  "falls": [
+   {
+    "name": "Thunder Falls",
+    "feet": 2000,
+    "place": "Above LeConte Bay, near Petersburg",
+    "desc": "Fed by a lake at the toe of the Summit Glacier on a ridge above LeConte Bay. The database says topographic data suggests at least 1,800 feet and possibly 2,400, and it lists the entry as confirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Thunder-Falls-13692"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Pitchfork Falls",
+    "feet": 1900,
+    "place": "Near Skagway",
+    "desc": "On the outlet stream of Goat Lake, about 6 miles north of Skagway across the valley from the Klondike Highway. Many references say nearly 2,100 feet; the database’s figure is 1,900.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Pitchfork-Falls-13"
+    ],
+    "approx": false,
+    "dir": "/states/alaska#wf-alaska--haines--pitchfork-falls",
+    "access": null
+   },
+   {
+    "name": "Roaring Glacier Falls",
+    "feet": 1100,
+    "place": "Harriman Fiord, near Whittier",
+    "desc": "Pours down the north side of Harriman Fiord near the Harriman Glacier. Getting there takes a boat or a small plane.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Roaring-Glacier-Falls-12473"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Big Goat Lake Falls",
+    "feet": 800,
+    "place": "Misty Fiords National Monument",
+    "desc": "Veils out of Big Goat Lake deep in Misty Fiords. The database says the only way to see it is from the air.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Big-Goat-Lake-Falls-472"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Kvasnikoff Falls",
+    "feet": 700,
+    "place": "Kenai Fjords National Park",
+    "desc": "A nearly vertical fall in the southwest corner of the park. Some sources put it closer to 900 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Kvasnikoff-Falls-154"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Serenity Falls",
+    "feet": 700,
+    "place": "Chugach State Park, near Anchorage",
+    "desc": "A tall, low-volume fall near the end of the Eklutna Lake Road, made up of at least seven tiers. Topographic data suggests it may be taller than 700 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Serenity-Falls-433"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Sockeye Falls",
+    "feet": 700,
+    "place": "Taku River valley, near Juneau",
+    "desc": "A big fall on Sockeye Creek as it drops to the Taku River. It is under 25 miles from Juneau but remote, so it is mostly seen from aircraft.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Sockeye-Falls-12533"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Bridal Veil Falls",
+    "feet": 600,
+    "place": "Keystone Canyon, near Valdez",
+    "desc": "Stair-steps down the canyon wall just east of Valdez and is easy to see from the Richardson Highway (Highway 4).",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bridal-Veil-Falls-12416"
+    ],
+    "approx": false,
+    "dir": "/alaska/valdez/bridal-veil-falls",
+    "access": null
+   }
+  ],
+  "tips": "Most of these falls are fed by glaciers, so they peak with summer melt and fade after the first hard freeze. For a 2026 trip without a boat or plane, Keystone Canyon near Valdez is the practical choice: Bridal Veil Falls and Horsetail Falls are both visible from the road. If you want to see the fiord falls, look for flightseeing or boat tours out of Juneau, Petersburg or Whittier, and book early for the June to August season.",
+  "extra": [
+   "Also in the directory: <a href=\"/alaska/juneau/nugget-falls\">Nugget Falls</a> beside the Mendenhall Glacier near Juneau, the most reviewed Alaska fall we list. The World Waterfall Database lists it at 375 feet."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "arizona",
+  "name": "Arizona",
+  "intro": [
+   "Arizona’s tallest waterfalls are in the Grand Canyon and in the mountain ranges of the central and southeastern parts of the state. Many are seasonal and only run during snowmelt or after storms. Heights are World Waterfall Database totals unless noted."
+  ],
+  "falls": [
+   {
+    "name": "Cheyava Falls",
+    "feet": 800,
+    "place": "Grand Canyon National Park",
+    "desc": "The tallest Arizona fall in the database, on the North Rim side of the Grand Canyon. It flows mainly with snowmelt.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cheyava-Falls-187"
+    ],
+    "approx": false,
+    "dir": "/arizona/grand-canyon-village#wf-arizona--grand-canyon-village--cheyava-falls",
+    "access": null
+   },
+   {
+    "name": "Angel Falls",
+    "feet": 600,
+    "place": "Coconino County",
+    "desc": "Listed at 600 feet by the database, which marks it unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Angel-Falls-443"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Encinoso Falls",
+    "feet": 400,
+    "place": "Oak Creek Canyon, north of Sedona",
+    "desc": "An ephemeral fall into Oak Creek Canyon. Topographic data suggests about 400 feet, though some reports say up to 800.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Encinoso-Falls-14194"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Carr Falls",
+    "feet": 370,
+    "place": "Arizona",
+    "desc": "A seasonal or ephemeral fall that runs only during and right after wet weather. The height is from lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Carr-Falls-350"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Winn Falls",
+    "feet": 365,
+    "place": "Chiricahua Wilderness",
+    "desc": "A remote fall in the Chiricahua Mountains of southeast Arizona, about 365 feet by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Winn-Falls-602"
+    ],
+    "approx": true,
+    "dir": "/states/arizona#wf-arizona--pirtleville--winn-falls",
+    "access": null
+   },
+   {
+    "name": "Deadman Falls",
+    "feet": 345,
+    "place": "Mazatzal Wilderness",
+    "desc": "Falls side by side with Sandy Saddle Falls for about 250 feet; the streams then join and drop another 100 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Deadman-Falls-14188"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Seven Cataracts",
+    "feet": 330,
+    "place": "Bear Creek, Pima County",
+    "desc": "A name that probably covers several groups of seasonal falls in upper Bear Creek. The database notes the whole series loses about 800 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Seven-Cataracts-466"
+    ],
+    "approx": false,
+    "dir": "/arizona/tanque-verde#wf-arizona--tanque-verde--seven-cataracts",
+    "access": null
+   },
+   {
+    "name": "Havasu Falls",
+    "feet": 170,
+    "place": "Havasu Canyon, Grand Canyon",
+    "desc": "The famous blue-green fall on Havasupai land. The USGS gazetteer says it is 170 feet high and 500 feet broad.",
+    "src": [
+     "USGS GNIS 44804",
+     "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/44804"
+    ],
+    "approx": false,
+    "dir": "/arizona/grand-canyon-village/havasu-falls",
+    "access": null
+   }
+  ],
+  "tips": "Timing matters more in Arizona than in most states. The snowmelt-fed Grand Canyon falls like Cheyava run in spring, while desert and canyon falls can come alive after summer monsoon storms in July and August. Havasu Falls requires a Havasupai Tribe permit, which sells out, so plan well ahead for 2026. Carry more water than you think you need, and avoid slot canyons when rain is forecast.",
+  "extra": [
+   "Also in the directory: <a href=\"/arizona/flagstaff/grand-falls\">Grand Falls</a> on the Little Colorado River near Flagstaff, a wide, muddy fall that depends on snowmelt and storms."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "arkansas",
+  "name": "Arkansas",
+  "intro": [
+   "The Ozark Mountains of northern Arkansas hold the state’s tallest waterfalls, including Hemmed-in Hollow, which the National Park Service calls the highest waterfall between the Rockies and the Appalachians. Heights are World Waterfall Database totals."
+  ],
+  "falls": [
+   {
+    "name": "Officer Hollow Falls",
+    "feet": 255,
+    "place": "Ozark National Forest",
+    "desc": "A nearly continuous series of falls and cascades in at least seven steps. The largest single drop is a freefall of about 55 feet. Listed as unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Officer-Hollow-Falls-16633"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Hemmed-in Hollow Falls",
+    "feet": 209,
+    "place": "Ponca Wilderness, Buffalo National River",
+    "desc": "A sheer 209-foot leap in a hollow off the Buffalo River. The database says it is commonly called the tallest between the Rockies and Appalachians, and notes there may be taller Arkansas falls.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Hemmed-In-Hollow-Falls-16526"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Roark Bluff Pouroff",
+    "feet": 155,
+    "place": "Ozark National Forest",
+    "desc": "A highly ephemeral fall that needs long, heavy rain to flow. About 155 feet by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Roark-Bluff-Pouroff-16669"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Diamond Falls",
+    "feet": 148,
+    "place": "Ozark National Forest",
+    "desc": "Said to be the second-tallest fall in Arkansas. The guidebook writer Tim Ernst cites 148 feet, and lidar largely agrees.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Diamond-Falls-16454"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Armadillo Falls",
+    "feet": 125,
+    "place": "Lost Valley, Buffalo National River",
+    "desc": "A four-step fall of about 125 feet in Lost Valley, with drops of roughly 50, 20, 10 and 15 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Armadillo-Falls-16357"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Steel Creek Falls",
+    "feet": 125,
+    "place": "Ozark National Forest",
+    "desc": "A highly ephemeral fall near Steel Creek on the Buffalo River that likely runs only during or just after long, heavy rain.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Steel-Creek-Falls-16722"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Mount Magazine Cascade",
+    "feet": 120,
+    "place": "Mount Magazine State Park",
+    "desc": "On Arkansas’s highest mountain. Lidar suggests at least 120 feet and possibly as much as 160.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Mount-Magazine-Cascade-16619"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "The Ozark falls are rain-driven. Late winter and spring, and the days after a soaking storm, are when Hemmed-in Hollow and its neighbors are at their best; in a dry late summer many shrink to a trickle. The Hemmed-in Hollow trails are steep and rocky, so wear real hiking shoes and start early in 2026. Check the Buffalo National River park alerts for trail closures before you go.",
+  "extra": [
+   "Also in the directory: <a href=\"/arkansas/marshall/falling-water-falls\">Falling Water Falls</a> and <a href=\"/arkansas/jasper/eden-falls\">Eden Falls</a> in the Buffalo National River area, two of the most reviewed Arkansas falls."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "california",
+  "name": "California",
+  "intro": [
+   "California has the tallest waterfalls that a federal agency publishes heights for, and they are almost all in Yosemite National Park. The National Park Service lists Yosemite Falls at 2,425 feet. The figures below are the park’s where it publishes one, and World Waterfall Database totals otherwise."
+  ],
+  "falls": [
+   {
+    "name": "Yosemite Falls",
+    "feet": 2425,
+    "place": "Yosemite National Park",
+    "desc": "Three sections: Upper Yosemite Fall at 1,430 feet, the middle cascades at 675 feet, and Lower Yosemite Fall at 320 feet. The park says it flows about November through July and peaks in May.",
+    "src": [
+     "NPS: Yosemite waterfalls",
+     "https://www.nps.gov/yose/planyourvisit/waterfalls.htm"
+    ],
+    "approx": false,
+    "dir": "/california/yosemite-valley/yosemite-falls",
+    "access": null
+   },
+   {
+    "name": "Sentinel Fall",
+    "feet": 2070,
+    "place": "Yosemite National Park",
+    "desc": "The tallest fall on the south side of Yosemite Valley. The park’s waterfall guide lists it at about 2,000 feet and says it usually flows from about March through June; the World Waterfall Database gives 2,070.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Sentinel-Fall-24"
+    ],
+    "approx": false,
+    "dir": "/california/yosemite-valley#wf-california--yosemite-valley--sentinel-fall",
+    "access": null
+   },
+   {
+    "name": "East Snow Mountain Falls",
+    "feet": 2000,
+    "place": "Royal Gorge, Tahoe National Forest",
+    "desc": "A seasonal, multi-step series of falls and cascades off the east side of East Snow Mountain in the American River’s Royal Gorge. Listed as unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/East-Snow-Mountain-Falls-7078"
+    ],
+    "approx": true,
+    "dir": "/states/california#wf-california--truckee--east-snow-mountain-falls",
+    "access": null
+   },
+   {
+    "name": "Ribbon Fall",
+    "feet": 1612,
+    "place": "Yosemite National Park",
+    "desc": "A single sheer drop of 1,612 feet beside El Capitan, which the database calls the tallest uninterrupted waterfall in the United States.",
+    "src": [
+     "NPS: Yosemite natural resource statistics",
+     "https://www.nps.gov/yose/learn/nature/natural-resource-statistics.htm"
+    ],
+    "approx": false,
+    "dir": "/california/yosemite-valley#wf-california--yosemite-valley--ribbon-fall",
+    "access": null
+   },
+   {
+    "name": "Widow’s Tears",
+    "feet": 1550,
+    "place": "Yosemite National Park",
+    "desc": "An ephemeral fall just east of Silver Strand Falls on the south wall of Yosemite Valley, draining a small basin west of Crocker Point.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Widows-Tears-46"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Staircase Falls",
+    "feet": 1425,
+    "place": "Yosemite National Park",
+    "desc": "An ephemeral fall on Gossamer Creek as it comes down from Glacier Point.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Staircase-Falls-65"
+    ],
+    "approx": false,
+    "dir": "/california/yosemite-valley#wf-california--yosemite-valley--staircase-falls",
+    "access": null
+   },
+   {
+    "name": "Stevenson Creek Falls",
+    "feet": 1345,
+    "place": "Sierra National Forest",
+    "desc": "A large Sierra fall with at least nine tiers by lidar, south of Yosemite.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Stevenson-Creek-Falls-7204"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Wapama Falls",
+    "feet": 1300,
+    "place": "Hetch Hetchy, Yosemite National Park",
+    "desc": "The powerful fall on Falls Creek in Hetch Hetchy, sometimes called the Yosemite Falls of Hetch Hetchy.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Wapama-Falls-35"
+    ],
+    "approx": false,
+    "dir": "/california/yosemite-valley/wapama-falls",
+    "access": null
+   },
+   {
+    "name": "Horsetail Fall",
+    "feet": 1000,
+    "place": "Yosemite National Park",
+    "desc": "The ephemeral fall on the east face of El Capitan that glows orange at sunset in February when conditions line up.",
+    "src": [
+     "NPS: Yosemite natural resource statistics",
+     "https://www.nps.gov/yose/learn/nature/natural-resource-statistics.htm"
+    ],
+    "approx": false,
+    "dir": "/california/yosemite-valley/horsetail-fall",
+    "access": null
+   }
+  ],
+  "tips": "For Yosemite’s big falls, plan for April to June 2026, when snowmelt peaks. By late summer many of the seasonal falls, including Horsetail and Sentinel, are dry. Yosemite sometimes requires reservations to drive in at peak times, so check the park’s current rules before you go. The Mist Trail and other valley trails get crowded on spring weekends; a weekday morning is calmer.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "colorado",
+  "name": "Colorado",
+  "intro": [
+   "Colorado’s tallest waterfalls are remote cascades in the San Juan, Weminuche and Sawatch backcountry, and none of them has a USGS or agency height in our directory. The World Waterfall Database ranks them from lidar, and most of its top Colorado entries are marked unconfirmed. Treat the order as a best estimate."
+  ],
+  "falls": [
+   {
+    "name": "Falls Creek Falls",
+    "feet": 820,
+    "place": "Weminuche Wilderness",
+    "desc": "On Falls Creek in the Weminuche, in two large horsetail falls. The database says it may be the tallest significant waterfall in Colorado.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Falls-Creek-Falls-8324"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "West Fork Chama Falls",
+    "feet": 570,
+    "place": "Rio Grande National Forest",
+    "desc": "The small West Fork of the Chama River veils and cascades about 570 feet from a tiny basin. The database says it may share the title of tallest in the state.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/West-Fork-Chama-Falls-8239"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Mount Jackson Cascades",
+    "feet": 565,
+    "place": "White River National Forest",
+    "desc": "A series of falls and cascades with a cumulative drop of about 565 feet by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Mount-Jackson-Cascades-8492"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Kendall Gulch Falls",
+    "feet": 535,
+    "place": "San Juan County",
+    "desc": "A series of falls and cascades in at least five steps, about 535 feet by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Kendall-Gulch-Falls-8507"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Ben Good Falls",
+    "feet": 530,
+    "place": "Garfield County",
+    "desc": "Likely a seasonal fall in a side canyon of the Parachute Creek canyon complex, in five steps.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Ben-Good-Falls-8180"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Geneva Falls",
+    "feet": 500,
+    "place": "Maroon Bells-Snowmass Wilderness",
+    "desc": "Geneva Creek drops about 500 feet in plunges and cascades to join the North Fork of the Crystal River.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Geneva-Falls-8411"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Chama Falls",
+    "feet": 490,
+    "place": "South San Juan Wilderness",
+    "desc": "The most significant of the many falls in the Chama Basin of the southern San Juans. This is a separate fall from West Fork Chama Falls.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Chama-Falls-8236"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Colorado’s high-country falls are snowmelt falls. Late May through early July is the usual window, and high trails can hold snow into June. In 2026, check trailhead road openings and afternoon thunderstorm forecasts, since storms build quickly above treeline. For an easy, well-known alternative, <a href=\"/colorado/telluride/bridal-veil-falls\">Bridal Veil Falls near Telluride</a> and <a href=\"/colorado/steamboat-springs/fish-creek-falls\">Fish Creek Falls at Steamboat Springs</a> are both in our directory.",
+  "extra": [
+   "Our <a href=\"/blog/largest-waterfalls-in-the-us-by-state\">national by-state guide</a> lists no sourced Colorado height, because none of the USGS records or agency pages we checked state one. The World Waterfall Database figures here fill that gap but are mostly lidar estimates."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "connecticut",
+  "name": "Connecticut",
+  "intro": [
+   "Connecticut’s tallest waterfall is Kent Falls in the northwest hills. The World Waterfall Database measures it at 209 feet, well under the 250 feet often claimed. The list below uses the database’s totals for named falls."
+  ],
+  "falls": [
+   {
+    "name": "Kent Falls",
+    "feet": 209,
+    "place": "Kent Falls State Park, Litchfield County",
+    "desc": "A long cascade down a wooded slope. Often claimed to drop 250 feet, but lidar-derived topography puts it at 209.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Kent-Falls-10614"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Enders Falls",
+    "feet": 121,
+    "place": "Enders State Forest, Granby",
+    "desc": "At least six distinct falls along Enders Brook, totaling just over 120 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Enders-Falls-10581"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Twin Falls",
+    "feet": 80,
+    "place": "Connecticut",
+    "desc": "Listed at 80 feet by the database, which marks it unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Twin-Falls-48770"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Falls Brook Falls",
+    "feet": 75,
+    "place": "Tunxis State Forest",
+    "desc": "About 75 feet in total, with main steps of about 20 and 40 feet separated by about 140 feet of stream.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Falls-Brook-Falls-10589"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Nonnewaug Falls",
+    "feet": 62,
+    "place": "Woodbury, Litchfield County",
+    "desc": "Three tiers totaling about 60 feet; the upper tier is the largest at about 23 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Nonnewaug-Falls-10630"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Great Falls",
+    "feet": 50,
+    "place": "Great Falls Park, Canaan",
+    "desc": "The Housatonic River drops over ledges in Great Falls Park. The database lists 50 feet and marks it confirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Great-Falls-10597"
+    ],
+    "approx": false,
+    "dir": "/connecticut/canaan/great-falls",
+    "access": null
+   },
+   {
+    "name": "Buttermilk Falls",
+    "feet": 46,
+    "place": "Plymouth, Litchfield County",
+    "desc": "A Litchfield County fall the database lists at 46 feet and marks confirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Buttermilk-Falls-10555"
+    ],
+    "approx": false,
+    "dir": "/connecticut/terryville/buttermilk-falls",
+    "access": null
+   }
+  ],
+  "tips": "Spring snowmelt and April showers give Connecticut’s falls their fullest flow, and fall color in the Litchfield Hills is a second good window. Kent Falls and Enders are state-managed and easy to reach. In 2026, check state park parking notices before a fall-foliage weekend, when lots fill early.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "delaware",
+  "name": "Delaware",
+  "intro": [
+   "Delaware has no waterfall of real size. The state is almost all coastal plain, and the World Waterfall Database lists only one Delaware entry, Rockland Falls near Wilmington, which it marks as disqualified with a drop of 5 feet. Our own USGS extract has no named waterfall in Delaware at all."
+  ],
+  "falls": [],
+  "tips": "If you want a real waterfall day trip from Delaware, look across the state line. The Brandywine has falls upstream in Pennsylvania, and the Great Falls of the Potomac are in Maryland and Virginia near Washington. See our <a href=\"/blog/largest-waterfalls-in-pennsylvania\">Pennsylvania</a> and <a href=\"/blog/largest-waterfalls-in-maryland\">Maryland</a> guides.",
+  "extra": [
+   "What the database lists: Rockland Falls, Wilmington, New Castle County, 5 feet, status “Disqualified,” meaning the database judges it too small to count as a waterfall."
+  ],
+  "thin": true
+ },
+ {
+  "slug": "florida",
+  "name": "Florida",
+  "intro": [
+   "Florida is flat, and it has only a handful of named waterfalls. The one that stands out is Falling Water, a spring that drops into a sinkhole in the Panhandle. The World Waterfall Database lists it at 67 feet and calls it the tallest waterfall in the state."
+  ],
+  "falls": [
+   {
+    "name": "Falling Water",
+    "feet": 67,
+    "place": "Falling Waters State Park, Washington County",
+    "desc": "Falling Water Spring plunges 67 feet into a sinkhole with no above-ground outlet. It is in Falling Waters State Park near Chipley.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Falling-Water-7324"
+    ],
+    "approx": false,
+    "dir": "/florida/chipley/falling-water",
+    "access": null
+   },
+   {
+    "name": "Falling Creek Falls",
+    "feet": 6,
+    "place": "Falling Creek Falls Park, Columbia County",
+    "desc": "Falling Creek drops about 5 to 6 feet over a shelf of layered bedrock. The database calls it Florida’s only natural waterfall that does not end in a sinkhole.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Falling-Creek-Falls-7323"
+    ],
+    "approx": false,
+    "dir": "/florida/five-points/falling-creek-falls",
+    "access": null
+   }
+  ],
+  "tips": "Falling Water is spring-fed, so it flows year-round, though the volume changes with rainfall. For 2026, the cooler months from November to March are the most comfortable for walking the park’s trails, and summer afternoon storms are common. Bring insect repellent in warm weather.",
+  "extra": [],
+  "thin": true
+ },
+ {
+  "slug": "georgia",
+  "name": "Georgia",
+  "intro": [
+   "Georgia’s best-known tall waterfall is Amicalola Falls. Georgia State Parks says it drops 729 feet and calls it the tallest cascading waterfall in the Southeast. The World Waterfall Database measures the same fall at about 360 feet from lidar, which shows how much “largest” depends on where you start and stop measuring. Below, Amicalola is listed with the state park figure, and the rest use the database."
+  ],
+  "falls": [
+   {
+    "name": "Amicalola Falls",
+    "feet": 729,
+    "place": "Amicalola Falls State Park, Dawson County",
+    "desc": "A long stair of cascades from a small lake. Georgia State Parks gives 729 feet. The World Waterfall Database lists about 360 feet and notes the 729-foot figure is the usual citation.",
+    "src": [
+     "Georgia State Parks: Hiking",
+     "https://gastateparks.org/Hiking"
+    ],
+    "approx": false,
+    "dir": "/georgia/dawsonville/amicalola-falls",
+    "access": null
+   },
+   {
+    "name": "Rice Cabin Falls",
+    "feet": 370,
+    "place": "Near Helen, White County",
+    "desc": "About 370 feet by lidar. The database says it may rival Amicalola, but its stream is small and may stop flowing.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Rice-Cabin-Falls-26909"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Caledonia Cascade",
+    "feet": 330,
+    "place": "Tallulah Gorge, Rabun County",
+    "desc": "A low-volume, probably ephemeral fall into Tallulah Gorge. Claimed at 600 feet; lidar puts it at about 330.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Caledonia-Cascade-447"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Chinquapin Branch Falls",
+    "feet": 320,
+    "place": "White County",
+    "desc": "A series of cascades totaling about 320 feet over a run of about 620 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Chinquapin-Branch-Falls-26835"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Estatoah Falls",
+    "feet": 295,
+    "place": "Rabun County",
+    "desc": "Just under 300 feet, with a main tier of about 185 feet followed by sliding cascades. On private property.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Estatoah-Falls-20305"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": "Private property"
+   },
+   {
+    "name": "Flat Branch Falls",
+    "feet": 280,
+    "place": "Chattahoochee National Forest",
+    "desc": "Essentially one continuous horsetail of about 280 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Flat-Branch-Falls-20268"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "West Rim Falls",
+    "feet": 280,
+    "place": "Cloudland Canyon State Park",
+    "desc": "A wet-weather fall with three free-falling sections and steep cascades between them.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/West-Rim-Falls-27001"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Anna Ruby Falls",
+    "feet": 235,
+    "place": "Near Helen, White County",
+    "desc": "Two side-by-side falls on York and Curtis creeks in the Chattahoochee National Forest.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Anna-Ruby-Falls-20227"
+    ],
+    "approx": false,
+    "dir": "/georgia/cleveland/anna-ruby-falls",
+    "access": null
+   }
+  ],
+  "tips": "North Georgia’s falls are best in spring and after rain, and again in October and November when the hardwoods turn. Amicalola and Anna Ruby have developed trails and viewing platforms, which makes them good picks for a 2026 family trip. Some of the taller falls on this list are on private land, including Estatoah Falls, so do not assume access.",
+  "extra": [
+   "Left out of the ranking: Fantastic Pit Falls, a 586-foot underground fall in Ellison’s Cave in Walker County, which the database calls the tallest documented underground waterfall in North America. It needs technical caving."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "hawaii",
+  "name": "Hawaii",
+  "intro": [
+   "Hawaii’s sea cliffs on Molokai and the Big Island carry some of the tallest waterfalls in the world, but they are thin, rain-fed streams that often run only in wet weather, and there is no trail to most of them. The World Waterfall Database currently lists Hāloku Falls at 2,910 feet and Oloʻupena Falls at 2,880. An older 2008 version of the database put Oloʻupena first at 2,953 feet, the figure our national guide discusses."
+  ],
+  "falls": [
+   {
+    "name": "Hāloku Falls",
+    "feet": 2910,
+    "place": "North shore sea cliffs, Molokai",
+    "desc": "One of the named, low-volume, mostly wet-weather falls on the tall sea cliffs of Molokai’s north shore. Listed as unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Haloku-Falls-624"
+    ],
+    "approx": false,
+    "dir": "/states/hawaii#wf-hawaii--waialua--haloku-falls",
+    "access": null
+   },
+   {
+    "name": "Oloʻupena Falls",
+    "feet": 2880,
+    "place": "North shore sea cliffs, Molokai",
+    "desc": "Another of the Molokai sea-cliff falls. The database has revised its estimate over time; the 2008 archive said 2,953 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Oloupena-Falls-625"
+    ],
+    "approx": false,
+    "dir": "/states/hawaii#wf-hawaii--waialua--oloupena-falls",
+    "access": null
+   },
+   {
+    "name": "Puʻukaʻōkū Falls",
+    "feet": 2665,
+    "place": "North shore sea cliffs, Molokai",
+    "desc": "A third Molokai sea-cliff fall, listed as unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Puukaoku-Falls-629"
+    ],
+    "approx": false,
+    "dir": "/states/hawaii#wf-hawaii--waialua--puukaoku-falls",
+    "access": null
+   },
+   {
+    "name": "Waihilau Falls",
+    "feet": 2600,
+    "place": "Waimanu Valley, Big Island",
+    "desc": "Three tall, thin threads of water down the wall of the Waimanu amphitheater on the Big Island’s Hamakua coast. The database marks it confirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Waihilau-Falls-639"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Wailele Falls",
+    "feet": 2430,
+    "place": "North shore sea cliffs, Molokai",
+    "desc": "Has the largest drainage area of the Molokai sea-cliff falls.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Wailele-Falls-630"
+    ],
+    "approx": false,
+    "dir": "/states/hawaii#wf-hawaii--waialua--wailele-falls",
+    "access": null
+   },
+   {
+    "name": "Manaʻwaiʻnui Falls",
+    "feet": 2360,
+    "place": "Kipahulu, Maui",
+    "desc": "In the Kipahulu Forest Reserve on East Maui. Listed as unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Manawainui-Falls-664"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Kahiwa Falls",
+    "feet": 1880,
+    "place": "North shore, Molokai",
+    "desc": "Falls in essentially one continuous horsetail down the Molokai cliffs.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Kahiwa-Falls-31"
+    ],
+    "approx": false,
+    "dir": "/states/hawaii#wf-hawaii--waialua--kahiwa-falls",
+    "access": null
+   },
+   {
+    "name": "ʻAkaka Falls",
+    "feet": 442,
+    "place": "ʻAkaka Falls State Park, Big Island",
+    "desc": "A free-falling 442-foot plunge that Hawaii’s Division of State Parks publishes. It is the tall Hawaii fall with a built path to a viewpoint.",
+    "src": [
+     "Hawaiʻi DLNR: ʻAkaka Falls State Park",
+     "https://dlnr.hawaii.gov/dsp/parks/hawaii/akaka-falls-state-park/"
+    ],
+    "approx": false,
+    "dir": "/hawaii/pepeekeo/akaka-falls",
+    "access": null
+   }
+  ],
+  "tips": "The Molokai sea-cliff falls are best seen from the air or from a boat, and only after rain. For a 2026 visit you can walk to, ʻAkaka Falls State Park on the Big Island has a paved loop to its overlook. Hawaii’s wet season runs roughly November through March, which is when the seasonal falls are most likely to be flowing. Respect kapu and private-land signs, and never climb near cliff edges.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "idaho",
+  "name": "Idaho",
+  "intro": [
+   "Idaho’s tallest named waterfalls are backcountry cascades in the central mountains, and most are lidar estimates the World Waterfall Database marks as unconfirmed. The best-known Idaho fall, Shoshone Falls on the Snake River, is famous for its width and volume rather than its height, and neither the database’s tallest list nor the USGS text gives it a height."
+  ],
+  "falls": [
+   {
+    "name": "Goat Falls",
+    "feet": 615,
+    "place": "Custer County",
+    "desc": "On Goat Creek where it tumbles out of the valley holding Goat Lake. The database says it could be the tallest year-round fall in Idaho.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Goat-Falls-3545"
+    ],
+    "approx": false,
+    "dir": "/states/idaho#wf-idaho--challis--goat-falls",
+    "access": null
+   },
+   {
+    "name": "Grave Peak Falls",
+    "feet": 460,
+    "place": "Idaho County",
+    "desc": "On Swamp Creek below a chain of lakes east of Grave Peak. Likely seasonal.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Grave-Peak-Falls-3469"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Ballinger Creek Falls",
+    "feet": 415,
+    "place": "Idaho County",
+    "desc": "A long series of falls and cascades of about 415 feet by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Ballinger-Creek-Falls-3600"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Mist Falls",
+    "feet": 360,
+    "place": "Middle Fork Salmon River, Lemhi County",
+    "desc": "A fall along the Middle Fork Salmon that commercial rafting trips often stop at.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Mist-Falls-38549"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Lionhead Falls",
+    "feet": 345,
+    "place": "Boundary County",
+    "desc": "A long series of falls and sliding cascades, about 345 feet by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Lionhead-Falls-3391"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Veil Falls",
+    "feet": 330,
+    "place": "Middle Fork Salmon River, Lemhi County",
+    "desc": "A low-volume fall in the Middle Fork Salmon canyon, often seen by rafting groups. Lidar shows a sheer drop of about 300 feet with a small upper tier.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Veil-Falls-38547"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Upper Mesa Falls",
+    "feet": 114,
+    "place": "Henry’s Fork, near Ashton",
+    "desc": "A broad fall on the Henry’s Fork in Fremont County. The USGS gazetteer says it has a vertical drop of 114 feet.",
+    "src": [
+     "USGS GNIS 392638",
+     "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/392638"
+    ],
+    "approx": false,
+    "dir": "/idaho/ashton/upper-mesa-falls",
+    "access": null
+   }
+  ],
+  "tips": "Idaho’s mountain falls peak with snowmelt in late spring and early summer. The Middle Fork Salmon falls are seen from rafts, and rafting season typically runs in summer, so book guided trips early for 2026. Upper Mesa Falls has a scenic byway and visitor stops, which makes it a good road-trip stop. Check forest road conditions before heading into the backcountry.",
+  "extra": [
+   "Also in the directory: <a href=\"/idaho/twin-falls/shoshone-falls\">Shoshone Falls</a> near Twin Falls, the state’s most famous waterfall. It has no height in the sources used here."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "illinois",
+  "name": "Illinois",
+  "intro": [
+   "Illinois is not mountain country, and its tallest waterfalls are modest canyon falls in state parks. The World Waterfall Database tops its Illinois list with two Starved Rock canyon falls at about 65 feet, both lidar estimates marked unconfirmed."
+  ],
+  "falls": [
+   {
+    "name": "Aurora Canyon Falls",
+    "feet": 65,
+    "place": "Starved Rock State Park",
+    "desc": "About 65 feet in four steps, the largest about 23 feet. The database calls it functionally ephemeral.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Aurora-Canyon-Falls-16825"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Wildcat Canyon Falls",
+    "feet": 65,
+    "place": "Starved Rock State Park",
+    "desc": "Cited at up to 125 feet, but lidar puts it at about 65 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Wildcat-Canyon-Falls-16864"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Ferne Clyffe Falls",
+    "feet": 62,
+    "place": "Ferne Clyffe State Park, southern Illinois",
+    "desc": "Reported at 100 feet, but one-meter lidar shows just over 60 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Ferne-Clyffe-Falls-16837"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Hennepin Canyon Falls",
+    "feet": 60,
+    "place": "Starved Rock State Park",
+    "desc": "A short cascade followed by a sheer plunge.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Hennepin-Canyon-Falls-16843"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Cedar Falls",
+    "feet": 55,
+    "place": "Shawnee National Forest, southern Illinois",
+    "desc": "Reportedly the tallest single drop in Illinois.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cedar-Falls-16831"
+    ],
+    "approx": false,
+    "dir": "/states/illinois#wf-illinois--vienna--cedar-falls",
+    "access": null
+   },
+   {
+    "name": "Saint Louis Canyon Falls",
+    "feet": 55,
+    "place": "Starved Rock State Park",
+    "desc": "A 55-foot drop by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Saint-Louis-Canyon-Falls-16858"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Burden Falls",
+    "feet": 45,
+    "place": "Shawnee National Forest",
+    "desc": "An upper and lower fall separated by about 100 feet of stream.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Burden-Falls-16829"
+    ],
+    "approx": false,
+    "dir": "/illinois/carrier-mills/burden-falls",
+    "access": null
+   }
+  ],
+  "tips": "The Starved Rock canyons are seasonal. Their falls run after spring rain and snowmelt and often dry up by summer. In 2026, plan a visit in spring, or a day or two after a good rain, and expect weekend crowds at Starved Rock. Canyon trails can be icy in winter, so bring traction.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "indiana",
+  "name": "Indiana",
+  "intro": [
+   "Indiana’s tallest waterfalls are in the southeast, around Clifty Falls State Park and Hanover near the Ohio River. The World Waterfall Database lists Wallace Falls at about 115 feet as possibly the tallest in the state. Most of its Indiana entries are lidar estimates marked unconfirmed."
+  ],
+  "falls": [
+   {
+    "name": "Wallace Falls",
+    "feet": 115,
+    "place": "Clifty Falls State Park, Madison",
+    "desc": "About 115 feet, split between a 20-foot upper falls and a 75-foot lower falls with cascades between.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Wallace-Falls-28002"
+    ],
+    "approx": true,
+    "dir": "/states/indiana#wf-indiana--north-madison--wallace-falls",
+    "access": null
+   },
+   {
+    "name": "Fremont Falls",
+    "feet": 102,
+    "place": "Hanover, Jefferson County",
+    "desc": "Listed at 102 feet by the database, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Fremont-Falls-27995"
+    ],
+    "approx": false,
+    "dir": "/states/indiana#wf-indiana--hanover--fremont-falls",
+    "access": null
+   },
+   {
+    "name": "Chain Mill Falls",
+    "feet": 95,
+    "place": "Jefferson County",
+    "desc": "On private property, according to the database’s “Posted” status.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Chain-Mill-Falls-27996"
+    ],
+    "approx": false,
+    "dir": "/states/indiana#wf-indiana--hanover--chain-mill-falls",
+    "access": "Private property"
+   },
+   {
+    "name": "Schoolhouse Falls",
+    "feet": 85,
+    "place": "Hanover, Jefferson County",
+    "desc": "Listed at 85 feet, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Schoolhouse-Falls-30689"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Tunnel Falls",
+    "feet": 83,
+    "place": "Clifty Falls State Park",
+    "desc": "A confirmed entry in the database at 83 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Tunnel-Falls-28003"
+    ],
+    "approx": false,
+    "dir": "/states/indiana#wf-indiana--north-madison--tunnel-falls",
+    "access": null
+   },
+   {
+    "name": "Hoffman Falls",
+    "feet": 78,
+    "place": "Clifty Falls State Park",
+    "desc": "A confirmed entry at 78 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Hoffman-Falls-28001"
+    ],
+    "approx": false,
+    "dir": "/states/indiana#wf-indiana--north-madison--hoffman-falls",
+    "access": null
+   },
+   {
+    "name": "Clifty Falls",
+    "feet": 70,
+    "place": "Clifty Falls State Park",
+    "desc": "The park’s namesake fall, a confirmed entry at 70 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Clifty-Falls-28004"
+    ],
+    "approx": false,
+    "dir": "/states/indiana#wf-indiana--north-madison--clifty-falls",
+    "access": null
+   }
+  ],
+  "tips": "Clifty Falls State Park is the easiest place to see several Indiana falls in one visit. Spring and the days after rain are best; creek beds can be nearly dry in late summer. In 2026, check the Indiana DNR park page for trail conditions, since canyon trails get slick.",
+  "extra": [
+   "Also in the directory: <a href=\"/indiana/cloverdale/upper-cataract-falls\">Upper Cataract Falls</a> and <a href=\"/indiana/cloverdale/lower-cataract-falls\">Lower Cataract Falls</a> in Owen County, the most reviewed Indiana falls we list."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "iowa",
+  "name": "Iowa",
+  "intro": [
+   "Iowa has few waterfalls, and the ones it has are small. The World Waterfall Database’s tallest Iowa entry is Dunnings Spring Falls at about 25 feet. Several other Iowa “falls” in the database are marked disqualified as too small."
+  ],
+  "falls": [
+   {
+    "name": "Dunnings Spring Falls",
+    "feet": 25,
+    "place": "Dunnings Spring Park, Decorah",
+    "desc": "The tallest Iowa fall in the database, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Dunnings-Spring-Falls-14322"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Black Falls",
+    "feet": 23,
+    "place": "Winneshiek County",
+    "desc": "Most likely on private property, according to the database.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Black-Falls-14318"
+    ],
+    "approx": false,
+    "dir": "/states/iowa#wf-iowa--cresco--black-falls",
+    "access": null
+   },
+   {
+    "name": "Bridal Veil Falls",
+    "feet": 20,
+    "place": "Pikes Peak State Park, near McGregor",
+    "desc": "A small fall in the park above the Mississippi River.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bridal-Veil-Falls-14319"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Malanaphy Spring Falls",
+    "feet": 20,
+    "place": "Malanaphy Springs State Preserve",
+    "desc": "A spring-fed fall in a state preserve in northeast Iowa.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Malanaphy-Spring-Falls-14327"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Madison Falls",
+    "feet": 10,
+    "place": "Decorah, Winneshiek County",
+    "desc": "Lidar shows at least 3 meters, with a possible extra step upstream.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Madison-Falls-14326"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Northeast Iowa, around Decorah and the Mississippi bluffs, is where most of the state’s falls are. Spring snowmelt and rain give the best flow. For 2026, pair a waterfall stop with a drive along the Great River Road.",
+  "extra": [],
+  "thin": true
+ },
+ {
+  "slug": "kansas",
+  "name": "Kansas",
+  "intro": [
+   "Kansas has very few natural waterfalls. The tallest Kansas entries in the World Waterfall Database, three falls of about 35 feet, are all man-made: they formed where the spillways of state and city lakes cut down to limestone ledges. The database says a natural waterfall likely did not exist at those spots before the dams were built."
+  ],
+  "falls": [
+   {
+    "name": "Chase Falls",
+    "feet": 35,
+    "place": "Chase County State Lake",
+    "desc": "Man-made, along the spillway channel of the lake.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Chase-Falls-14292"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Geary Lake Falls",
+    "feet": 35,
+    "place": "Geary County State Lake, Junction City",
+    "desc": "Man-made, along the spillway of the lake.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Geary-Lake-Falls-14300"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Lake Kahola Falls",
+    "feet": 35,
+    "place": "Lake Kahola",
+    "desc": "Man-made, where the spillway tumbles about 35 feet in three steps over limestone ledges exposed by erosion.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Lake-Kahola-Falls-14305"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Bourbon Lake Falls",
+    "feet": 30,
+    "place": "Bourbon County State Lake, Elsmore",
+    "desc": "Man-made, where the spillway falls over a natural limestone caprock.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bourbon-Lake-Falls-14289"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Rock Creek Lake Falls",
+    "feet": 10,
+    "place": "Rock Creek Lake, Fort Scott",
+    "desc": "About 10 feet in two steps.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Rock-Creek-Lake-Falls-14310"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Lake spillway falls run when the lake is high enough to overflow, usually after heavy rain in spring and early summer. In 2026, check recent rainfall before a trip, and check whether the lake is a public area with open access.",
+  "extra": [
+   "Also in the directory: <a href=\"/kansas/sedan/butcher-falls\">Butcher Falls</a> in Chautauqua County, a natural fall in the Flint Hills."
+  ],
+  "thin": true
+ },
+ {
+  "slug": "kentucky",
+  "name": "Kentucky",
+  "intro": [
+   "Kentucky’s tall waterfalls are in the Red River Gorge and the Daniel Boone National Forest in the eastern part of the state. The World Waterfall Database’s top Kentucky entries are mostly lidar estimates marked unconfirmed or unknown. The most famous Kentucky fall, Cumberland Falls, is known for its width and its moonbow, not its height."
+  ],
+  "falls": [
+   {
+    "name": "Nellies Falls",
+    "feet": 150,
+    "place": "Wolfe County",
+    "desc": "A three-step fall of about 150 feet. The stream is likely highly ephemeral.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Nellies-Falls-14844"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Crabtree Falls",
+    "feet": 145,
+    "place": "Red River Gorge, Lee County",
+    "desc": "Next to Portal Falls. The database marks it “Posted,” meaning private property. This is not the Virginia Crabtree Falls.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Crabtree-Falls-29066"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": "Private property"
+   },
+   {
+    "name": "Torrent Falls",
+    "feet": 145,
+    "place": "Red River Gorge, Wolfe County",
+    "desc": "Cited at 162 feet by rock climbers, but lidar shows about 145. On private property.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Torrent-Falls-29341"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": "Private property"
+   },
+   {
+    "name": "Bucket Branch Falls",
+    "feet": 140,
+    "place": "Daniel Boone National Forest",
+    "desc": "About 140 feet in two steps, likely highly seasonal.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bucket-Branch-Falls-29035"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Elk Lick Falls",
+    "feet": 130,
+    "place": "Floracliff Nature Sanctuary",
+    "desc": "A series of falls in about five sections on a tributary of Elk Lick Creek; the top fall is about 60 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Elk-Lick-Falls-29105"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "East Mariba Fork Falls",
+    "feet": 127,
+    "place": "Daniel Boone National Forest",
+    "desc": "Lidar confirms the reported 127 feet. It may be too small a stream to qualify under the database’s rules.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/East-Mariba-Fork-Falls-29101"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Red River Gorge falls run best in late winter and spring, or after heavy rain. Several of the tallest are on private land or in climbing areas, so check access first. Cumberland Falls State Resort Park is the easy public option for 2026, and its moonbow is best around the full moon on clear nights.",
+  "extra": [
+   "Also in the directory: <a href=\"/kentucky/whitley-city/cumberland-falls\">Cumberland Falls</a> and <a href=\"/kentucky/whitley-city/yahoo-falls\">Yahoo Falls</a>."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "louisiana",
+  "name": "Louisiana",
+  "intro": [
+   "Louisiana has almost no waterfalls. The World Waterfall Database lists Rock Falls on Sicily Island at about 13 feet as the tallest, and marks the better-known Kisatchie Falls as disqualified."
+  ],
+  "falls": [
+   {
+    "name": "Rock Falls",
+    "feet": 13,
+    "place": "Sicily Island Hills, Catahoula Parish",
+    "desc": "Louisiana Wildlife and Fisheries cites 17 feet; lidar suggests 12 to 13 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Sicily-Island-Falls-7329"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "St. Mary’s Falls",
+    "feet": 6,
+    "place": "Catahoula Parish",
+    "desc": "A small fall listed as unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/St.-Mary%27s-Falls-38789"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "The Sicily Island Hills are one of the few hilly areas in Louisiana. Go after rain for the best flow. Kisatchie National Forest has small falls and rock formations that are popular with hikers.",
+  "extra": [
+   "Also in the directory: <a href=\"/louisiana/leesville/kisatchie-fall\">Kisatchie Fall</a> in Kisatchie National Forest, the most reviewed Louisiana fall we list. The database does not give it a height."
+  ],
+  "thin": true
+ },
+ {
+  "slug": "maine",
+  "name": "Maine",
+  "intro": [
+   "Maine’s tallest waterfall is Angel Falls in western Maine, which the World Waterfall Database surveyed in person at 370 feet. The state’s other tall falls are in Baxter State Park and around Grafton Notch."
+  ],
+  "falls": [
+   {
+    "name": "Angel Falls",
+    "feet": 370,
+    "place": "Township D, Franklin County",
+    "desc": "On Mountain Brook as it tumbles into the valley of Berdeen Stream between Rumford and Rangeley. Often cited as the tallest in Maine; the database cataloged it in person.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Angel-Falls-20409"
+    ],
+    "approx": false,
+    "dir": "/maine/mexico/angel-falls",
+    "access": null
+   },
+   {
+    "name": "Klondike Pond Falls",
+    "feet": 300,
+    "place": "Baxter State Park",
+    "desc": "A long sliding cascade down smooth granite slabs above Klondike Pond, northwest of Hamlin Peak.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Klondike-Pond-Falls-30594"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Cascade Brook Falls",
+    "feet": 165,
+    "place": "Grafton Notch State Park",
+    "desc": "Tumbles down the valley side in Grafton Notch, near where the Appalachian Trail crosses Route 26.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cascade-Brook-Falls-20433"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Harvey Ridge Falls",
+    "feet": 160,
+    "place": "Baxter State Park",
+    "desc": "At least 160 feet in two main steps with cascades between, by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Harvey-Ridge-Falls-30596"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Step Falls",
+    "feet": 150,
+    "place": "Step Falls Preserve, Newry",
+    "desc": "A long series of smooth slides and cascades just east of Grafton Notch.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Step-Falls-20588"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Mad River Falls",
+    "feet": 130,
+    "place": "Batchelders Grant, Oxford County",
+    "desc": "About 130 feet in five or six steps; the largest single fall is about 50 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Mad-River-Falls-20565"
+    ],
+    "approx": true,
+    "dir": "/states/maine#wf-maine--lovell--mad-river-falls",
+    "access": null
+   },
+   {
+    "name": "Dunn Falls",
+    "feet": 104,
+    "place": "Andover, Oxford County",
+    "desc": "On the West Branch of the Ellis River, squeezed through a narrow notch. The database calls it one of Maine’s most noteworthy falls.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Dunn-Falls-20403"
+    ],
+    "approx": false,
+    "dir": "/states/maine#wf-maine--bethel--dunn-falls",
+    "access": null
+   }
+  ],
+  "tips": "Maine’s falls are strongest during spring snowmelt in April and May, and after rain. Baxter State Park requires reservations for parking and camping in the busy season, so book ahead for 2026. Black flies are heavy in late spring and early summer; bring a head net.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "maryland",
+  "name": "Maryland",
+  "intro": [
+   "Maryland’s tallest waterfall by the World Waterfall Database is Cunningham Falls at 70 feet, in Cunningham Falls State Park. The USGS gazetteer gives a height for a different fall, Wiley Falls, at about 100 feet high and about 860 feet long, which is more a long sloping cascade than a plunge."
+  ],
+  "falls": [
+   {
+    "name": "Cunningham Falls",
+    "feet": 70,
+    "place": "Cunningham Falls State Park, Thurmont",
+    "desc": "The tallest Maryland fall on the database’s list, marked confirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cunningham-Falls-8573"
+    ],
+    "approx": false,
+    "dir": "/maryland/thurmont/cunningham-falls",
+    "access": null
+   },
+   {
+    "name": "Great Falls",
+    "feet": 47,
+    "place": "Great Falls Park, Potomac",
+    "desc": "The Potomac River splits around rocky islands and drops through the Mather Gorge, about 15 miles upstream from Washington, DC.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Great-Falls-122"
+    ],
+    "approx": false,
+    "dir": "/maryland/potomac/great-falls",
+    "access": null
+   },
+   {
+    "name": "Muddy Creek Falls",
+    "feet": 40,
+    "place": "Swallow Falls State Park, Oakland",
+    "desc": "Usually cited at 53 feet, but lidar indicates about 40.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Muddy-Creek-Falls-8582"
+    ],
+    "approx": false,
+    "dir": "/maryland/oakland/muddy-creek-falls",
+    "access": null
+   },
+   {
+    "name": "The Cascade",
+    "feet": 30,
+    "place": "Myersville, Frederick County",
+    "desc": "About 30 feet by lidar, with a possible lower tier of 7 to 10 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cascade-The-8571"
+    ],
+    "approx": true,
+    "dir": "/maryland/myersville/the-cascade",
+    "access": null
+   },
+   {
+    "name": "Gilpins Falls",
+    "feet": 25,
+    "place": "North East, Cecil County",
+    "desc": "The steepest part of a long series of cascades on North East Creek.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Gilpins-Falls-8575"
+    ],
+    "approx": false,
+    "dir": "/maryland/north-east/gilpins-falls",
+    "access": null
+   }
+  ],
+  "tips": "Great Falls and Cunningham Falls are close to Washington and Baltimore, so they get busy on spring and fall weekends. Go early in the day in 2026. Spring and after rain give the best flow at the smaller falls. Stay behind the railings at Great Falls, where the river is dangerous.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "massachusetts",
+  "name": "Massachusetts",
+  "intro": [
+   "The tallest Massachusetts waterfall in the World Waterfall Database is Bear Rock Falls at about 415 feet, an unconfirmed entry the database says has never been extensively surveyed. The best-known tall fall is Bash Bish Falls, cataloged in person at 210 feet."
+  ],
+  "falls": [
+   {
+    "name": "Bear Rock Falls",
+    "feet": 415,
+    "place": "Mount Washington, Berkshire County",
+    "desc": "The database says evidence indicates it is far and away the tallest in Massachusetts, though it has not been extensively surveyed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bear-Rock-Falls-7361"
+    ],
+    "approx": true,
+    "dir": "/states/massachusetts#wf-massachusetts--sheffield--bear-rock-falls",
+    "access": null
+   },
+   {
+    "name": "Bash Bish Falls",
+    "feet": 210,
+    "place": "Bash Bish Falls State Park, Mount Washington",
+    "desc": "A chain of falls and cascades in a deep gorge on Bash Bish Brook, about a quarter mile from the New York line.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bash-Bish-Falls-7359"
+    ],
+    "approx": false,
+    "dir": "/massachusetts/sheffield/bash-bish-falls",
+    "access": null
+   },
+   {
+    "name": "Twin Cascade",
+    "feet": 170,
+    "place": "Florida, Berkshire County",
+    "desc": "Two streams, Cascade Brook and an unnamed one, tumble down parallel ravines near the east portal of the Hoosac Tunnel.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Twin-Cascade-7422"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Hobo Falls",
+    "feet": 130,
+    "place": "Northfield, Franklin County",
+    "desc": "At least 130 feet, but on a very small stream that likely runs well only during snowmelt.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Old-Wendell-Road-Falls-7398"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Glendale Falls",
+    "feet": 126,
+    "place": "Middlefield, Hampshire County",
+    "desc": "A long chain of fairly steep cascades totaling 126 feet, dropping into the valley of the Middle Branch of the Westfield River.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Glendale-Falls-7381"
+    ],
+    "approx": false,
+    "dir": "/massachusetts/becket/glendale-falls",
+    "access": null
+   },
+   {
+    "name": "Sanderson Brook Falls",
+    "feet": 115,
+    "place": "Chester, Hampden County",
+    "desc": "At least five steps; the upper tiers are hidden by the gorge, and only the final 65 feet or so are visible.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Sanderson-Brook-Falls-7410"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Tannery Falls",
+    "feet": 81,
+    "place": "Savoy Mountain State Forest",
+    "desc": "An 81-foot horsetail on Ross Brook, which the database calls one of the best falls in Massachusetts.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Tannery-Falls-7418"
+    ],
+    "approx": false,
+    "dir": "/massachusetts/adams/tannery-falls",
+    "access": null
+   }
+  ],
+  "tips": "The Berkshires are the place for Massachusetts waterfalls. Spring snowmelt gives the best flow, and late September to mid-October brings fall color. Bash Bish has steep trails and slippery rocks, so wear good shoes in 2026 and stay off the wet ledges.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "michigan",
+  "name": "Michigan",
+  "intro": [
+   "Michigan’s tallest waterfalls are in the Upper Peninsula, along the Lake Superior shore and in the Keweenaw. The World Waterfall Database tops its list with Jasper Falls at about 190 feet, a low-volume fall on the Pictured Rocks cliffs. The Michigan DNR calls Houghton-Douglass Falls the state’s tallest at 110 feet, so the answer depends on the source."
+  ],
+  "falls": [
+   {
+    "name": "Jasper Falls",
+    "feet": 190,
+    "place": "Pictured Rocks National Lakeshore",
+    "desc": "A very low-volume fall spraying down the Lake Superior cliffs between Miners Beach and Sand Point.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Jasper-Falls-13173"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Bridalveil Falls",
+    "feet": 140,
+    "place": "Pictured Rocks National Lakeshore",
+    "desc": "Slides 140 feet down the banded cliffs of Pictured Rocks and sprays straight into Lake Superior.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bridal-Veil-Falls-13103"
+    ],
+    "approx": false,
+    "dir": "/michigan/munising#wf-michigan--munising--bridalveil-falls",
+    "access": null
+   },
+   {
+    "name": "Houghton Falls",
+    "feet": 120,
+    "place": "Houghton-Douglass Falls site, near Lake Linden",
+    "desc": "Widely called Michigan’s tallest. The Michigan DNR lists Houghton-Douglass Falls at 110 feet; the database’s lidar figure is about 120.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Houghton-Falls-13166"
+    ],
+    "approx": false,
+    "dir": "/michigan/lake-linden/houghton-falls",
+    "access": null
+   },
+   {
+    "name": "Laughing Whitefish Falls",
+    "feet": 85,
+    "place": "Laughing Whitefish Falls Scenic Site",
+    "desc": "Plunges over a 15-foot cliff, then cascades down hundreds of tiny stairstep ledges for 85 feet in all.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Laughing-Whitefish-Falls-13179"
+    ],
+    "approx": false,
+    "dir": "/michigan/k-i-sawyer-air-force-base/laughing-whitefish-falls",
+    "access": null
+   },
+   {
+    "name": "Superior Falls",
+    "feet": 80,
+    "place": "Montreal River, Michigan–Wisconsin border",
+    "desc": "Said to drop 90 feet; the database’s lidar figure is about 80. Access is from the Michigan side.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Superior-Falls-13307"
+    ],
+    "approx": false,
+    "dir": "/states/michigan#wf-michigan--ironwood--superior-falls",
+    "access": null
+   },
+   {
+    "name": "Hungarian Falls",
+    "feet": 75,
+    "place": "Near Hubbell, Houghton County",
+    "desc": "The last of three falls on Dover Creek: a steep cascade, then a nearly sheer veil.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Lower-Hungarian-Falls-13201"
+    ],
+    "approx": false,
+    "dir": "/michigan/lake-linden/hungarian-falls",
+    "access": null
+   },
+   {
+    "name": "Bond Falls",
+    "feet": 65,
+    "place": "Bond Falls Scenic Site, Ontonagon County",
+    "desc": "The Middle Branch of the Ontonagon River spreads to over 160 feet wide and tumbles about 65 feet over three or four steps. The USGS gazetteer says 50 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bond-Falls-13100"
+    ],
+    "approx": false,
+    "dir": "/michigan/iron-river/bond-falls",
+    "access": null
+   }
+  ],
+  "tips": "Upper Peninsula falls are at their best in spring snowmelt and after rain. In winter many freeze into ice walls. For 2026, Pictured Rocks boat cruises from Munising are the easy way to see Bridalveil and the cliff falls; they run in summer, so book ahead. Watch for ice on boardwalks in early spring.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "minnesota",
+  "name": "Minnesota",
+  "intro": [
+   "Minnesota’s tallest waterfall by the National Park Service is High Falls on the Pigeon River at Grand Portage State Park, at 120 feet. The World Waterfall Database’s lidar figures put Caribou Falls and Onion River Falls on top at about 105 feet and give High Falls 70. We show both, and use the agency figure for High Falls."
+  ],
+  "falls": [
+   {
+    "name": "High Falls",
+    "feet": 120,
+    "place": "Grand Portage State Park, Cook County",
+    "desc": "On the Pigeon River at the Canadian border. The Park Service calls it the highest waterfall in Minnesota. The database’s lidar figure is about 70 feet.",
+    "src": [
+     "NPS: Visit Grand Portage State Park",
+     "https://www.nps.gov/thingstodo/visit-grand-portage-state-park.htm"
+    ],
+    "approx": false,
+    "dir": "/states/minnesota",
+    "access": null
+   },
+   {
+    "name": "Caribou Falls",
+    "feet": 105,
+    "place": "Caribou Falls State Wayside, Lake County",
+    "desc": "Usually cited at 35 to 70 feet, but lidar shows just over 100 feet in three tiers.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Caribou-Falls-28031"
+    ],
+    "approx": false,
+    "dir": "/minnesota/silver-bay/caribou-falls",
+    "access": null
+   },
+   {
+    "name": "Onion River Falls",
+    "feet": 105,
+    "place": "Near Tofte, Cook County",
+    "desc": "Slides and cascades in at least six tiers, about 105 feet by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Onion-River-Falls-28101"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Cross River Falls",
+    "feet": 80,
+    "place": "Cook County",
+    "desc": "Cascades in at least three steps, about 80 feet by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cross-River-Falls-28040"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Gooseberry Falls",
+    "feet": 65,
+    "place": "Gooseberry Falls State Park",
+    "desc": "The best-known fall on the North Shore, usually described as three drops.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Gooseberry-Falls-28058"
+    ],
+    "approx": false,
+    "dir": "/minnesota/two-harbors/gooseberry-falls",
+    "access": null
+   }
+  ],
+  "tips": "The North Shore rivers run hardest in spring snowmelt and after rain. Fall color along Highway 61 peaks in late September and early October. For 2026, Grand Portage and Gooseberry Falls both have easy boardwalks and overlooks, which makes them good stops on a North Shore drive.",
+  "extra": [
+   "Also in the directory: <a href=\"/minnesota/mendota-heights/minnehaha-falls\">Minnehaha Falls</a> in Minneapolis and <a href=\"/minnesota/north-mankato/minneopa-falls\">Minneopa Falls</a> near Mankato."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "mississippi",
+  "name": "Mississippi",
+  "intro": [
+   "Mississippi has few waterfalls, and its best known, Dunns Falls, is man-made. The World Waterfall Database lists it at 45 feet, though it is widely claimed to be 65."
+  ],
+  "falls": [
+   {
+    "name": "Dunns Falls",
+    "feet": 45,
+    "place": "Clarkco State Park, near Enterprise",
+    "desc": "Formed in 1850 when an Irish immigrant, John Dunn, cut a millrace. Widely claimed at 65 feet; lidar shows 45.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Dunns-Falls-7332"
+    ],
+    "approx": false,
+    "dir": "/mississippi/stonewall/dunns-falls",
+    "access": null
+   },
+   {
+    "name": "Cooper Falls",
+    "feet": 40,
+    "place": "Cooper Falls TVA Small Wild Area",
+    "desc": "Listed at 40 feet, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cooper-Falls-30732"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Mint Spring Falls",
+    "feet": 30,
+    "place": "Vicksburg, Warren County",
+    "desc": "A confirmed entry at 30 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Mint-Spring-Falls-7333"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Clark Creek Falls",
+    "feet": 15,
+    "place": "Clark Creek Natural Area, Wilkinson County",
+    "desc": "The largest fall on Clark Creek, with two unnamed falls on nearby tributaries.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Clark-Creek-Falls-7331"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Mississippi’s small falls depend on rain. Late winter and spring are the most reliable times. Clark Creek Natural Area is known for its deep ravines and several small falls, and makes a good day trip from Natchez.",
+  "extra": [],
+  "thin": true
+ },
+ {
+  "slug": "missouri",
+  "name": "Missouri",
+  "intro": [
+   "Missouri’s tallest waterfall is Mina Sauk Falls on Taum Sauk Mountain, the state’s highest point. It is commonly cited at 132 feet, but the World Waterfall Database’s lidar shows about 95 feet, which it says is still the tallest in the state by a good margin."
+  ],
+  "falls": [
+   {
+    "name": "Mina Sauk Falls",
+    "feet": 95,
+    "place": "Taum Sauk Mountain State Park",
+    "desc": "Commonly cited at 132 feet; lidar shows about 95.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Mina-Sauk-Falls-16816"
+    ],
+    "approx": false,
+    "dir": "/missouri/ironton/mina-sauk-falls",
+    "access": null
+   },
+   {
+    "name": "Roaring River Spring Falls",
+    "feet": 69,
+    "place": "Roaring River State Park",
+    "desc": "A very low-volume, likely seasonal fall over the exit of Roaring River Spring cave.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Roaring-River-Spring-Falls-16817"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Hickory Canyon Falls",
+    "feet": 40,
+    "place": "Hickory Canyons Natural Area, Ste. Genevieve County",
+    "desc": "Listed at 40 feet, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Hickory-Canyon-Falls-16814"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Rocky Falls",
+    "feet": 30,
+    "place": "Rocky Falls Shut-Ins, Shannon County",
+    "desc": "A slide over smooth rock in the Ozarks.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Rocky-Falls-16819"
+    ],
+    "approx": false,
+    "dir": "/missouri/winona/rocky-falls",
+    "access": null
+   }
+  ],
+  "tips": "Ozark falls depend on rain, so spring and the days after storms are best. The trail to Mina Sauk Falls is rocky and steep in places. In 2026, check Missouri State Parks alerts for trail conditions.",
+  "extra": [],
+  "thin": true
+ },
+ {
+  "slug": "montana",
+  "name": "Montana",
+  "intro": [
+   "Montana’s tallest waterfalls are glacier-fed falls high in Glacier National Park, most of them reachable only on long backcountry trips or seen from a distance. The World Waterfall Database tops its Montana list with Boulder Glacier Falls at about 2,385 feet. A 2008 archive of the database listed Avalanche Basin and Harrison Basin falls at 2,320 feet, which our national guide mentions."
+  ],
+  "falls": [
+   {
+    "name": "Boulder Glacier Falls",
+    "feet": 2385,
+    "place": "Glacier National Park",
+    "desc": "Drains a small basin holding the remnants of the Boulder Glacier.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Boulder-Glacier-Falls-10285"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Rainbow Glacier Falls",
+    "feet": 1865,
+    "place": "Glacier National Park",
+    "desc": "Fed by several meltwater streams from the Rainbow Glacier, one of the park’s larger remaining glaciers.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Rainbow-Glacier-Falls-10320"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Ahern Glacier Falls",
+    "feet": 1830,
+    "place": "Glacier National Park",
+    "desc": "At the head of the Belly River drainage, above Helen Lake.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Ahern-Glacier-Falls-744"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Pocket Creek Falls",
+    "feet": 1650,
+    "place": "Glacier National Park",
+    "desc": "A multi-step fall in the northwest of the park near Hole in the Wall.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Pocket-Creek-Falls-756"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Lake Frances Falls",
+    "feet": 1560,
+    "place": "Glacier National Park",
+    "desc": "Meltwater from the Dixon Glacier falls over 1,500 feet in one long horsetail.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Lake-Frances-Falls-750"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Harrison Basin Falls",
+    "feet": 1450,
+    "place": "Glacier National Park",
+    "desc": "Fed by the Harrison Glacier, the largest remaining glacier in the park.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Harrison-Basin-Falls-749"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Blackwell Falls",
+    "feet": 1200,
+    "place": "Cabinet Mountains Wilderness",
+    "desc": "Melt streams from the remnants of the Blackwell Glacier cascade into Granite Lake.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Blackwell-Falls-44"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Bird Woman Falls",
+    "feet": 675,
+    "place": "Glacier National Park",
+    "desc": "A well-known fall seen from the Going-to-the-Sun Road area, listed at 675 feet by the database.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bird-Woman-Falls-430"
+    ],
+    "approx": false,
+    "dir": "/montana/columbia-falls/bird-woman-falls",
+    "access": null
+   }
+  ],
+  "tips": "Glacier-fed falls peak with summer melt in July and August. The Going-to-the-Sun Road usually opens fully in late June or early July, and vehicle reservations may be required in peak season, so check the park’s current rules for 2026. For an easy roadside stop outside the park, <a href=\"/montana/libby/kootenai-falls\">Kootenai Falls</a> near Libby has a short trail.",
+  "extra": [
+   "Also in the directory: <a href=\"/montana/libby/kootenai-falls\">Kootenai Falls</a>, listed at 55 feet by the World Waterfall Database."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "nebraska",
+  "name": "Nebraska",
+  "intro": [
+   "Nebraska’s tallest waterfall is Smith Falls, which both the National Park Service and the USGS gazetteer put at 63 feet. Most of the state’s other falls are small spring-fed drops into the Niobrara River."
+  ],
+  "falls": [
+   {
+    "name": "Smith Falls",
+    "feet": 63,
+    "place": "Smith Falls State Park, near Valentine",
+    "desc": "A spring-fed fall that drops into the Niobrara and flows all year, though it freezes in winter. Reached by a short trail or a footbridge.",
+    "src": [
+     "NPS: Smith Falls State Park",
+     "https://www.nps.gov/places/smith-falls-state-park.htm"
+    ],
+    "approx": false,
+    "dir": "/nebraska/valentine/smith-falls",
+    "access": null
+   },
+   {
+    "name": "Tyler Falls",
+    "feet": 50,
+    "place": "Cherry County",
+    "desc": "Two drops of about 13 and 30 feet, by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Tyler-Falls-7344"
+    ],
+    "approx": true,
+    "dir": "/nebraska/valentine#wf-nebraska--valentine--tyler-falls",
+    "access": null
+   },
+   {
+    "name": "Fort Falls",
+    "feet": 42,
+    "place": "Fort Niobrara National Wildlife Refuge",
+    "desc": "Listed at 42 feet, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Fort-Falls-7340"
+    ],
+    "approx": false,
+    "dir": "/nebraska/valentine/fort-falls",
+    "access": null
+   },
+   {
+    "name": "Snake River Falls",
+    "feet": 20,
+    "place": "Cherry County",
+    "desc": "A confirmed entry at 20 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Snake-River-Falls-7345"
+    ],
+    "approx": false,
+    "dir": "/nebraska/valentine/snake-river-falls",
+    "access": null
+   },
+   {
+    "name": "Berry Falls",
+    "feet": 10,
+    "place": "Niobrara River, Cherry County",
+    "desc": "Drops about 10 feet into the Niobrara. On private land but easily seen from the bridge on Berry Bridge Road.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Berry-Falls-7346"
+    ],
+    "approx": false,
+    "dir": "/nebraska/valentine#wf-nebraska--valentine--berry-falls",
+    "access": null
+   }
+  ],
+  "tips": "Smith Falls is spring-fed, so it runs even in dry spells. Summer is popular for tubing and canoeing on the Niobrara, and the park has a canoe landing. For 2026, spring and fall are quieter and cooler.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "nevada",
+  "name": "Nevada",
+  "intro": [
+   "Nevada is the driest state, and its waterfalls are mostly seasonal snowmelt falls in the Ruby Mountains and the Sierra front near Reno. All of the World Waterfall Database’s Nevada entries are marked unconfirmed."
+  ],
+  "falls": [
+   {
+    "name": "Upper Thomas Creek Falls",
+    "feet": 280,
+    "place": "Ruby Mountains, Elko County",
+    "desc": "Almost certainly seasonal, flowing only while snow melts off the Ruby Mountains.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Upper-Thomas-Creek-Falls-7473"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Right Fork Cascades",
+    "feet": 140,
+    "place": "Elko County",
+    "desc": "A long chain of slides and cascades, about 140 feet by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Right-Fork-Cascades-7469"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Galena Creek Falls",
+    "feet": 85,
+    "place": "Mount Rose, near Reno",
+    "desc": "Seen along the trail to the Mount Rose summit. Snow can bury it well into July, but it keeps flowing into late summer.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Galena-Creek-Falls-7485"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Lamoille Falls",
+    "feet": 75,
+    "place": "Lamoille Canyon, Ruby Mountains",
+    "desc": "May be one of Nevada’s more significant falls for height plus volume; it is not known whether the whole fall can be seen.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Lamoille-Falls-7471"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Hunter Creek Falls",
+    "feet": 35,
+    "place": "Hunter Creek Trail, west of Reno",
+    "desc": "About 3 miles along the popular Hunter Creek Trail.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Hunter-Creek-Falls-7484"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Go in late spring or early summer, when snowmelt is running. By August many Nevada falls are dry. In 2026, check snow conditions on high trails into July, and start early to avoid afternoon heat at lower elevations.",
+  "extra": [],
+  "thin": true
+ },
+ {
+  "slug": "new-hampshire",
+  "name": "New Hampshire",
+  "intro": [
+   "New Hampshire’s tallest waterfall by the World Waterfall Database is the Beaver Brook Cascades at Kinsman Notch, cataloged in person at 790 feet. This is a different fall from the Beaver Brook Falls near Colebrook, which the database lists at 112 feet."
+  ],
+  "falls": [
+   {
+    "name": "Beaver Brook Cascades",
+    "feet": 790,
+    "place": "Kinsman Notch, White Mountain National Forest",
+    "desc": "Beaver Brook slides down the east flank of Mount Blue over exposed granite at the top of Kinsman Notch.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Beaver-Brook-Cascades-91"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "The Gorge",
+    "feet": 625,
+    "place": "Ammonoosuc Ravine, Mount Washington",
+    "desc": "A series of falls dropping about 625 feet down Ammonoosuc Ravine from the Lake of the Clouds.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Gorge-The-12868"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Silver Cascade",
+    "feet": 540,
+    "place": "Crawford Notch State Park",
+    "desc": "Probably the most visited fall in Crawford Notch, seen from Route 302.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Silver-Cascade-13012"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Flume Cascade",
+    "feet": 475,
+    "place": "Crawford Notch State Park",
+    "desc": "Runs parallel to Silver Cascade, about 475 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Flume-Cascade-12844"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Dryad Fall",
+    "feet": 425,
+    "place": "Mahoosuc Range, Coos County",
+    "desc": "A tall, very low-volume fall near the Maine border.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Dryad-Fall-309"
+    ],
+    "approx": true,
+    "dir": "/states/new-hampshire#wf-new-hampshire--berlin--dryad-falls",
+    "access": null
+   },
+   {
+    "name": "Nancy Cascades",
+    "feet": 375,
+    "place": "Nancy Brook, White Mountains",
+    "desc": "Several tiers of slides and cascades on Nancy Brook.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Nancy-Cascades-343"
+    ],
+    "approx": true,
+    "dir": "/states/new-hampshire#wf-new-hampshire--north-conway--nancy-cascades",
+    "access": null
+   },
+   {
+    "name": "Fall of a Thousand Streams",
+    "feet": 320,
+    "place": "Tuckerman Ravine, Mount Washington",
+    "desc": "Seasonal falls down the headwall of Tuckerman Ravine.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Fall-of-a-Thousand-Streams-12831"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "The White Mountains falls peak with spring snowmelt in April and May, and many shrink by late summer. Fall foliage in early October draws big crowds to Crawford Notch and Kancamagus Highway. For 2026, check trail conditions and weather forecasts before hiking into the ravines, where weather changes fast.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "new-jersey",
+  "name": "New Jersey",
+  "intro": [
+   "New Jersey’s tallest waterfall is Greenbrook Falls, which tumbles about 245 feet down the Palisades of the Hudson River. The better-known Buttermilk Falls in the Walpack area is often called the tallest, but the World Waterfall Database puts Greenbrook well above it."
+  ],
+  "falls": [
+   {
+    "name": "Greenbrook Falls",
+    "feet": 245,
+    "place": "Palisades, Alpine, Bergen County",
+    "desc": "Drops down the Palisades across from the north end of the Bronx, in five to eight steps.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Greenbrook-Falls-28186"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Buttermilk Falls",
+    "feet": 115,
+    "place": "Buttermilk Falls, Walpack Wildlife Management Area",
+    "desc": "Often cited as the state’s tallest at 85 feet; the database’s lidar shows about 115.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Buttermilk-Falls-28172"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Tillman Falls",
+    "feet": 60,
+    "place": "Tillman Ravine, Stokes State Forest",
+    "desc": "Long sliding cascades, often partly hidden by fallen trees.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Tillman-Falls-28217"
+    ],
+    "approx": true,
+    "dir": "/states/new-jersey#wf-new-jersey--crandon-lakes--tillman-falls",
+    "access": null
+   },
+   {
+    "name": "Passaic Falls",
+    "feet": 49,
+    "place": "Great Falls of Paterson",
+    "desc": "The Great Falls of the Passaic, likely the most famous fall in New Jersey. Often cited at 70 feet; lidar shows just under 50.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Passaic-Falls-28206"
+    ],
+    "approx": false,
+    "dir": "/new-jersey/paterson/passaic-falls",
+    "access": null
+   },
+   {
+    "name": "Silver Spray Falls",
+    "feet": 35,
+    "place": "Sussex County",
+    "desc": "A confirmed entry at 35 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Silver-Spray-Falls-28212"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "The Great Falls in Paterson is a national historical park with easy overlooks, good for a short 2026 visit. Spring and the days after rain give the best flow at the smaller falls. Check park hours before going.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "new-mexico",
+  "name": "New Mexico",
+  "intro": [
+   "New Mexico’s tallest waterfalls are in the northern mountains. The World Waterfall Database tops its list with El Chorro Falls at about 1,265 feet, a highly seasonal fall on the cliffs of the Brazos River. Most of its New Mexico entries are lidar estimates marked unconfirmed."
+  ],
+  "falls": [
+   {
+    "name": "El Chorro Falls",
+    "feet": 1265,
+    "place": "Brazos River cliffs, northern New Mexico",
+    "desc": "A tall, highly seasonal fall down the cliffs flanking the Brazos River west of the Brazos Box.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/El-Chorro-Falls-63"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "El Salto Falls",
+    "feet": 980,
+    "place": "Near Arroyo Seco, Taos County",
+    "desc": "On private land; the database says the owner allows access for a fee. About 980 feet over about four-tenths of a mile in at least nine steps.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/El-Salto-Falls-28495"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": "Private; fee access"
+   },
+   {
+    "name": "Cascade Creek Falls",
+    "feet": 230,
+    "place": "San Miguel County",
+    "desc": "A series of falls and cascades, about 230 feet over about 600 feet of stream.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cascade-Creek-Falls-28479"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Star Falls",
+    "feet": 200,
+    "place": "Taos Pueblo lands",
+    "desc": "On Taos Pueblo land and closed to the public. Likely highly seasonal.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Star-Falls-28550"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": "Closed to public"
+   },
+   {
+    "name": "Hondo Falls",
+    "feet": 180,
+    "place": "Carson National Forest",
+    "desc": "Said to drop about 400 feet; lidar indicates a smaller cumulative drop of about 180.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Hondo-Falls-28464"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Sitting Bull Falls",
+    "feet": 170,
+    "place": "Lincoln National Forest, near Carlsbad",
+    "desc": "A spring-fed desert oasis fall with a picnic area.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Sitting-Bull-Falls-28546"
+    ],
+    "approx": true,
+    "dir": "/new-mexico/carlsbad/sitting-bull-falls",
+    "access": null
+   },
+   {
+    "name": "Nambe Falls",
+    "feet": 100,
+    "place": "Nambe Pueblo, near Santa Fe",
+    "desc": "About 100 feet in three steps of roughly 12, 45 and 40 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Nambe-Falls-28522"
+    ],
+    "approx": false,
+    "dir": "/new-mexico/nambe/nambe-falls",
+    "access": null
+   }
+  ],
+  "tips": "Northern New Mexico’s high falls run with spring snowmelt and after summer monsoon storms. Desert falls like Sitting Bull are spring-fed and steadier. Some falls are on pueblo or private land, so check access first. For 2026, watch monsoon forecasts in July and August, when flash floods are a risk in canyons.",
+  "extra": [
+   "Also in the directory: <a href=\"/new-mexico/jemez-pueblo/jemez-falls\">Jemez Falls</a>."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "new-york",
+  "name": "New York",
+  "intro": [
+   "New York’s tallest waterfalls are in the Catskills, the Adirondacks and Letchworth State Park. The World Waterfall Database tops its list with Buttermilk Falls in Kaaterskill Clove at about 550 feet, an unconfirmed lidar estimate. New York State Parks gives Taughannock Falls, the famous Finger Lakes plunge, at 215 feet."
+  ],
+  "falls": [
+   {
+    "name": "Buttermilk Falls",
+    "feet": 550,
+    "place": "Kaaterskill Clove, Catskills",
+    "desc": "High on the south wall of Kaaterskill Clove between Palenville and Haines Falls; it cannot be seen from Route 23A.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Buttermilk-Falls-8688"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Cascade Lake Falls",
+    "feet": 525,
+    "place": "Cascade Mountain, near Lake Placid",
+    "desc": "A very tall, low-volume fall on the west face of Cascade Mountain.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cascade-Lake-Falls-8731"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Bouchoux Hill Falls",
+    "feet": 455,
+    "place": "Delaware River, near Long Eddy",
+    "desc": "An informally named fall on an unnamed stream dropping into the Delaware River.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bouchoux-Hill-Falls-8710"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Inspiration Falls",
+    "feet": 325,
+    "place": "Letchworth State Park",
+    "desc": "Recognized as the tallest free-falling waterfall in New York.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Inspiration-Falls-30742"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "T Lake Falls",
+    "feet": 305,
+    "place": "Adirondack Park, Hamilton County",
+    "desc": "Rolls over a long dome-shaped rock, just over 300 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/T-Lake-Falls-538"
+    ],
+    "approx": false,
+    "dir": "/states/new-york#wf-new-york--lake-pleasant--t-lake-falls",
+    "access": null
+   },
+   {
+    "name": "Kaaterskill Falls",
+    "feet": 231,
+    "place": "Kaaterskill Clove, Catskills",
+    "desc": "A two-tier fall and one of the most painted scenes of the Hudson River School. The database cataloged it at 231 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Kaaterskill-Falls-9115"
+    ],
+    "approx": false,
+    "dir": "/new-york/palenville/kaaterskill-falls",
+    "access": null
+   },
+   {
+    "name": "Taughannock Falls",
+    "feet": 215,
+    "place": "Taughannock Falls State Park, Finger Lakes",
+    "desc": "A single plunge in its own gorge west of Cayuga Lake, taller than Niagara.",
+    "src": [
+     "New York State Parks: Taughannock Falls State Park",
+     "https://parks.ny.gov/visit/state-parks/taughannock-falls-state-park"
+    ],
+    "approx": false,
+    "dir": "/new-york/trumansburg/taughannock-falls",
+    "access": null
+   }
+  ],
+  "tips": "Spring snowmelt gives New York’s falls their best flow, and fall color in the Catskills and Adirondacks peaks in late September and early October. Kaaterskill Falls has a viewing area reached by stairs from the road, but parts of the area have had safety closures in past years, so check current notices for 2026. Stay on marked trails and off wet ledges.",
+  "extra": [
+   "Also in the directory: <a href=\"/new-york/niagara-falls/niagara-falls\">Niagara Falls</a>, the largest U.S. waterfall by volume, which is not a height champion."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "north-carolina",
+  "name": "North Carolina",
+  "intro": [
+   "North Carolina’s mountains hold hundreds of waterfalls. The tallest with an agency figure is Upper Whitewater Falls, which the Forest Service puts at 411 feet and calls the highest waterfall east of the Rockies. The World Waterfall Database’s lidar list puts several lesser-known cascades higher, led by Laurel Falls at about 475 feet, most of them unconfirmed."
+  ],
+  "falls": [
+   {
+    "name": "Laurel Falls",
+    "feet": 475,
+    "place": "Nantahala National Forest",
+    "desc": "Corbin Creek, a tributary of the Whitewater River, descends a long series of falls and cascades. Listed as unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Laurel-Falls-345"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Slick Falls",
+    "feet": 425,
+    "place": "Pisgah National Forest",
+    "desc": "A long series of nearly continuous slides and cascades on a small stream.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Slick-Falls-16061"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Upper Whitewater Falls",
+    "feet": 411,
+    "place": "Nantahala National Forest, near Sapphire",
+    "desc": "The Forest Service gives 411 feet for the upper falls, with a separate 400-foot lower fall in South Carolina.",
+    "src": [
+     "USFS: Whitewater Falls",
+     "https://www.fs.usda.gov/r08/northcarolina/recreation/whitewater-falls"
+    ],
+    "approx": false,
+    "dir": "/north-carolina/brevard#wf-north-carolina--brevard--whitewater-falls",
+    "access": null
+   },
+   {
+    "name": "Cascades Waterfall",
+    "feet": 410,
+    "place": "Pisgah National Forest",
+    "desc": "A long chain of slides and cascades on Waterfall Creek, possibly over 400 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cascades-Waterfall-15648"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Hickory Nut Falls",
+    "feet": 365,
+    "place": "Chimney Rock State Park",
+    "desc": "Often claimed at 400 feet; lidar puts it just over 350. It is a thin fall down the cliff beside Chimney Rock.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Hickorynut-Falls-355"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Shunkawauken Falls",
+    "feet": 360,
+    "place": "Polk County",
+    "desc": "Two tiers split by a road; the upper tier falls about 270 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Shunkawauken-Falls-16048"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Whitewater Branch Falls",
+    "feet": 345,
+    "place": "Great Smoky Mountains National Park",
+    "desc": "A long series of horsetails and sliding cascades.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Whitewater-Branch-Falls-16195"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Western North Carolina’s falls run best in spring and after rain. Fall color along the Blue Ridge Parkway peaks in October. Upper Whitewater Falls has a short paved trail to an overlook. Check road and trail conditions for 2026, especially in areas affected by past storms.",
+  "extra": [
+   "Also in the directory: <a href=\"/north-carolina/spruce-pine/linville-falls\">Linville Falls</a> and <a href=\"/north-carolina/franklin/dry-falls\">Dry Falls</a>."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "north-dakota",
+  "name": "North Dakota",
+  "intro": [
+   "North Dakota has one known natural waterfall: Mineral Springs Falls in the Sheyenne River valley. The World Waterfall Database lists it at about 15 feet."
+  ],
+  "falls": [
+   {
+    "name": "Mineral Springs Falls",
+    "feet": 15,
+    "place": "Sheyenne State Forest, near Lisbon",
+    "desc": "A spring-fed stream drops about 15 feet. The database calls it the only known natural waterfall in the state.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Mineral-Springs-Falls-7312"
+    ],
+    "approx": true,
+    "dir": "/states/north-dakota#wf-north-dakota--lisbon--mineral-springs-falls",
+    "access": null
+   }
+  ],
+  "tips": "The Sheyenne valley is prettiest in spring and fall. In winter the falls can freeze. For 2026, check Sheyenne State Forest access before visiting.",
+  "extra": [],
+  "thin": true
+ },
+ {
+  "slug": "ohio",
+  "name": "Ohio",
+  "intro": [
+   "Ohio’s tallest waterfall is Big Spring Hollow Falls in Hocking Hills. The World Waterfall Database says the Ohio Department of Natural Resources surveyed the suspected tallest falls in the state and measured it at 120 feet with a lidar gun. The best-known Ohio fall, Brandywine Falls, is 86 feet by the USGS gazetteer."
+  ],
+  "falls": [
+   {
+    "name": "Big Spring Hollow Falls",
+    "feet": 120,
+    "place": "Hocking Hills State Park",
+    "desc": "Found to be Ohio’s tallest in a state survey, at 120 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Big-Spring-Hollow-Falls-20389"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Whispering Falls",
+    "feet": 105,
+    "place": "Hocking Hills State Park",
+    "desc": "Likely highly seasonal, flowing after long rain or snowmelt.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Whispering-Falls-28856"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Cantwell Falls",
+    "feet": 100,
+    "place": "Hocking Hills State Park",
+    "desc": "Highly ephemeral.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cantwell-Falls-28625"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Brandywine Falls",
+    "feet": 86,
+    "place": "Cuyahoga Valley National Park",
+    "desc": "An 86-foot fall on Brandywine Creek, reached by a boardwalk.",
+    "src": [
+     "USGS GNIS 1068315",
+     "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1068315"
+    ],
+    "approx": false,
+    "dir": "/ohio/boston-heights/brandywine-falls",
+    "access": null
+   },
+   {
+    "name": "Rooty Hollow Falls",
+    "feet": 85,
+    "place": "Hocking Hills State Park",
+    "desc": "Likely very seasonal.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Rooty-Hollow-Falls-28771"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Ash Cave Falls",
+    "feet": 83,
+    "place": "Hocking Hills State Park",
+    "desc": "Measured at 83 feet in the state survey, confirmed by USGS lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Ash-Cave-Falls-20388"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Hocking Hills falls run best in spring and after rain, and many of the hollow falls are seasonal. Fall color peaks in October. In winter, frozen falls are a highlight, but trails get icy. For 2026, check Ohio DNR trail updates before you go.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "oklahoma",
+  "name": "Oklahoma",
+  "intro": [
+   "Oklahoma’s most significant waterfall is Turner Falls in the Arbuckle Mountains. It and Dripping Springs Falls in Natural Falls State Park are both often claimed at 77 feet, but the World Waterfall Database’s lidar shows Turner at about 60 and Dripping Springs at about 50."
+  ],
+  "falls": [
+   {
+    "name": "Turner Falls",
+    "feet": 60,
+    "place": "Turner Falls Park, Davis",
+    "desc": "On Honey Creek in the Arbuckles, the most reviewed Oklahoma fall in our directory.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Turner-Falls-16254"
+    ],
+    "approx": true,
+    "dir": "/oklahoma/davis/turner-falls",
+    "access": null
+   },
+   {
+    "name": "Dripping Springs Falls",
+    "feet": 50,
+    "place": "Natural Falls State Park",
+    "desc": "Drops into a bowl-shaped hollow.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Dripping-Springs-Falls-16230"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Lick Creek Falls",
+    "feet": 45,
+    "place": "Turner Falls area, Davis",
+    "desc": "About 45 feet in three tiers.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Lick-Creek-Falls-16238"
+    ],
+    "approx": true,
+    "dir": "/states/oklahoma#wf-oklahoma--davis--lick-creek-falls",
+    "access": null
+   },
+   {
+    "name": "Cedar Falls",
+    "feet": 15,
+    "place": "Carter County",
+    "desc": "Listed at 15 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cedar-Falls-16226"
+    ],
+    "approx": false,
+    "dir": "/states/oklahoma#wf-oklahoma--dickson--cedar-falls",
+    "access": null
+   },
+   {
+    "name": "Classen Falls",
+    "feet": 15,
+    "place": "Turner Falls area, Davis",
+    "desc": "Listed at 15 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Classen-Falls-16228"
+    ],
+    "approx": false,
+    "dir": "/states/oklahoma#wf-oklahoma--davis--classen-falls",
+    "access": null
+   }
+  ],
+  "tips": "Turner Falls is a summer swimming spot, so expect crowds on hot weekends. Spring and fall are quieter and still have good flow after rain. For 2026, check park hours and swim-area rules before you go.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "oregon",
+  "name": "Oregon",
+  "intro": [
+   "Oregon’s best-known tall waterfall is Multnomah Falls in the Columbia River Gorge. The National Park Service lists it at 620 feet, and the World Waterfall Database at 632. The database also lists remote wilderness falls of similar height, but its top Oregon row is an unnamed fall."
+  ],
+  "falls": [
+   {
+    "name": "Multnomah Falls",
+    "feet": 620,
+    "place": "Columbia River Gorge National Scenic Area",
+    "desc": "Two tiers split by the Benson Bridge, just off Interstate 84.",
+    "src": [
+     "NPS: Multnomah Falls",
+     "https://www.nps.gov/articles/multnomah-falls.htm"
+    ],
+    "approx": false,
+    "dir": "/oregon/cascade-locks/multnomah-falls",
+    "access": null
+   },
+   {
+    "name": "Bench Canyon Falls",
+    "feet": 600,
+    "place": "Eagle Cap Wilderness",
+    "desc": "About 600 feet in at least five tiers, by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bench-Canyon-Falls-3936"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Snailback Falls",
+    "feet": 525,
+    "place": "Josephine County",
+    "desc": "A nearly continuous chain of falls and cascades, one of the tallest in Oregon’s Coast Range. Likely seasonal.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Snailback-Falls-5914"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Mist Falls",
+    "feet": 520,
+    "place": "Columbia River Gorge",
+    "desc": "A tall year-round fall that gets less attention because of low flow and its spot near Multnomah.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Mist-Falls-4056"
+    ],
+    "approx": false,
+    "dir": "/oregon/troutdale#wf-oregon--troutdale--mist-falls",
+    "access": null
+   },
+   {
+    "name": "Alkali Falls",
+    "feet": 485,
+    "place": "Rogue-Umpqua Divide Wilderness",
+    "desc": "Twists down a chute-like gully northwest of Crater Lake.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Alkali-Falls-4315"
+    ],
+    "approx": true,
+    "dir": "/states/oregon#wf-oregon--shady-cove--alkali-falls",
+    "access": null
+   },
+   {
+    "name": "Linton Falls",
+    "feet": 470,
+    "place": "Three Sisters Wilderness",
+    "desc": "On Linton Creek, draining the west side of the North and Middle Sisters.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Linton-Falls-3716"
+    ],
+    "approx": false,
+    "dir": "/oregon/sisters#wf-oregon--sisters--linton-falls",
+    "access": null
+   },
+   {
+    "name": "Salt Creek Falls",
+    "feet": 286,
+    "place": "Willamette National Forest",
+    "desc": "A single drop of 286 feet, which the Forest Service calls Oregon’s second-highest single drop.",
+    "src": [
+     "USFS: Salt Creek Falls Observation Site",
+     "https://www.fs.usda.gov/r06/willamette/recreation/salt-creek-falls-observation-site-and-picnic-area"
+    ],
+    "approx": false,
+    "dir": "/oregon/oakridge/salt-creek-falls-lane",
+    "access": null
+   }
+  ],
+  "tips": "The Columbia River Gorge falls run all year and are fullest from late fall through spring. In summer, the Multnomah Falls exit on I-84 can require a timed-use permit, so check current rules for 2026. Cascade falls peak with snowmelt in late spring.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "pennsylvania",
+  "name": "Pennsylvania",
+  "intro": [
+   "Pennsylvania’s tallest waterfall by the World Waterfall Database is Darbytown Falls in Wayne County at about 155 feet, an unconfirmed lidar estimate. The USGS gazetteer gives Dingmans Falls a vertical drop of 130 feet. Several of the state’s tall falls are on private land."
+  ],
+  "falls": [
+   {
+    "name": "Darbytown Falls",
+    "feet": 155,
+    "place": "Wayne County",
+    "desc": "Likely one of the tallest, if not the tallest, in Pennsylvania, by lidar.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Darbytown-Falls-18484"
+    ],
+    "approx": true,
+    "dir": "/states/pennsylvania#wf-pennsylvania--honesdale--darbytown-falls",
+    "access": null
+   },
+   {
+    "name": "Silverthread Falls",
+    "feet": 145,
+    "place": "Delaware Water Gap National Recreation Area",
+    "desc": "Next to Dingmans Falls. Commonly said to be 80 feet, which matches the USGS figure; the database’s lidar shows about 145.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Silverthread-Falls-18727"
+    ],
+    "approx": false,
+    "dir": "/pennsylvania/birchwood-lakes/silverthread-falls",
+    "access": null
+   },
+   {
+    "name": "Dingmans Falls",
+    "feet": 130,
+    "place": "Delaware Water Gap National Recreation Area",
+    "desc": "Reached by a boardwalk. The USGS gazetteer says vertical drop of 130 feet; the database’s lidar shows about 115.",
+    "src": [
+     "USGS GNIS 1173290",
+     "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1173290"
+    ],
+    "approx": false,
+    "dir": "/pennsylvania/birchwood-lakes/dingmans-falls",
+    "access": null
+   },
+   {
+    "name": "Buttermilk Falls",
+    "feet": 130,
+    "place": "Lehigh Gorge State Park",
+    "desc": "A low-volume, likely intermittent fall into the Lehigh Gorge.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Buttermilk-Falls-18456"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Raymondskill Falls",
+    "feet": 120,
+    "place": "Delaware Water Gap National Recreation Area",
+    "desc": "A three-step fall often claimed to be the tallest in Pennsylvania.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Raymondskill-Falls-18700"
+    ],
+    "approx": false,
+    "dir": "/pennsylvania/milford-pike/raymondskill-falls",
+    "access": null
+   },
+   {
+    "name": "Pinchot Falls",
+    "feet": 100,
+    "place": "Pike County",
+    "desc": "A three-step fall on private property that was once open to the public but has since closed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Pinchot-Falls-18689"
+    ],
+    "approx": false,
+    "dir": "/states/pennsylvania#wf-pennsylvania--milford-pike--pinchot-falls",
+    "access": "Private property"
+   },
+   {
+    "name": "Ganoga Falls",
+    "feet": 89,
+    "place": "Ricketts Glen State Park",
+    "desc": "One of 24 named falls in Ricketts Glen, reached by the Falls Trail.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Ganoga-Falls-18570"
+    ],
+    "approx": false,
+    "dir": "/states/pennsylvania#wf-pennsylvania--laporte--ganoga-falls",
+    "access": null
+   }
+  ],
+  "tips": "The Delaware Water Gap falls and Ricketts Glen are the easiest places to see several Pennsylvania falls in one trip. Spring and fall are best for flow and color. The Ricketts Glen Falls Trail is steep and rocky, so bring good boots and plan several hours in 2026.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "rhode-island",
+  "name": "Rhode Island",
+  "intro": [
+   "Rhode Island has very few waterfalls. The World Waterfall Database lists only two naturally occurring ones, and gives a height for just one: Stepstone Falls at about 10 feet."
+  ],
+  "falls": [
+   {
+    "name": "Stepstone Falls",
+    "feet": 10,
+    "place": "Arcadia Management Area, West Greenwich",
+    "desc": "A series of small cascades where the Wood River sheets over bedrock shelves, each step dropping 2 to 4 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Stepstone-Falls-12261"
+    ],
+    "approx": false,
+    "dir": "/rhode-island/west-greenwich/stepstone-falls",
+    "access": null
+   }
+  ],
+  "tips": "Stepstone Falls is a short walk from the parking area and is best after rain in spring. It is a popular summer swimming spot, so go on a weekday if you want it quiet in 2026.",
+  "extra": [
+   "The database’s other Rhode Island entry is Lawton Valley Falls in Portsmouth, which has no height listed."
+  ],
+  "thin": true
+ },
+ {
+  "slug": "south-carolina",
+  "name": "South Carolina",
+  "intro": [
+   "South Carolina’s upstate holds some of the tallest waterfalls in the East. The Forest Service says Lower Whitewater Falls drops 400 feet. The World Waterfall Database tops its list with Slicking Falls at about 440 feet, which is on private, closed land."
+  ],
+  "falls": [
+   {
+    "name": "Slicking Falls",
+    "feet": 440,
+    "place": "Table Rock Reservoir area, Greenville County",
+    "desc": "A long sliding cascade of about 440 feet over about a quarter mile. Inside the closed Table Rock Reservoir watershed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Slicking-Falls-29830"
+    ],
+    "approx": true,
+    "dir": "/states/south-carolina#wf-south-carolina--slater-marietta--slicking-falls",
+    "access": "Closed area"
+   },
+   {
+    "name": "Lower Whitewater Falls",
+    "feet": 400,
+    "place": "Sumter National Forest, Oconee County",
+    "desc": "The second big fall on the Whitewater River above Lake Jocassee, in four tiers. The database’s lidar figure is about 385.",
+    "src": [
+     "USFS: Whitewater Falls",
+     "https://www.fs.usda.gov/r08/northcarolina/recreation/whitewater-falls"
+    ],
+    "approx": false,
+    "dir": "/states/south-carolina",
+    "access": null
+   },
+   {
+    "name": "Raven Cliff Falls",
+    "feet": 345,
+    "place": "Caesars Head State Park",
+    "desc": "Commonly called the tallest in South Carolina at 400 to 420 feet; lidar shows less, about 345.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Raven-Cliff-Falls-341"
+    ],
+    "approx": false,
+    "dir": "/south-carolina/slater-marietta/raven-cliff-falls",
+    "access": null
+   },
+   {
+    "name": "Big Falls",
+    "feet": 335,
+    "place": "North Saluda Reservoir, Greenville County",
+    "desc": "At least 335 feet, possibly 385. On private reservoir land.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Big-Falls-29604"
+    ],
+    "approx": false,
+    "dir": "/states/south-carolina#wf-south-carolina--tigerville--big-falls",
+    "access": "Private property"
+   },
+   {
+    "name": "Falls Creek Falls",
+    "feet": 300,
+    "place": "Greenville County",
+    "desc": "A series of cascades leading into two large drops.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Falls-Creek-Falls-28969"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Sassafras Falls",
+    "feet": 250,
+    "place": "Pickens County",
+    "desc": "A long horsetail on a small, likely seasonal stream.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Sassafras-Falls-29814"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "The upstate falls are best in spring and after rain. Caesars Head State Park has trails with views of Raven Cliff Falls. Some of the tallest falls are on closed reservoir land, so don’t try to reach them. For 2026, check South Carolina State Parks notices before visiting.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "south-dakota",
+  "name": "South Dakota",
+  "intro": [
+   "South Dakota’s tallest waterfall in the World Waterfall Database is Bridal Veil Falls in Spearfish Canyon at about 75 feet, an unconfirmed entry. The USGS gazetteer gives Thunderhead Falls a 32-foot drop inside its tunnel."
+  ],
+  "falls": [
+   {
+    "name": "Bridal Veil Falls",
+    "feet": 75,
+    "place": "Spearfish Canyon, Black Hills",
+    "desc": "Listed at 75 feet, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bridal-Veil-Falls-7313"
+    ],
+    "approx": false,
+    "dir": "/states/south-dakota#wf-south-dakota--spearfish--bridal-veil-falls",
+    "access": null
+   },
+   {
+    "name": "Sioux Falls",
+    "feet": 50,
+    "place": "Falls Park, Sioux Falls",
+    "desc": "The falls of the Big Sioux River in the city’s downtown park, over a series of ledges.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Sioux-Falls-7317"
+    ],
+    "approx": false,
+    "dir": "/states/south-dakota#wf-south-dakota--sioux-falls--sioux-falls",
+    "access": null
+   },
+   {
+    "name": "Spearfish Falls",
+    "feet": 47,
+    "place": "Spearfish Canyon, Black Hills",
+    "desc": "Little Spearfish Creek plunges 47 feet into Spearfish Canyon.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Spearfish-Falls-7318"
+    ],
+    "approx": false,
+    "dir": "/south-dakota/lead/spearfish-falls",
+    "access": null
+   },
+   {
+    "name": "Roughlock Falls",
+    "feet": 42,
+    "place": "Spearfish Canyon, Black Hills",
+    "desc": "A confirmed entry at 42 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Roughlock-Falls-7316"
+    ],
+    "approx": false,
+    "dir": "/south-dakota/lead/roughlock-falls",
+    "access": null
+   },
+   {
+    "name": "Thunderhead Falls",
+    "feet": 32,
+    "place": "Black Hills",
+    "desc": "Drops over a 32-foot precipice inside a tunnel, according to the USGS gazetteer.",
+    "src": [
+     "USGS GNIS 1267043",
+     "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1267043"
+    ],
+    "approx": false,
+    "dir": "/south-dakota/colonial-pine-hills/thunderhead-falls",
+    "access": null
+   }
+  ],
+  "tips": "Spearfish Canyon is the best place to see several Black Hills falls, and it is famous for fall color in late September. Spring snowmelt gives the best flow. For 2026, check road conditions on the Spearfish Canyon Scenic Byway in winter and early spring.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "tennessee",
+  "name": "Tennessee",
+  "intro": [
+   "Tennessee’s tallest waterfall by the World Waterfall Database is Buckeye Falls in Unicoi County at about 395 feet, a confirmed entry on a very small stream. The best-known tall fall, Fall Creek Falls, is 256 feet by the Tennessee Department of Environment and Conservation, which calls it the highest waterfall east of the Rockies, a single-drop claim."
+  ],
+  "falls": [
+   {
+    "name": "Buckeye Falls",
+    "feet": 395,
+    "place": "Unicoi County",
+    "desc": "Far and away the tallest in Tennessee by height, but the stream drains a very small area.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Buckeye-Falls-243"
+    ],
+    "approx": false,
+    "dir": "/states/tennessee#wf-tennessee--banner-hill--buckeye-falls",
+    "access": null
+   },
+   {
+    "name": "Fort Harry Falls",
+    "feet": 315,
+    "place": "Great Smoky Mountains National Park",
+    "desc": "About 315 feet in at least three steps, on a small unnamed drainage.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Fort-Harry-Falls-17969"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Fall Creek Falls",
+    "feet": 256,
+    "place": "Fall Creek Falls State Park",
+    "desc": "A single plunge into a gorge. The state page says 256 feet.",
+    "src": [
+     "TDEC: Fall Creek Falls natural area",
+     "https://www.tn.gov/environment/natural-areas/what-we-do/sna/cu/fall-creek-falls.html"
+    ],
+    "approx": false,
+    "dir": "/tennessee/spencer/fall-creek-falls",
+    "access": null
+   },
+   {
+    "name": "Coon Den Falls",
+    "feet": 230,
+    "place": "Carter County, near Roan Mountain",
+    "desc": "About 230 feet; likely less than half can be seen from its base.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Coon-Den-Falls-17877"
+    ],
+    "approx": true,
+    "dir": "/states/tennessee#wf-tennessee--roan-mountain--coon-den-falls",
+    "access": null
+   },
+   {
+    "name": "Painter Creek Falls",
+    "feet": 210,
+    "place": "Washington County",
+    "desc": "About 210 feet in at least five steps.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Painter-Creek-Falls-18190"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Coon Creek Falls",
+    "feet": 191,
+    "place": "Fall Creek Falls State Park",
+    "desc": "A lower-volume sibling that plunges into the same amphitheater as Fall Creek Falls.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Coon-Creek-Falls-17876"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Fall Creek Falls State Park has overlooks and trails to the base, which makes it the easy pick for 2026. Spring and after rain give the best flow. Check Tennessee State Parks notices for trail conditions.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "texas",
+  "name": "Texas",
+  "intro": [
+   "Texas’s tallest waterfalls are in the desert mountains of Big Bend. The World Waterfall Database tops its Texas list with Bryans Falls at about 407 feet, a highly ephemeral fall. The USGS gazetteer calls Capote Falls the highest waterfall in Texas at 175 feet, but the database’s lidar shows about 128, and Capote is on private land."
+  ],
+  "falls": [
+   {
+    "name": "Bryans Falls",
+    "feet": 407,
+    "place": "Big Bend National Park",
+    "desc": "Canyoneering sources cite 435 feet; lidar shows slightly under 410. Highly ephemeral.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bryans-Falls-16294"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Laguna Falls",
+    "feet": 295,
+    "place": "Big Bend National Park",
+    "desc": "Listed at 295 feet, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Laguna-Falls-16262"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Pine Canyon Falls",
+    "feet": 230,
+    "place": "Big Bend National Park",
+    "desc": "Highly ephemeral, likely flowing only during or right after heavy storms.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Pine-Canyon-Falls-16277"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Cattail Falls",
+    "feet": 195,
+    "place": "Big Bend National Park",
+    "desc": "Three steps totaling about 195 feet; the upper 100-foot fall needs climbing gear to see.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cattail-Falls-16300"
+    ],
+    "approx": true,
+    "dir": "/states/texas#wf-texas--presidio--cattail-falls",
+    "access": null
+   },
+   {
+    "name": "Capote Falls",
+    "feet": 175,
+    "place": "Presidio County",
+    "desc": "The USGS gazetteer says 175 feet, “the highest waterfall in Texas.” The database’s lidar shows about 128. Private property where permission is rarely given.",
+    "src": [
+     "USGS GNIS 1332137",
+     "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1332137"
+    ],
+    "approx": false,
+    "dir": "/states/texas#wf-texas--marfa--capote-falls",
+    "access": "Private property"
+   },
+   {
+    "name": "Post Oak Falls",
+    "feet": 155,
+    "place": "Near Lake Buchanan, San Saba County",
+    "desc": "Listed at 155 feet, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Post-Oak-Falls-16278"
+    ],
+    "approx": false,
+    "dir": "/states/texas#wf-texas--lampasas--post-oak-falls",
+    "access": null
+   },
+   {
+    "name": "Gorman Falls",
+    "feet": 78,
+    "place": "Colorado Bend State Park",
+    "desc": "A spring-fed travertine fall, and the Texas fall most people can visit.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Gorman-Falls-16321"
+    ],
+    "approx": false,
+    "dir": "/texas/san-saba/gorman-falls",
+    "access": null
+   }
+  ],
+  "tips": "Big Bend’s canyon falls only run after heavy rain, often with the summer monsoon. The cooler months from November to March are the most comfortable for hiking in Big Bend. Gorman Falls is reached by a trail from Colorado Bend State Park. For 2026, check park conditions and flash-flood forecasts before entering canyons.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "utah",
+  "name": "Utah",
+  "intro": [
+   "Utah’s tallest waterfalls are in Zion Canyon, where slot canyons spill over the sandstone walls after rain. The World Waterfall Database tops its Utah list with Sinawava Falls at about 750 feet. Many of these are ephemeral."
+  ],
+  "falls": [
+   {
+    "name": "Sinawava Falls",
+    "feet": 750,
+    "place": "Zion National Park",
+    "desc": "Seen at the end of the Zion Canyon road across from the Temple of Sinawava stop, where a stream hurtles out of a slot canyon less than 5 feet wide.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Sinawava-Falls-6313"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Hidden Canyon Falls",
+    "feet": 630,
+    "place": "Zion National Park",
+    "desc": "One of the five major ephemeral falls in the main Zion Canyon.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Hidden-Canyon-Falls-6340"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Birch Creek Falls",
+    "feet": 620,
+    "place": "Zion National Park",
+    "desc": "A sheer 620-foot plunge near the Court of the Patriarchs.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Birch-Creek-Falls-6312"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Upper Emerald Pools Falls",
+    "feet": 485,
+    "place": "Zion National Park",
+    "desc": "Heeps Canyon’s stream plunges out of a slot above the Emerald Pools.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Upper-Emerald-Pools-Falls-6339"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Stewarts Cascades",
+    "feet": 475,
+    "place": "Mount Timpanogos Wilderness",
+    "desc": "Five falls on a branch of the North Fork of the Provo River, one of Utah’s tallest year-round falls.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Stewarts-Cascades-6309"
+    ],
+    "approx": true,
+    "dir": "/states/utah#wf-utah--lindon--stewarts-cascades",
+    "access": null
+   },
+   {
+    "name": "Bridal Veil Falls",
+    "feet": 430,
+    "place": "Provo Canyon, near Orem",
+    "desc": "Utah’s best-known waterfall, easy to see from Provo Canyon.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bridal-Veil-Falls-241"
+    ],
+    "approx": false,
+    "dir": "/utah/orem/bridal-veil-falls",
+    "access": null
+   },
+   {
+    "name": "Malan Falls",
+    "feet": 320,
+    "place": "Waterfall Canyon, Ogden",
+    "desc": "A twisting horsetail on the flank of Mount Ogden.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Malan-Falls-6330"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "The Zion wall falls appear during and after heavy rain, often with the summer monsoon, and can be dry for long stretches. Zion’s shuttle is required on the scenic drive for much of the year, so check the schedule for 2026. Watch for flash floods in slot canyons.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "vermont",
+  "name": "Vermont",
+  "intro": [
+   "Vermont’s tallest waterfall in the World Waterfall Database is North Bristol Cliffs Falls at about 400 feet, on the ridge called the Hogback. Several other Vermont falls of 200 to 300 feet follow, most of them cataloged in person by the database."
+  ],
+  "falls": [
+   {
+    "name": "North Bristol Cliffs Falls",
+    "feet": 400,
+    "place": "Bristol Cliffs, Bristol",
+    "desc": "On the Hogback, a narrow steep ridge with a few small drainages.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/North-Bristol-Cliffs-Falls-30744"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Smugglers Falls",
+    "feet": 290,
+    "place": "Mount Mansfield, Cambridge",
+    "desc": "A nearly continuous series of cascades off the east side of Mount Mansfield on the Brewster River.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Smugglers-Falls-11295"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "South Bristol Cliffs Falls",
+    "feet": 230,
+    "place": "Bristol Cliffs, Bristol",
+    "desc": "The southern of the Bristol Cliffs falls.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/South-Bristol-Cliffs-Falls-30743"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Lye Brook Falls",
+    "feet": 219,
+    "place": "Green Mountain National Forest, near Manchester",
+    "desc": "A tall, low-volume fall down the side of Lye Brook Hollow.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Lye-Brook-Falls-11474"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Mollys Falls",
+    "feet": 145,
+    "place": "Marshfield",
+    "desc": "A long cascade on Mollys Brook.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Mollys-Falls-11500"
+    ],
+    "approx": false,
+    "dir": "/states/vermont#wf-vermont--hardwick--mollys-falls",
+    "access": null
+   },
+   {
+    "name": "Falls of Lana",
+    "feet": 124,
+    "place": "Branbury State Park, Lake Dunmore",
+    "desc": "Horsetails and cascades where Sucker Brook descends to Lake Dunmore.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Lana-Falls-of-11455"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Thundering Brook Falls",
+    "feet": 115,
+    "place": "Near Killington",
+    "desc": "Five steps where the outlet of Kent Pond drops to the Ottauquechee River, with the Appalachian Trail nearby.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Thundering-Brook-Falls-11599"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Spring snowmelt gives Vermont’s falls their best flow. Fall color peaks in late September and early October and draws crowds. For 2026, check trail conditions after mud season in April, when some trails close.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "virginia",
+  "name": "Virginia",
+  "intro": [
+   "Virginia’s Crabtree Falls is often called the tallest waterfall east of the Mississippi. The Forest Service says its five major cascades drop 1,200 feet combined. The World Waterfall Database splits the same stream into separate falls and lists the upper part at about 195 feet, which shows how much depends on where a fall is measured. We use the Forest Service total for Crabtree."
+  ],
+  "falls": [
+   {
+    "name": "Crabtree Falls",
+    "feet": 1200,
+    "place": "George Washington National Forest, Nelson County",
+    "desc": "Five major cascades on a 2.7-mile trail. A total, not a single plunge.",
+    "src": [
+     "USFS: Crabtree Falls Day Use Area",
+     "https://www.fs.usda.gov/r08/gwj/recreation/crabtree-falls-day-use-area"
+    ],
+    "approx": false,
+    "dir": "/virginia/nellysford/crabtree-falls",
+    "access": null
+   },
+   {
+    "name": "Squall Creek Falls",
+    "feet": 420,
+    "place": "Meadows of Dan, Patrick County",
+    "desc": "A long series of continuous falls and cascades on a low-volume stream.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Squall-Creek-Falls-17017"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Barnard Creek Falls",
+    "feet": 380,
+    "place": "Meadows of Dan, Patrick County",
+    "desc": "The uppermost tier is the largest, about 130 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Barnard-Creek-Falls-16874"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Bent Mountain Falls",
+    "feet": 350,
+    "place": "Bottom Creek Gorge, Montgomery County",
+    "desc": "Pours into Bottom Creek Gorge on land owned by The Nature Conservancy.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bent-Mountain-Falls-16877"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Lower Shamokin Falls",
+    "feet": 320,
+    "place": "Near Wintergreen, Nelson County",
+    "desc": "Four steps of roughly 150, 75, 50 and 40 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Lower-Shamokin-Falls-16975"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Overall Run Falls",
+    "feet": 150,
+    "place": "Shenandoah National Park",
+    "desc": "A series of steep cascades over about 300 feet of stream.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Overall-Run-Cascades-16987"
+    ],
+    "approx": true,
+    "dir": "/virginia/washington/overall-run-falls",
+    "access": null
+   }
+  ],
+  "tips": "Crabtree Falls is the classic Virginia waterfall hike, but the trail is long and steep, so allow several hours. Spring and after rain give the best flow, and fall color peaks in October. For 2026, check Forest Service and park alerts before hiking.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "washington",
+  "name": "Washington",
+  "intro": [
+   "Washington’s North Cascades hold some of the tallest waterfalls in North America. The World Waterfall Database tops its Washington list with Colonial Creek Falls at 2,568 feet, and our national guide notes a 2008 archive figure of 2,584. Most of these are remote glacier-fed falls."
+  ],
+  "falls": [
+   {
+    "name": "Colonial Creek Falls",
+    "feet": 2568,
+    "place": "North Cascades National Park",
+    "desc": "Falls down the valley above Diablo Lake’s Thunder Arm, glimpsed from certain viewpoints.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Colonial-Creek-Falls-4738"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Isella Falls",
+    "feet": 2500,
+    "place": "Glacier Peak Wilderness",
+    "desc": "Meltwater from the Isella Glacier on the south face of Bonanza Peak.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Isella-Falls-4550"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Johannesburg Falls",
+    "feet": 2465,
+    "place": "North Cascades National Park",
+    "desc": "The most significant of several streams from glaciers on Johannesburg Mountain.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Johannesburg-Falls-3083"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Cloudcap Falls",
+    "feet": 2400,
+    "place": "North Cascades National Park",
+    "desc": "A long series of cascades off a small glacier below Cloudcap Peak on Mount Shuksan, over just under eight-tenths of a mile.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cloudcap-Falls-4959"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Sulphide Creek Falls",
+    "feet": 2182,
+    "place": "North Cascades National Park",
+    "desc": "Plunges out of Sulphide Lake on the southeast side of Mount Shuksan.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Sulphide-Creek-Falls-3367"
+    ],
+    "approx": false,
+    "dir": "/states/washington#wf-washington--peaceful-valley--sulphide-creek-falls",
+    "access": null
+   },
+   {
+    "name": "Bridal Veil Falls",
+    "feet": 1315,
+    "place": "Near Index",
+    "desc": "A tall fall off the cliffs near Index, listed at 1,315 feet by the database.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Bridal-Veil-Falls-4662"
+    ],
+    "approx": false,
+    "dir": "/washington/gold-bar/bridal-veil-falls",
+    "access": null
+   }
+  ],
+  "tips": "Glacier-fed North Cascades falls peak with summer melt in July and August. Many are seen from a distance on backcountry trails. For an easy 2026 trip, <a href=\"/washington/snoqualmie/snoqualmie-falls\">Snoqualmie Falls</a> has a viewing platform near Seattle, and <a href=\"/washington/dayton/palouse-falls\">Palouse Falls</a>, the state waterfall, is in eastern Washington.",
+  "extra": [],
+  "thin": false
+ },
+ {
+  "slug": "west-virginia",
+  "name": "West Virginia",
+  "intro": [
+   "West Virginia’s tallest falls in the World Waterfall Database are underground, inside caves such as Hellhole. Among surface falls, the database tops its list with Cathedral Falls at about 100 feet. Blackwater Falls, the state park icon, is listed at 50 feet."
+  ],
+  "falls": [
+   {
+    "name": "Cathedral Falls",
+    "feet": 100,
+    "place": "Gauley Bridge, Fayette County",
+    "desc": "Commonly cited at 80 feet; lidar shows about 100.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Cathedral-Falls-29929"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Dowdy Creek Falls",
+    "feet": 80,
+    "place": "McKendree, Fayette County",
+    "desc": "Three steps of about 35, 12 and 25 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Dowdy-Creek-Falls-29946"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Falls Creek Falls",
+    "feet": 65,
+    "place": "Near Kanawha Falls, Fayette County",
+    "desc": "Listed at 65 feet, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Falls-Creek-Falls-29959"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Hidden Falls",
+    "feet": 65,
+    "place": "Fayette County",
+    "desc": "Listed at 65 feet, marked unconfirmed.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Hidden-Falls-29980"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Blackwater Falls",
+    "feet": 50,
+    "place": "Blackwater Falls State Park",
+    "desc": "The amber-colored fall on the Blackwater River, a confirmed entry at 50 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Blackwater-Falls-29916"
+    ],
+    "approx": false,
+    "dir": "/west-virginia/parsons/blackwater-falls",
+    "access": null
+   }
+  ],
+  "tips": "West Virginia’s falls run best in spring and after rain. Blackwater Falls State Park has overlooks and a lodge, which makes it a good base for 2026. Fall color in the mountains peaks in October.",
+  "extra": [
+   "Left out of the ranking: underground falls such as Perseverance Dome Falls (535 feet) in Hellhole Cave, which need technical caving.",
+   "Also in the directory: <a href=\"/west-virginia/hinton/sandstone-falls\">Sandstone Falls</a> on the New River."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "wisconsin",
+  "name": "Wisconsin",
+  "intro": [
+   "Wisconsin’s tallest waterfall is Big Manitou Falls in Pattison State Park. The Wisconsin DNR gives it 165 feet. The World Waterfall Database’s lidar shows less, about 135, in two tiers."
+  ],
+  "falls": [
+   {
+    "name": "Big Manitou Falls",
+    "feet": 165,
+    "place": "Pattison State Park, near Superior",
+    "desc": "On the Black River. The DNR calls it the fourth-highest waterfall east of the Rockies.",
+    "src": [
+     "Wisconsin DNR: Pattison State Park",
+     "https://dnr.wisconsin.gov/topic/parks/pattison"
+    ],
+    "approx": false,
+    "dir": "/wisconsin/superior/big-manitou-falls",
+    "access": null
+   },
+   {
+    "name": "Potato River Falls",
+    "feet": 90,
+    "place": "Gurney, Iron County",
+    "desc": "Four steps over about 530 feet of river.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Potato-River-Falls-28355"
+    ],
+    "approx": true,
+    "dir": "/wisconsin/hurley/potato-river-falls",
+    "access": null
+   },
+   {
+    "name": "Morgan Falls",
+    "feet": 65,
+    "place": "Chequamegon National Forest",
+    "desc": "Two tiers of about 55 and 10 feet.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Morgan-Falls-28338"
+    ],
+    "approx": true,
+    "dir": "/wisconsin/ashland/morgan-falls",
+    "access": null
+   },
+   {
+    "name": "Saxon Falls",
+    "feet": 60,
+    "place": "Montreal River, Wisconsin–Michigan border",
+    "desc": "Most of the river’s flow is diverted above the falls for hydropower.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Saxon-Falls-13289"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Willow Falls",
+    "feet": 50,
+    "place": "Willow River State Park",
+    "desc": "Broad ledges in stairsteps; a dam stood above the falls until 1991.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Willow-Falls-28413"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   }
+  ],
+  "tips": "Northern Wisconsin’s falls are best in spring snowmelt and after rain. Pattison State Park has overlooks for Big Manitou and Little Manitou Falls. For 2026, check park hours and trail conditions before a trip.",
+  "extra": [
+   "Also in the directory: <a href=\"/wisconsin/superior/little-manitou-falls\">Little Manitou Falls</a>, 31 feet by the DNR."
+  ],
+  "thin": false
+ },
+ {
+  "slug": "wyoming",
+  "name": "Wyoming",
+  "intro": [
+   "Wyoming’s tallest waterfalls in the World Waterfall Database are remote backcountry falls in the Wind River Range and Absaroka wilderness, mostly lidar estimates marked unconfirmed. The best-known Wyoming fall, the Lower Falls of the Yellowstone, is 308 feet by the National Park Service."
+  ],
+  "falls": [
+   {
+    "name": "Elk Meadow Falls",
+    "feet": 1310,
+    "place": "Wind River Indian Reservation",
+    "desc": "A long chain of nearly continuous falls and cascades into the Bull Lake Creek canyon, on a small stream. On tribal land.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Elk-Meadow-Falls-11945"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": "Tribal land"
+   },
+   {
+    "name": "Upper Sweetwater Creek Falls",
+    "feet": 945,
+    "place": "North Absaroka Wilderness",
+    "desc": "One of the most significant falls in the Rocky Mountain states, by the database’s account.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Upper-Sweetwater-Creek-Falls-12228"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Ladd Basin Falls",
+    "feet": 730,
+    "place": "Bridger Wilderness",
+    "desc": "On a branch of Wells Creek from the Baby Glacier west of Gannett Peak.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Ladd-Basin-Falls-12024"
+    ],
+    "approx": true,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Rapunzel Falls",
+    "feet": 560,
+    "place": "Yellowstone National Park",
+    "desc": "A tall, low-volume fall that likely flows only during snowmelt.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Rapunzel-Falls-479"
+    ],
+    "approx": false,
+    "dir": null,
+    "access": null
+   },
+   {
+    "name": "Silver Cord Cascade",
+    "feet": 520,
+    "place": "Grand Canyon of the Yellowstone",
+    "desc": "Often cited at 1,200 feet, but the database says topographic maps show that is impossible and gives about 520.",
+    "src": [
+     "World Waterfall Database",
+     "https://www.worldwaterfalldatabase.com/waterfall/Silver-Cord-Cascade-75"
+    ],
+    "approx": false,
+    "dir": "/wyoming/cody#wf-wyoming--cody--silver-cord-cascade",
+    "access": null
+   },
+   {
+    "name": "Lower Falls of the Yellowstone River",
+    "feet": 308,
+    "place": "Grand Canyon of the Yellowstone",
+    "desc": "The park’s canyon page lists 308 feet.",
+    "src": [
+     "NPS: Canyon and the Grand Canyon of the Yellowstone",
+     "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
+    ],
+    "approx": false,
+    "dir": "/wyoming/cody/lower-falls-of-the-yellowstone-river",
+    "access": null
+   }
+  ],
+  "tips": "The Lower Falls is the easy, spectacular stop, with overlooks at Artist Point and Lookout Point. Spring runoff in May and June gives the most water. Some backcountry falls are on the Wind River Indian Reservation, which requires tribal permission. Check Yellowstone road opening dates for 2026.",
+  "extra": [],
+  "thin": false
+ }
+]

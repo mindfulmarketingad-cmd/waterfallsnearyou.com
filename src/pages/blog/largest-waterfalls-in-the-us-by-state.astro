@@ -6,6 +6,9 @@ import Byline from '../../components/Byline.astro';
 import { SITE } from '../../config.mjs';
 import { STATE_NOTES } from '../../data/largest-waterfall-notes.mjs';
 import { getLargestGuide, heightText, PUBLISHED, UPDATED, YOSEMITE_FEET, CATALOG_TALLEST_FEET, PILLAR_URL } from '../../lib/largest-falls.mjs';
+import { getLargestStatePosts } from '../../lib/largest-state-posts.mjs';
+
+const statePosts = new Map(getLargestStatePosts().map((p) => [p.slug, p]));
 
 const guide = getLargestGuide();
 const { sections } = guide;
@@ -216,6 +219,7 @@ const schema = [
 
     <div class="prose" id="states">
       <h2>Every state</h2>
+      <p class="state-posts-intro">Each state below links to its own 2026 guide, “Largest Waterfalls in [State] 2026”, which adds World Waterfall Database heights for falls that have no agency or USGS figure here: {getLargestStatePosts().map((p, i) => <>{i ? ' · ' : ''}<a href={p.url}>{p.name}</a></>)}.</p>
       <p>Ranks inside a state follow the sourced height, high to low. A tie at the cutoff is kept, so a state can show six falls when the fifth and sixth are the same height. Falls under 15 feet are left out when the state already has a sourced fall of 30 feet or more. Trail distance and difficulty appear only when our trail file, or the sourced notes that override it, has them. A park link appears when our <a href="/national-parks">national park guides</a> include that park.</p>
       {sections.map((s, idx) => {
         const letter = s.name[0];
@@ -224,6 +228,7 @@ const schema = [
           <section id={s.anchor} aria-labelledby={`${s.anchor}-h`}>
             {showLetter && <h3 class="letter" id={`letter-${letter}`}>{letter}</h3>}
             <h3 id={`${s.anchor}-h`}>{s.url ? <a href={s.url}>{s.name}</a> : s.name}</h3>
+            {statePosts.has(s.slug) && <p class="state-post-link"><a href={statePosts.get(s.slug).url}>{statePosts.get(s.slug).title} →</a></p>}
             <p>{STATE_NOTES[s.slug]}</p>
             {s.tallest ? (
               <p class="compare-line"><strong>Compared with the national figures:</strong> {s.tallest.name} at {heightText(s.tallest)} is {s.yosemiteShare}% the height of Yosemite Falls ({YOSEMITE_FEET.toLocaleString('en-US')} ft) and {s.catalogShare}% of the 2,953-foot catalog figure for Oloʻupena Falls.{catalogByState[s.name] && s.tallest.feet !== catalogByState[s.name] ? ` The 2008 catalog’s tallest total filed under ${s.name} is ${catalogByState[s.name].toLocaleString('en-US')} ft, and it is not the number in this rank.` : ''}</p>
@@ -318,4 +323,6 @@ const schema = [
   .fall-rank .meta { display: flex; flex-wrap: wrap; gap: 6px 12px; color: var(--slate-soft); font-size: 0.88rem; margin: 4px 0; }
   .fall-rank .src { font-size: 0.88rem; margin: 4px 0; }
   #state-sort { margin: 8px 0 12px; }
+  .state-post-link { margin: 4px 0 8px; font-weight: 600; }
+  .state-posts-intro { font-size: 0.95rem; }
 </style>

@@ -11,6 +11,7 @@ import { getHowManyPages } from '../lib/how-many.mjs';
 import { howManyImage } from '../lib/how-many-images.mjs';
 import { getFoliagePages, getFoliageHub } from '../lib/foliage.mjs';
 import { fishPages } from '../lib/fish.mjs';
+import { getLargestStatePosts } from '../lib/largest-state-posts.mjs';
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 export function GET() {
@@ -20,6 +21,7 @@ export function GET() {
   const entries = [
     ...staticPagePaths().map((p) => ({ loc: p, lastmod: today, img: null })),
     ...posts.map((p) => ({ loc: p.url, lastmod: p.updated.toISOString().slice(0, 10), img: `/images/gen${p.url}.webp` })),
+    ...getLargestStatePosts().map((p) => ({ loc: p.url, lastmod: p.date.toISOString().slice(0, 10), img: p.photo.src })),
     ...getHowManyPages().map((p) => ({ loc: p.url, lastmod: p.date, img: howManyImage(p.slug).src })),
     ...[...getStateLists(), ...getCapitalLists(), getSmallest(), getRoadside()].map((p) => ({ loc: p.url, lastmod: today, img: `/images/gen${p.url}.webp` })),
     { loc: '/find', lastmod: today, img: null },

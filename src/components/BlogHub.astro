@@ -4,6 +4,7 @@ import PageBand from './PageBand.astro';
 import { getFeed, pageCount, pageUrl, PER_PAGE } from '../lib/blogfeed.mjs';
 import { getPosts } from '../lib/blog.mjs';
 import { getHowManyPages } from '../lib/how-many.mjs';
+import { getLargestStatePosts } from '../lib/largest-state-posts.mjs';
 import { featuredPhoto } from '../lib/photos.mjs';
 import { SITE } from '../config.mjs';
 interface Props { page: number }
@@ -55,6 +56,15 @@ const schema = [{ '@type': 'Blog', name: 'WaterfallsNearYou Guides', url: `${SIT
       <p class="muted">Named Falls features from the USGS GNIS, ranked in <a href="/blog/states-with-the-most-waterfalls">which state has the most waterfalls</a>. States with fewer than 10 named falls are covered there instead of on a separate page.</p>
       <ul class="essentials">
         {getHowManyPages().map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+      </ul>
+    </section>
+  )}
+    {page === 1 && (
+    <section class="wrap section-sm" aria-labelledby="largest-state-h">
+      <h2 id="largest-state-h">Largest waterfalls in each state (2026)</h2>
+      <p class="muted">Every state’s largest waterfalls, gathered in <a href="/blog/largest-waterfalls-in-the-us-by-state">Largest Waterfalls in the United States, by State</a>.</p>
+      <ul class="essentials">
+        {getLargestStatePosts().map((p) => <li><a href={p.url}>{p.title}</a></li>)}
       </ul>
     </section>
   )}

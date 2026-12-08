@@ -1,0 +1,130 @@
+---
+// "Largest Waterfalls in [State] 2026" posts, one per state.
+import Base from '../../layouts/Base.astro';
+import PageBand from '../../components/PageBand.astro';
+import Byline from '../../components/Byline.astro';
+import { getLargestStatePosts, HUB_URL } from '../../lib/largest-state-posts.mjs';
+import { SITE } from '../../config.mjs';
+
+export function getStaticPaths() {
+  return getLargestStatePosts().map((p) => ({ params: { state: p.slug }, props: { slug: p.slug } }));
+}
+const post = getLargestStatePosts().find((p) => p.slug === Astro.props.slug);
+const published = post.date.toISOString();
+const abs = (u) => (u.startsWith('http') ? u : `${SITE.url}${u}`);
+const crumbs = [{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: post.title, url: post.url }];
+const fmt = (n) => n.toLocaleString('en-US');
+const sources = [];
+for (const f of post.falls) if (!sources.some((s) => s[1] === f.src[1])) sources.push(f.src);
+const faqs = post.falls.length
+  ? [
+      { q: `What is the largest waterfall in ${post.name}?`, a: `${post.falls[0].name} tops this list at ${post.falls[0].approx ? 'about ' : ''}${fmt(post.falls[0].feet)} feet (${post.falls[0].src[0]}). Heights depend on where a fall is measured, and sources sometimes disagree; each fall below names its source.` },
+      { q: `How are the heights on this page sourced?`, a: `Heights come from the World Waterfall Database’s tallest-waterfalls list for ${post.name}, or from a National Park Service, Forest Service, state park or USGS gazetteer page where that source is named. Many database figures are lidar estimates, and unconfirmed entries are marked in the database.` },
+    ]
+  : [
+      { q: 'Does Delaware have any waterfalls?', a: 'No waterfall of real size. The World Waterfall Database lists one Delaware entry, Rockland Falls near Wilmington, at 5 feet, and marks it disqualified as too small to count as a waterfall.' },
+    ];
+const schema = [
+  {
+    '@type': 'BlogPosting',
+    headline: post.title,
+    description: post.description,
+    image: abs(post.photo.src),
+    datePublished: published,
+    dateModified: published,
+    articleSection: 'Data',
+    mainEntityOfPage: `${SITE.url}${post.url}`,
+    author: { '@type': 'Person', name: 'David F.', url: `${SITE.url}/about` },
+    publisher: { '@id': `${SITE.url}/#organization` },
+    about: { '@type': 'State', name: post.name },
+  },
+  ...(post.falls.length ? [{
+    '@type': 'ItemList',
+    name: post.title,
+    numberOfItems: post.falls.length,
+    itemListElement: post.falls.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.name, ...(f.dir && !f.dir.includes('#') ? { url: abs(f.dir) } : {}) })),
+  }] : []),
+  { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={`${post.title} | WaterfallsNearYou`} description={post.description} image={post.photo.src} imageAlt={post.photo.alt} type="article" published={published} modified={published} breadcrumbs={crumbs} bandCrumbs schema={schema} preloadImage={post.photo.src}>
+  <PageBand title={post.title} crumbs={crumbs} narrow />
+  <article class="wrap narrow">
+    <figure class="post-hero">
+      <img src={post.photo.src} srcset={post.photo.srcset} sizes={post.photo.sizes} alt={post.photo.alt} width={post.photo.width || 1200} height={post.photo.height || 630} fetchpriority="high" decoding="async" />
+      {post.photo.credit && (
+        <figcaption>
+          Photo: <a href={post.photo.sourceUrl} rel="noopener">{post.photo.credit}</a>{post.photo.license ? <>, {post.photo.licenseUrl ? <a href={post.photo.licenseUrl} rel="noopener">{post.photo.license}</a> : post.photo.license}</> : ''}
+        </figcaption>
+      )}
+    </figure>
+    <Byline published={post.date} updated={post.date} minutes={post.minutes} />
+
+    <p class="hub-back">Part of our national guide: <a href={HUB_URL}>Largest Waterfalls in the United States, by State</a>{post.stateUrl && <> · <a href={post.stateUrl}>All waterfalls in {post.name}</a></>}</p>
+
+    <div class="prose">
+      {post.intro.map((p) => <p set:html={p} />)}
+
+      {post.falls.length > 0 && (
+        <>
+          <h2 id="list">The largest waterfalls in {post.name}</h2>
+          {post.thin && <p class="thin-note">{post.name} has few notable waterfalls, so this list is short.</p>}
+          <ol class="lsp-list">
+            {post.falls.map((f, i) => (
+              <li id={`w${i + 1}`}>
+                <div class="lsp-head">
+                  <h3>{f.dir ? <a href={f.dir}>{f.name}</a> : f.name}</h3>
+                  <span class="lsp-ht">{f.approx ? 'about ' : ''}{fmt(f.feet)} ft</span>
+                </div>
+                <div class="lsp-meta">
+                  <span>{f.place}</span>
+                  {f.access && <span class="lsp-access">{f.access}</span>}
+                </div>
+                <p set:html={f.desc} />
+                <p class="lsp-src">Height source: <a href={f.src[1]} rel="noopener">{f.src[0]}</a></p>
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+
+      {post.extra.map((e) => <p set:html={e} />)}
+
+      <h2 id="visiting-tips">Visiting tips for 2026</h2>
+      <p set:html={post.tips} />
+
+      <h2 id="faq">Frequently asked questions</h2>
+      {faqs.map((f) => (
+        <>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </>
+      ))}
+
+      {sources.length > 0 && (
+        <>
+          <h2 id="sources">Sources</h2>
+          <ul class="lsp-sources">
+            {sources.map((s) => <li><a href={s[1]} rel="noopener">{s[0]}</a></li>)}
+          </ul>
+        </>
+      )}
+
+      <h2 id="more">More largest-waterfall guides</h2>
+      <p>Back to the hub: <a href={HUB_URL}>Largest Waterfalls in the United States, by State</a>. Neighboring states: {post.neighbors.map((n, i) => <>{i ? ', ' : ''}<a href={n.url}>Largest Waterfalls in {n.name} 2026</a></>)}.</p>
+    </div>
+  </article>
+</Base>
+<style>
+  .hub-back { background: var(--mist); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 18px 0 8px; font-size: 0.95rem; }
+  .lsp-list { list-style: none; padding: 0; counter-reset: lsp; }
+  .lsp-list > li { border-top: 1px solid var(--line); padding: 16px 0 8px; counter-increment: lsp; }
+  .lsp-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .lsp-head h3 { margin: 0; }
+  .lsp-head h3::before { content: counter(lsp) ". "; color: var(--slate-soft); }
+  .lsp-ht { font-weight: 700; white-space: nowrap; }
+  .lsp-meta { display: flex; flex-wrap: wrap; gap: 6px 12px; color: var(--slate-soft); font-size: 0.9rem; margin: 4px 0; }
+  .lsp-access { border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; }
+  .lsp-src { font-size: 0.88rem; }
+  .thin-note { font-style: italic; }
+</style>
