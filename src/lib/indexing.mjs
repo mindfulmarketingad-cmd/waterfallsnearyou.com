@@ -7,7 +7,7 @@
 // where the list itself is the content, but they are noindexed and do not carry ads.
 import { loadData, staticPagePaths } from './core.mjs';
 import { getPosts } from './blog.mjs';
-import { getSmallest, getRoadside } from './bestof.mjs';
+import { getSmallest, getRoadside, getStateLists, getCapitalLists } from './bestof.mjs';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { tripFacts } from './tripfacts.mjs';
@@ -38,6 +38,10 @@ export function indexableUrls() {
     ...staticPagePaths().filter((p) => !NOINDEX_STATIC.has(p)),
     ...getPosts().map((p) => p.url),
     ...largestStatePostPaths(),
+    // State and capital list posts (best / most beautiful / must-see / hikes / most visited / capital-city
+    // "best waterfalls") are 1,000+ word guides; re-indexed for AdSense review.
+    ...getStateLists().map((p) => p.url),
+    ...getCapitalLists().map((p) => p.url),
     getSmallest().url,
     getRoadside().url,
     '/find',
