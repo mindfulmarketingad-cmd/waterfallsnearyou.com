@@ -25,7 +25,8 @@ Every imported record also gets `/partners/[business-name]`, which redirects to 
 ## URL structure
 
 ```
-/                                   Home (video hero, location-aware carousel, FAQs)
+/                                   Home (Find Waterfalls hero, top 10 by state, FAQs)
+/nearme                             Nearby finder results (noindex; not in sitemap.xml)
 /states  ->  /states/[state]        State hubs (listicle, town grid, counties, A-Z)
 /[state]/[city]                     Town hubs (numbered listicle ranked by distance)
 /[state]/[city]/[listing]           Waterfall pages

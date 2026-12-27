@@ -23,7 +23,7 @@ export const MIN_REVIEWS = 25;
 export const MIN_USGS_TEXT = 200;
 export const MIN_CITY_LISTINGS = 3;
 // /search is a utility page. /maps/thank-you is the post-checkout download page.
-const NOINDEX_STATIC = new Set(['/search', '/maps/thank-you']);
+const NOINDEX_STATIC = new Set(['/search', '/maps/thank-you', '/nearme']);
 
 // A hand-checked trip-facts entry (data/trip-facts.json) with sources also counts as real content.
 export const richListing = (l) =>
