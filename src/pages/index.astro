@@ -1,32 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
-import SearchForm from '../components/SearchForm.astro';
-import ListingCard from '../components/ListingCard.astro';
 import Faq from '../components/Faq.astro';
-import Icon from '../components/Icon.astro';
-import StateTiles from '../components/StateTiles.astro';
-import { loadData, imageFor } from '../lib/core.mjs';
-import { getPosts } from '../lib/blog.mjs';
+import { loadData } from '../lib/core.mjs';
 import { fmtNum } from '../lib/format.mjs';
 import { SITE } from '../config.mjs';
-import Photo from '../components/Photo.astro';
-import { featuredPhoto, pagePhoto } from '../lib/photos.mjs';
-import { getFind } from '../lib/find.mjs';
-import { publishedCity, publishedListing } from '../lib/publish.mjs';
-import { getParks, parkQualifies } from '../lib/parks.mjs';
-const splitPhoto = pagePhoto('/states', [...loadData().listings].filter((l) => l.os?.photo).sort((a, b) => b.os.reviews - a.os.reviews).slice(3));
+import { topWaterfallsByState } from '../lib/top-by-state.mjs';
 
 const { listings, states, cities } = loadData();
-const featured = listings.filter(publishedListing).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name)).slice(0, 12);
-const townGuides = cities.filter(publishedCity);
 const ranked = [...states].sort((a, b) => b.listings.length - a.listings.length);
-const posts = getPosts();
-const pick = (slug) => posts.find((p) => p.slug === slug) || posts[0];
-const trio = [pick('waterfall-safety-tips'), pick('best-time-to-visit-waterfalls'), pick('waterfall-photography-tips')];
-const title = 'Waterfalls Near Me | Hidden Locations For Scenic Hikes';
-const description = `Find waterfalls near you. Browse ${fmtNum(listings.length)} waterfalls in ${states.length - 1} states plus DC, with maps, GPS coordinates, directions and nearby towns.`;
+const topByState = topWaterfallsByState();
+const letters = [...new Set(topByState.map((s) => s.letter))];
+const title = 'Waterfalls Near Me | Find Local Waterfalls Instantly';
+const description = `Find waterfalls near you. Tap Find Waterfalls to list the closest of ${fmtNum(listings.length)} named falls, or browse the top-rated waterfalls in every state.`;
 const faqs = [
-  { q: 'How do I find waterfalls near me?', a: `Allow location access on this page and we will list the closest named waterfalls to you, or type your town into the search bar. You can also browse <a href="/states">waterfalls by state</a> and open your nearest town to see every waterfall ranked by distance.` },
+  { q: 'How do I find waterfalls near me?', a: `Tap <strong>Find Waterfalls</strong> and we open a nearby results page with the closest named waterfalls first, plus distance, rating and directions. If location is blocked, search by city, state or waterfall name. You can also browse <a href="/states">waterfalls by state</a> and open your nearest town to see every waterfall ranked by distance.` },
+  { q: 'How does WaterfallsNearYou rank the top 10 waterfalls in each state?', a: `Each state list uses published waterfalls from our directory. We rank them with a review-weighted score: (rating times review count plus 4.2 times 20) divided by (review count plus 20). That pulls a thin rating toward 4.2 until the fall has enough reviews, so a 5.0 with one review does not outrank a well-reviewed 4.8. Ties go to the waterfall with more reviews. If a state has fewer than 10 published waterfall pages, we show every published fall we have and do not invent extras.` },
   { q: 'How many waterfalls are listed on WaterfallsNearYou?', a: `We list ${fmtNum(listings.length)} waterfalls: ${fmtNum(listings.filter((l) => l.source === 'gnis').length)} officially named falls from the USGS Geographic Names Information System plus ${fmtNum(listings.filter((l) => l.source === 'outscraper').length)} added from Google Maps listings, grouped around ${fmtNum(cities.length)} towns in ${states.length - 1} states and the District of Columbia.` },
   { q: 'Which state has the most waterfalls?', a: `${ranked[0].name} has the most waterfalls in our directory (${ranked[0].listings.length}), followed by ${ranked[1].name} (${ranked[1].listings.length}) and ${ranked[2].name} (${ranked[2].listings.length}). Read <a href="/blog/states-with-the-most-waterfalls">states with the most named waterfalls</a>.` },
   { q: 'When is the best time to visit a waterfall?', a: 'Most waterfalls flow strongest in spring during snowmelt and after a few days of steady rain. Late summer and drought periods can reduce some falls to a trickle. See <a href="/blog/best-time-to-visit-waterfalls">the best time to visit waterfalls</a>.' },
@@ -37,166 +25,72 @@ const schema = [
   { '@type': 'WebPage', name: title, url: SITE.url, description, primaryImageOfPage: `${SITE.url}/media/hero-landscape.webp` },
   { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) },
 ];
-const findTypes = getFind();
-const parkGuides = getParks().filter(parkQualifies).sort((a, b) => b.falls.length - a.falls.length);
 ---
 <Base title={title} description={description} image="/media/hero-landscape.webp" imageAlt="A waterfall pouring into a green swimming hole surrounded by wildflowers" schema={schema}>
-  <section class="hero">
-    <video id="hero-video" class="hero-video" autoplay muted loop playsinline preload="none" poster="/media/hero-landscape.webp" aria-hidden="true" data-landscape="/media/hero-landscape.mp4" data-portrait="/media/hero-portrait.mp4" data-portrait-poster="/media/hero-portrait.webp"></video>
-    <div class="hero-shade"></div>
-    <div class="wrap hero-inner">
-      <h1><span class="h1-main">Waterfalls Near Me</span> <span class="h1-sub">| Hidden Locations For Scenic Hikes</span></h1>
-      <p class="hero-lead">Search {fmtNum(listings.length)} waterfalls across the United States, from roadside cascades to backcountry plunges.</p>
-      <SearchForm id="home-q" />
-      <p class="hero-links">Popular: {ranked.slice(0, 5).map((s, i) => <>{i ? ' · ' : ''}<a href={s.url}>{s.name}</a></>)}</p>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <p>Whether you are a seasoned hiker, a parent looking for a family-friendly walk, or chasing a cool mountain stream on a hot day, <strong>there is a waterfall near you.</strong></p>
-    </div>
-  </section>
-
-  <section class="section-sm" aria-labelledby="near-you">
-    <div class="wrap">
-      <div class="near-head">
-        <div>
-          <span class="eyebrow">Tailored to your location</span>
-          <h2 id="near-you">Waterfalls Near You</h2>
-          <p id="near-status" class="muted" role="status" aria-live="polite">Popular waterfalls across the country. Allow location to see the falls closest to you.</p>
-        </div>
-        <div class="near-actions">
-          <button class="btn btn-outline" type="button" id="use-location"><Icon name="locate" />Use my location</button>
-          <button class="carousel-btn" type="button" data-dir="-1" aria-label="Previous waterfalls"><Icon name="arrowL" /></button>
-          <button class="carousel-btn" type="button" data-dir="1" aria-label="Next waterfalls"><Icon name="arrowR" /></button>
-        </div>
+  <section class="finder-hero">
+    <div class="wrap finder-hero-inner">
+      <h1>Find Waterfalls Near Me</h1>
+      <p class="finder-lead">{fmtNum(listings.length)} waterfalls. Closest first.</p>
+      <div class="finder-actions">
+        <button class="btn btn-green finder-primary" type="button" id="find-waterfalls">Find Waterfalls</button>
+        <button class="btn btn-outline finder-lucky" type="button" id="feeling-lucky">I'm Feeling Lucky</button>
       </div>
-      <div class="carousel" id="carousel" tabindex="0" aria-label="Waterfalls near you">
-        {featured.map((l) => <div class="slide"><ListingCard listing={l} /></div>)}
+      <div class="geo-slot" id="geo-slot">
+        <p class="geo-line" id="geo-line" hidden></p>
       </div>
-      <p id="near-more" class="small" style="margin-top:12px"></p>
+      <p class="hero-status muted small" id="hero-status" role="status" aria-live="polite"></p>
     </div>
   </section>
 
-  <section class="split split-image" style={`--bg:url(${splitPhoto.src})`}>
-    <div class="wrap split-inner">
-      <div class="split-copy">
-        <span class="eyebrow light">Explore the directory</span>
-        <h2>Visit {fmtNum(listings.length)} waterfalls in {states.length - 1} states and DC</h2>
-        <p>From the glacier-carved valleys of the Pacific Northwest to the Blue Ridge escarpment and the ledges of the Great Lakes, every named waterfall in the federal gazetteer is listed with coordinates. Falls with visitor ratings, a written USGS record, or a checked trip guide also have their own page.</p>
-        <a class="btn btn-light" href="/states">Browse waterfalls by state</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="grid-3">
-        <article class="card">
-          <Photo photo={featuredPhoto(trio[0].url)} />
-          <div class="body"><h3><a href={trio[0].url}>Stay safe around falling water.</a></h3><p>Slick rock, cold water and strong currents catch visitors off guard every year. Learn the rules experienced hikers follow.</p></div>
-        </article>
-        <article class="card">
-          <Photo photo={featuredPhoto(trio[1].url)} />
-          <div class="body"><h3><a href={trio[1].url}>Time your visit for peak flow.</a></h3><p>Snowmelt, rainfall and season decide whether a waterfall roars or trickles. Here is how to plan around it.</p></div>
-        </article>
-        <article class="card">
-          <Photo photo={featuredPhoto(trio[2].url)} />
-          <div class="body"><h3><a href={trio[2].url}>Photograph silky water.</a></h3><p>Shutter speed, filters and overcast light make the difference between a snapshot and a frame worth printing.</p></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="bg-mist section">
+  <section class="section" aria-labelledby="top-by-state">
     <div class="wrap">
       <span class="eyebrow">Browse by state</span>
-      <h2>Find Waterfalls in Your State</h2>
-      <StateTiles states={states} />
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="types-h">
-    <div class="wrap">
-      <span class="eyebrow">Browse by type</span>
-      <h2 id="types-h">Find Waterfalls by Type</h2>
-      <ul class="type-grid">
-        {findTypes.map((t) => (
-          <li>
-            <a href={t.url}>
-              <strong>{t.name}</strong>
-              <span class="type-blurb">{t.blurb}</span>
-              <span class="type-count">{t.pages.length ? `${t.pages.length} state ${t.pages.length === 1 ? 'list' : 'lists'}` : 'Nationwide list'}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-      <p style="margin-top:20px"><a class="btn btn-outline" href="/find">All waterfall types</a> <a class="btn btn-outline" href="/waterfalls-near">Waterfalls near big cities</a> <a class="btn btn-outline" href="/national-parks">National park waterfalls</a></p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap grid-2 about-split">
-      <div>
-        <span class="eyebrow">Why we built this</span>
-        <h2>Hidden locations, real coordinates</h2>
-        <p>Most waterfall lists repeat the same famous falls. We started from the official federal record instead: the U.S. Geological Survey's Geographic Names Information System, which catalogs every officially named waterfall in the country, including hundreds that rarely appear in guidebooks.</p>
-        <p>Each waterfall is matched to its nearest town. Open a state to see every named fall, or open a town guide where several falls have enough information to plan a visit. Listings with their own page include GPS coordinates, the USGS topographic map name, nearby landmarks and one-tap directions.</p>
-        <a class="btn btn-primary" href="/about">About WaterfallsNearYou</a>
-      </div>
-      <figure class="about-photo">
-        <img src="/media/waterfall-swimming-hole.webp" alt="A waterfall spilling into a wide green pool with yellow wildflowers in the foreground" width="800" height="1422" loading="lazy" />
-      </figure>
-    </div>
-  </section>
-
-  <section class="bg-slate section">
-    <div class="wrap">
-      <div class="stats">
-        <div><strong>{fmtNum(listings.length)}</strong><span>waterfalls listed</span></div>
-        <div><strong>{states.length - 1}</strong><span>states plus DC</span></div>
-        <div><strong>{fmtNum(townGuides.length)}</strong><span>town guides</span></div>
-        <div><strong>{ranked[0].listings.length}</strong><span>waterfalls in {ranked[0].name}</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-sm">
-    <div class="wrap">
-      <div class="gear-cta">
-        <div>
-          <span class="eyebrow">Gear up for the trail</span>
-          <h2>Shop Hiking Gear Before Your Next Waterfall Hike</h2>
-          <p>Wet rock, creek crossings and spray zones call for the right kit. Pick up grippy hiking boots, a daypack, a water filter, rain layers and trekking poles before you head out.</p>
-          <a class="btn btn-light" href={SITE.gearUrl} rel="sponsored nofollow noopener" target="_blank">Shop Hiking Gear</a>
-          <p class="gear-note">As an Amazon Associate we earn from qualifying purchases.</p>
-        </div>
-        <ul class="gear-list">
-          <li>Hiking boots with real grip</li>
-          <li>Daypacks and hydration</li>
-          <li>Water shoes for creeks</li>
-          <li>Rain shells and layers</li>
-          <li>Trekking poles</li>
-          <li>Headlamps and first aid</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <span class="eyebrow">From the blog</span>
-      <h2>Plan a Better Waterfall Hike</h2>
-      <div class="grid-3">
-        {posts.slice(0, 6).map((p) => (
-          <article class="card">
-            <Photo photo={featuredPhoto(p.url)} />
-            <div class="body"><span class="eyebrow">{p.category}</span><h3><a href={p.url}>{p.title}</a></h3><p>{p.description}</p></div>
+      <h2 id="top-by-state">Top 10 Waterfalls by State</h2>
+      <p class="lead">Each list ranks published waterfalls in our directory by Google rating, weighted so a handful of reviews cannot outrank a well-reviewed fall. Jump to a state below, then use Find Waterfalls above for the closest falls to you.</p>
+      <nav class="az-chips" aria-label="Jump to a state">
+        {letters.map((letter) => <a class="chip" href={`#letter-${letter}`}>{letter}</a>)}
+      </nav>
+      <div class="state-top-grid">
+        {topByState.map((state) => (
+          <article class="state-top-card" id={`state-${state.slug}`}>
+            {state.letter && topByState.find((s) => s.letter === state.letter) === state ? <span class="letter-anchor" id={`letter-${state.letter}`}></span> : null}
+            <h3>
+              <a href={state.url}>
+                {state.items.length >= 10 ? `Top 10 Waterfalls in ${state.name}` : state.items.length ? `Top ${state.items.length} Waterfall${state.items.length === 1 ? '' : 's'} in ${state.name}` : `Waterfalls in ${state.name}`}
+              </a>
+            </h3>
+            {state.items.length ? (
+              <ol>
+                {state.items.map((item) => (
+                  <li>
+                    <a href={item.href}>{item.name}</a>
+                    <span>{item.city}{item.rating ? ` · ${item.rating.toFixed(1)} · ${fmtNum(item.reviews)} reviews` : ''}</span>
+                  </li>
+                ))}
+              </ol>
+            ) : (
+              <p class="muted small">Open the {state.name} guide for every named waterfall in the directory.</p>
+            )}
+            <p class="state-top-more"><a href={state.url}>All {fmtNum(state.total)} waterfalls in {state.name}</a></p>
           </article>
         ))}
       </div>
-      <p style="margin-top:24px"><a class="btn btn-outline" href="/blog">All articles</a></p>
+    </div>
+  </section>
+
+  <section class="bg-mist section-sm">
+    <div class="wrap">
+      <h2>More ways to explore</h2>
+      <ul class="tile-list">
+        <li><a href="/states"><span>Waterfalls by state</span></a></li>
+        <li><a href="/map"><span>Waterfall map</span></a></li>
+        <li><a href="/find"><span>Find by type</span></a></li>
+        <li><a href="/national-parks"><span>National parks</span></a></li>
+        <li><a href="/waterfalls-near"><span>Near big cities</span></a></li>
+        <li><a href="/fall-foliage"><span>Fall foliage</span></a></li>
+        <li><a href="/blog"><span>Waterfall guides</span></a></li>
+        <li><a href="/search"><span>Search the directory</span></a></li>
+      </ul>
     </div>
   </section>
 
@@ -206,112 +100,37 @@ const parkGuides = getParks().filter(parkQualifies).sort((a, b) => b.falls.lengt
 </Base>
 
 <style>
-  .hero { position: relative; min-height: min(86vh, 760px); display: flex; align-items: center; color: #fff; overflow: hidden; background: #2f3a36 url('/media/hero-landscape.webp') center / cover no-repeat; }
-  .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .hero-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30, 34, 37, 0.35) 0%, rgba(30, 34, 37, 0.55) 60%, rgba(30, 34, 37, 0.7) 100%); }
-  .hero-inner { position: relative; padding-top: 80px; padding-bottom: 80px; }
-  .hero h1 { color: #fff; max-width: 820px; margin-bottom: 14px; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35); }
-  .h1-main { display: block; font-size: clamp(2.6rem, 6.5vw, 4.6rem); line-height: 1.02; }
-  .h1-sub { display: block; font-size: clamp(1.2rem, 2.6vw, 1.75rem); font-weight: 500; margin-top: 10px; color: #eef3f1; }
-  .hero-lead { font-size: 1.15rem; max-width: 600px; color: #f1f4f3; margin-bottom: 24px; }
-  .hero-links { margin-top: 16px; font-size: 0.95rem; color: #e4ebe8; }
-  .hero-links a { color: #fff; }
-  .band { background: var(--slate); color: #fff; text-align: center; padding: 34px 0; }
-  .band p { max-width: 820px; margin: 0 auto; font-family: var(--font-head); font-size: 1.25rem; font-style: italic; }
-  .near-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 18px; }
-  .near-head h2 { margin-bottom: 4px; }
-  .near-head p { margin: 0; }
-  .near-actions { display: flex; gap: 8px; align-items: center; }
-  .carousel-btn { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--line); background: #fff; color: var(--slate); display: grid; place-items: center; cursor: pointer; }
-  .carousel-btn:hover { border-color: var(--slate); }
-  .carousel-btn svg { width: 20px; height: 20px; }
-  .carousel { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 20px) / 4); gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 4px 2px 14px; scrollbar-width: thin; }
-  .slide { scroll-snap-align: start; display: flex; }
-  .slide :global(.card) { width: 100%; }
-  @media (max-width: 960px) { .carousel { grid-auto-columns: calc((100% - 20px) / 2.2); } }
-  @media (max-width: 560px) { .carousel { grid-auto-columns: 82%; } }
-  .split { position: relative; color: #fff; background: var(--slate-dark); }
-  .split-image::before { content: ''; position: absolute; inset: 0; background: var(--bg) center / cover; opacity: 0.35; }
-  .split-inner { position: relative; padding-top: 90px; padding-bottom: 90px; }
-  .split-copy { max-width: 560px; }
-  .split h2 { color: #fff; }
-  .eyebrow.light { color: #cfe3d8; }
-  .about-split { align-items: center; }
-  .about-photo { margin: 0; }
-  .about-photo img { border-radius: var(--radius); width: 100%; max-height: 520px; object-fit: cover; box-shadow: var(--shadow); }
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
-  .stats strong { display: block; font-family: var(--font-head); font-size: clamp(2rem, 4vw, 2.8rem); color: #fff; font-weight: 600; }
-  .stats span { color: #dbe2df; }
-  @media (max-width: 700px) { .stats { grid-template-columns: repeat(2, 1fr); } .hero { min-height: 640px; } }
+  .finder-hero { background: linear-gradient(180deg, #f4f7f5 0%, #fff 100%); border-bottom: 1px solid var(--line); }
+  .finder-hero-inner { text-align: center; padding-top: 72px; padding-bottom: 56px; max-width: 720px; }
+  .finder-hero h1 { margin-bottom: 10px; }
+  .finder-lead { color: var(--slate); font-size: 1.15rem; margin-bottom: 28px; }
+  .finder-actions { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .finder-primary, .finder-lucky { min-width: 220px; justify-content: center; padding: 14px 28px; font-size: 1.05rem; }
+  .geo-slot { min-height: 1.7em; margin-top: 18px; }
+  .geo-line { margin: 0; color: var(--slate); font-size: 0.98rem; }
+  .geo-line a { font-weight: 600; }
+  .hero-status { min-height: 1.4em; margin: 8px 0 0; }
+  .az-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 26px; }
+  .state-top-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .state-top-card { position: relative; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; padding: 18px 18px 16px; }
+  .state-top-card h3 { font-size: 1.12rem; margin-bottom: 10px; }
+  .state-top-card h3 a { color: var(--slate-dark); text-decoration: none; }
+  .state-top-card h3 a:hover { color: var(--forest); text-decoration: underline; }
+  .state-top-card ol { margin: 0; padding-left: 1.2em; }
+  .state-top-card li { margin: 0 0 8px; }
+  .state-top-card li a { font-weight: 600; color: var(--ink); text-decoration: none; }
+  .state-top-card li a:hover { color: var(--forest); text-decoration: underline; }
+  .state-top-card li span { display: block; color: var(--slate-soft); font-size: 0.86rem; }
+  .state-top-more { margin: 12px 0 0; font-size: 0.92rem; }
+  .letter-anchor { position: absolute; top: -80px; }
+  @media (max-width: 960px) { .state-top-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 620px) {
+    .finder-hero-inner { padding-top: 48px; padding-bottom: 40px; }
+    .state-top-grid { grid-template-columns: minmax(0, 1fr); }
+    .finder-primary, .finder-lucky { width: 100%; }
+  }
 </style>
 
 <script>
-  import { loadIndex, el, nearestPages, ipLocation, browserLocation, imageOf, store } from '../scripts/directory.js';
-
-  // Hero video: pick the orientation that fits the screen, skip it for reduced motion / data saver.
-  const video = document.getElementById('hero-video') as HTMLVideoElement;
-  const conn = (navigator as any).connection;
-  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || conn?.saveData;
-  if (video && !calm) {
-    const portrait = matchMedia('(max-aspect-ratio: 4/5)').matches;
-    if (portrait) video.poster = video.dataset.portraitPoster;
-    video.src = portrait ? video.dataset.portrait : video.dataset.landscape;
-    video.play().catch(() => {});
-  }
-
-  const carousel = document.getElementById('carousel');
-  const status = document.getElementById('near-status');
-  const more = document.getElementById('near-more');
-  document.querySelectorAll<HTMLButtonElement>('.carousel-btn').forEach((b) =>
-    b.addEventListener('click', () => carousel.scrollBy({ left: Number(b.dataset.dir) * carousel.clientWidth * 0.9 })),
-  );
-
-  const fmt = (d) => (d < 10 ? d.toFixed(1) : Math.round(d).toString());
-  const photoEl = (row) => {
-    const img = el('img', { src: imageOf(row), alt: row[12] ? `Photo of a waterfall near ${row[0]}` : `${row[0]} near ${row[2]}, ${row[3]}`, width: '1200', height: '630', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
-    const fig = el('figure', { class: 'photo' }, img, row[12] ? el('figcaption', { class: 'photo-cap' }, row[12]) : null);
-    img.addEventListener('error', () => { img.src = `/images/gen${row[1]}.webp`; fig.querySelector('figcaption')?.remove(); }, { once: true });
-    return fig;
-  };
-  const card = ({ row, d }) =>
-    el('div', { class: 'slide' },
-      el('article', { class: 'card' },
-        photoEl(row),
-        el('div', { class: 'body' },
-          el('h3', {}, el('a', { href: row[13] || row[1] }, row[0])),
-          el('div', { class: 'meta' }, `${row[2]}, ${row[3]} · ${fmt(d)} mi away`),
-        ),
-      ),
-    );
-
-  async function show(point, label) {
-    const index = await loadIndex();
-    const rows = nearestPages(index, point, 12);
-    if (!rows.length) return;
-    carousel.replaceChildren(...rows.map(card));
-    carousel.scrollTo({ left: 0 });
-    status.textContent = `The closest waterfalls with a full guide near ${label}, by straight-line distance.`;
-    const cityPath = rows[0].row[1].split('/').slice(0, 3).join('/');
-    const town = index.c.find((c) => c[4] === cityPath);
-    more.replaceChildren(...(town ? [el('a', { href: town[1] }, `See every waterfall near ${town[0]}, ${town[2]}`)] : []));
-  }
-
-  async function usePrecise() {
-    status.textContent = 'Finding your location...';
-    try {
-      const pos = await browserLocation();
-      store.set('wny-loc', { lat: +pos.lat.toFixed(3), lng: +pos.lng.toFixed(3), t: Date.now() });
-      await show(pos, 'your location');
-    } catch {
-      status.textContent = 'Location access was not available. Search for your town above instead.';
-    }
-  }
-  document.getElementById('use-location').addEventListener('click', usePrecise);
-
-  (async () => {
-    const saved = store.get('wny-loc');
-    if (saved && Date.now() - saved.t < 7 * 864e5) return show(saved, 'your saved location');
-    const ip = await ipLocation();
-    if (ip && (!ip.country || ip.country === 'US')) show(ip, ip.city ? `${ip.city}${ip.region ? `, ${ip.region}` : ''} (approximate)` : 'your approximate location');
-  })();
+  import '../scripts/home-finder.js';
 </script>

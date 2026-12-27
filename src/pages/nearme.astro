@@ -1,0 +1,101 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadData } from '../lib/core.mjs';
+import { fmtNum } from '../lib/format.mjs';
+
+const { listings } = loadData();
+const title = 'Waterfalls Near Me | Closest Waterfalls';
+const description = `See the closest waterfalls to your location, sorted by distance, with ratings and directions. Search ${fmtNum(listings.length)} named US waterfalls by city, state or name.`;
+---
+<Base title={title} description={description} image="/media/hero-landscape.webp" imageAlt="A waterfall pouring into a green swimming hole surrounded by wildflowers" noindex={true}>
+  <section class="wrap section-sm finder-page">
+    <h1>Waterfalls near you</h1>
+    <p class="lead">Closest first. Filter by rating or distance, or search a city, state, or waterfall name.</p>
+
+    <div class="finder-toolbar">
+      <button class="btn btn-outline" type="button" id="filter-toggle" aria-expanded="true" aria-controls="filter-panel">
+        <span class="filter-toggle-label">Hide filters</span>
+        <span class="filter-count" id="filter-count" hidden>0</span>
+      </button>
+      <button class="btn btn-green" type="button" id="finder-locate">Use my location</button>
+    </div>
+
+    <form class="finder-filters" id="finder-filters">
+      <div class="filter-panel" id="filter-panel">
+        <label>
+          Search
+          <input id="finder-q" name="q" type="search" maxlength="80" placeholder="City, state, or waterfall name" autocomplete="off" />
+        </label>
+        <label>
+          Minimum rating
+          <select id="finder-rating">
+            <option value="0">Any rating</option>
+            <option value="4">4.0+</option>
+            <option value="4.5">4.5+</option>
+          </select>
+        </label>
+        <label>
+          Distance
+          <select id="finder-distance">
+            <option value="0">Any distance</option>
+            <option value="10">Within 10 miles</option>
+            <option value="25">Within 25 miles</option>
+            <option value="50">Within 50 miles</option>
+            <option value="100">Within 100 miles</option>
+          </select>
+        </label>
+        <label class="finder-check">
+          <input id="finder-top" type="checkbox" />
+          4.5+ star waterfalls only
+        </label>
+        <button class="btn btn-outline" type="submit">Apply</button>
+      </div>
+    </form>
+
+    <div class="finder-loading" id="finder-loading">
+      <span class="finder-spinner" aria-hidden="true"></span>
+      <span>Finding waterfalls near you…</span>
+    </div>
+    <p id="finder-status" class="muted" role="status" aria-live="polite"></p>
+    <div class="finder-grid" id="finder-grid"></div>
+    <p id="finder-empty" class="muted" hidden>No waterfalls matched. Try another city or <a href="/states">browse by state</a>.</p>
+    <noscript>
+      <p>Nearby results need JavaScript. You can still <a href="/states">browse waterfalls by state</a> or <a href="/search">search the directory</a>.</p>
+    </noscript>
+  </section>
+</Base>
+
+<style is:global>
+  .finder-page { max-width: 1180px; }
+  .finder-toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 16px; }
+  .filter-count { display: inline-grid; place-items: center; min-width: 1.4em; height: 1.4em; padding: 0 6px; border-radius: 999px; background: var(--forest); color: #fff; font-size: 0.78rem; }
+  .finder-filters { margin-bottom: 18px; }
+  .filter-panel { display: grid; grid-template-columns: 2fr 1fr 1fr auto auto; gap: 12px; align-items: end; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--mist-2); }
+  .filter-panel label { display: flex; flex-direction: column; gap: 6px; font-size: 0.88rem; font-weight: 600; color: var(--slate-dark); }
+  .filter-panel input[type='search'], .filter-panel select { font: inherit; font-weight: 400; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; }
+  .finder-check { flex-direction: row !important; align-items: center; gap: 8px !important; font-weight: 500 !important; padding-bottom: 10px; }
+  .finder-loading { display: flex; align-items: center; gap: 10px; margin: 8px 0 12px; color: var(--slate); }
+  .finder-spinner { width: 18px; height: 18px; border: 2px solid var(--line); border-top-color: var(--forest); border-radius: 50%; animation: finder-spin 0.7s linear infinite; }
+  @keyframes finder-spin { to { transform: rotate(360deg); } }
+  .finder-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .finder-card { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+  .finder-card.is-top { border-color: #e2c56a; box-shadow: 0 0 0 1px #f3e2a8 inset; }
+  .finder-card img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; background: var(--mist); }
+  .finder-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; }
+  .finder-badge { align-self: flex-start; background: #f6e7b2; color: #6a5310; font-size: 0.78rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+  .finder-card h2 { font-size: 1.12rem; margin: 0; }
+  .finder-card h2 a { color: var(--slate-dark); text-decoration: none; }
+  .finder-card h2 a:hover { color: var(--forest); text-decoration: underline; }
+  .finder-meta { margin: 0; color: var(--slate-soft); font-size: 0.9rem; }
+  .finder-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .finder-actions .btn { padding: 8px 14px; font-size: 0.86rem; }
+  @media (max-width: 960px) {
+    .filter-panel { grid-template-columns: 1fr 1fr; }
+    .finder-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 620px) { .filter-panel { grid-template-columns: minmax(0, 1fr); } }
+</style>
+
+<script>
+  import '../scripts/nearme.js';
+</script>
