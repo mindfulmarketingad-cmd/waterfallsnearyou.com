@@ -22,6 +22,7 @@ import { tripFacts, tripRows } from '../../../lib/tripfacts.mjs';
 import { trailFor, trailRows, trailPlaceSchema } from '../../../lib/trails.mjs';
 import { cityHref, listingHref, publishedListing } from '../../../lib/publish.mjs';
 import { parkForListing } from '../../../lib/parks.mjs';
+import { hasListingCoords, listingMapLabel, googleMapsEmbedUrl } from '../../../lib/listing-map.mjs';
 import FishNearby from '../../../components/FishNearby.astro';
 import MapBookListingCta from '../../../components/MapBookListingCta.astro';
 import StayNearby from '../../../components/StayNearby.astro';
@@ -64,6 +65,9 @@ const nearest = l.nearby[0];
 const trip = tripFacts(l.url);
 const trail = trailFor(l.url);
 const park = parkForListing(l.url);
+const hasMap = hasListingCoords(l.lat, l.lng);
+const mapLabel = listingMapLabel(l);
+const mapEmbed = hasMap ? googleMapsEmbedUrl(l.lat, l.lng) : null;
 const hiking = trailRows(trail);
 const hideTrip = new Set();
 if (hiking.length && trip) {
@@ -137,9 +141,9 @@ const maxScore = os?.reviewsPerScore ? Math.max(...Object.values(os.reviewsPerSc
           <p class="rating unrated" title="No visitor ratings have been collected for this waterfall yet"><span class="stars empty" aria-hidden="true">☆☆☆☆☆</span><span class="count">Not yet rated</span></p>
         )}
         <div class="li-actions">
-          <a class="btn btn-green" href={directionsUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="route" />Get directions</a>
+          {hasMap && <a class="btn btn-green" href={directionsUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="route" />Get directions</a>}
           <MapBookListingCta stateSlug={l.stateSlug} />
-          <a class="btn btn-outline" href="#map"><Icon name="map" />View map</a>
+          {hasMap && <a class="btn btn-outline" href="#map"><Icon name="map" />View map</a>}
           <a class="btn btn-outline" href="#weather"><Icon name="clock" />Weather</a>
           {os?.site && <a class="btn btn-outline" href={os.site} rel="nofollow noopener ugc" target="_blank"><Icon name="globe" />Website</a>}
         </div>
@@ -200,23 +204,41 @@ const maxScore = os?.reviewsPerScore ? Math.max(...Object.values(os.reviewsPerSc
       <Conditions listing={l} />
       <WaterConditions listing={l} />
 
-      <h2 id="map">Map and Directions</h2>
-      <p>The marker shows the USGS-recorded position of {l.name}. Trailheads and parking can be some distance from the falls themselves, so plan your route with an up-to-date trail map.</p>
-      <div class="map-frame minimap" role="region" aria-label={`Map of ${l.name} and nearby waterfalls`}></div>
-      <script type="application/json" class="minimap-data" set:html={JSON.stringify({ center: [l.lng, l.lat], highlight: l.url, points: [l, ...l.nearby.slice(0, 10).map((n) => n.listing)].map(point) }).replace(/</g, '\\u003c')} />
-      <p class="small muted" style="margin-top:6px">Red marks {l.name}; green and gray markers are nearby waterfalls (tap for their pages).</p>
-      <div class="trail-info" hidden>
-        <h3>Trail Map</h3>
-        <p><span class="key key-trail"></span> Orange lines are the hiking trails and footpaths mapped around {l.name}<span class="trail-park" hidden>, and <span class="key key-park"></span> blue dots mark parking areas, which are often the trailhead</span>.<span class="trail-names" hidden> Named trails here: <strong class="trail-list"></strong>.</span></p>
-        <p class="small muted">Trail lines come from OpenStreetMap, a community-edited map, and may be incomplete or include unofficial paths. Check the land manager's current trail map and conditions before you go.</p>
-      </div>
-      <div class="li-actions" style="margin-top:14px">
-        <a class="btn btn-outline" href={directionsUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="route" />Google Maps</a>
-        <a class="btn btn-outline" href={appleMapsUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="pin" />Apple Maps</a>
-        {os?.locationLink && <a class="btn btn-outline" href={os.locationLink} rel="nofollow noopener" target="_blank"><Icon name="pin" />Google Maps listing</a>}
-        <a class="btn btn-outline" href={osmUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="map" />OpenStreetMap</a>
-        <a class="btn btn-outline" href={topoUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="mountain" />USGS topo viewer</a>
-      </div>
+      {hasMap && (
+        <>
+          <h2 id="map">Map and Directions</h2>
+          <p>The marker shows the USGS-recorded position of {l.name}. Trailheads and parking can be some distance from the falls themselves, so plan your route with an up-to-date trail map.</p>
+          <div class="map-frame minimap" role="region" aria-label={mapLabel} title={mapLabel}>
+            {mapEmbed && (
+              <noscript>
+                <iframe
+                  class="minimap-fallback"
+                  src={mapEmbed}
+                  title={mapLabel}
+                  width="100%"
+                  height="360"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </noscript>
+            )}
+          </div>
+          <script type="application/json" class="minimap-data" set:html={JSON.stringify({ center: [l.lng, l.lat], highlight: l.url, points: [l, ...l.nearby.slice(0, 10).map((n) => n.listing)].map(point) }).replace(/</g, '\\u003c')} />
+          <p class="small muted" style="margin-top:6px">Red marks {l.name}; green and gray markers are nearby waterfalls (tap for their pages).</p>
+          <div class="trail-info" hidden>
+            <h3>Trail Map</h3>
+            <p><span class="key key-trail"></span> Orange lines are the hiking trails and footpaths mapped around {l.name}<span class="trail-park" hidden>, and <span class="key key-park"></span> blue dots mark parking areas, which are often the trailhead</span>.<span class="trail-names" hidden> Named trails here: <strong class="trail-list"></strong>.</span></p>
+            <p class="small muted">Trail lines come from OpenStreetMap, a community-edited map, and may be incomplete or include unofficial paths. Check the land manager's current trail map and conditions before you go.</p>
+          </div>
+          <div class="li-actions" style="margin-top:14px">
+            <a class="btn btn-outline" href={directionsUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="route" />Get directions</a>
+            <a class="btn btn-outline" href={appleMapsUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="pin" />Apple Maps</a>
+            {os?.locationLink && <a class="btn btn-outline" href={os.locationLink} rel="nofollow noopener" target="_blank"><Icon name="pin" />Google Maps listing</a>}
+            <a class="btn btn-outline" href={osmUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="map" />OpenStreetMap</a>
+            <a class="btn btn-outline" href={topoUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="mountain" />USGS topo viewer</a>
+          </div>
+        </>
+      )}
 
       <StayNearby listing={l} />
 
@@ -301,7 +323,7 @@ const maxScore = os?.reviewsPerScore ? Math.max(...Object.values(os.reviewsPerSc
           <div><dt>County</dt><dd>{l.county ? `${l.county} County` : 'Not recorded'}</dd></div>
           <div><dt>State</dt><dd><a href={state.url}>{l.state}</a></dd></div>
           <div><dt>Nearest town</dt><dd><a href={cityHref(l.city)}>{l.city.name}</a> ({fmtMiles(l.cityMiles)})</dd></div>
-          <div><dt>Coordinates</dt><dd>{l.lat.toFixed(5)}, {l.lng.toFixed(5)}<br /><span class="muted small">{l.latText}, {l.lngText}</span></dd></div>
+          {hasMap && <div><dt>Coordinates</dt><dd>{l.lat.toFixed(5)}, {l.lng.toFixed(5)}<br /><span class="muted small">{l.latText}, {l.lngText}</span></dd></div>}
           {os?.plusCode && <div><dt>Plus code</dt><dd>{os.plusCode}</dd></div>}
           {os?.phone && <div><dt>Phone</dt><dd><a href={`tel:${os.phone.replace(/[^\d+]/g, '')}`}>{os.phone}</a></dd></div>}
           {os?.site && <div><dt>Website</dt><dd><a href={os.site} rel="nofollow noopener ugc" target="_blank">{new URL(os.site).hostname.replace(/^www\./, '')}</a></dd></div>}
@@ -361,6 +383,22 @@ const maxScore = os?.reviewsPerScore ? Math.max(...Object.values(os.reviewsPerSc
     border-radius: 8px;
     flex: none;
     background: var(--mist);
+  }
+  .minimap {
+    min-height: 240px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+  .minimap-fallback {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 240px;
+    border: 0;
+    background: var(--mist);
+  }
+  @media (max-width: 560px) {
+    .minimap, .minimap-fallback { min-height: 220px; }
   }
 </style>
 
