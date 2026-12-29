@@ -44,7 +44,7 @@ const allez = ready ? stay22AllezUrl({ lat: l.lat, lng: l.lng, campaign: STAY22_
 )}
 
 <style>
-  .stay-nearby { margin: 36px 0; }
+  .stay-nearby { margin: 36px 0; scroll-margin-top: 120px; }
   .stay-nearby-frame {
     position: relative;
     width: 100%;
@@ -77,6 +77,12 @@ const allez = ready ? stay22AllezUrl({ lat: l.lat, lng: l.lng, campaign: STAY22_
     if (!iframe || !src || iframe.getAttribute('src')) return;
     iframe.src = src;
   };
+  const jumpedToStay = () => location.hash === '#where-to-stay';
+  const revealFromHash = () => {
+    if (!jumpedToStay()) return;
+    frames.forEach(load);
+    document.getElementById('where-to-stay')?.scrollIntoView({ block: 'start' });
+  };
   if (frames.length) {
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver((entries) => {
@@ -90,5 +96,8 @@ const allez = ready ? stay22AllezUrl({ lat: l.lat, lng: l.lng, campaign: STAY22_
     } else {
       frames.forEach(load);
     }
+    revealFromHash();
+    window.addEventListener('hashchange', revealFromHash);
+    window.addEventListener('load', revealFromHash);
   }
 </script>
