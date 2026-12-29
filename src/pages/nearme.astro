@@ -58,6 +58,7 @@ const description = `See the closest waterfalls to your location, sorted by dist
     </div>
     <p id="finder-status" class="muted" role="status" aria-live="polite"></p>
     <div class="finder-grid" id="finder-grid"></div>
+    <p class="small muted stay-finder-note">Stays nearby links are affiliate links. If you book through Stay22 we may earn a commission at no extra cost to you. See our <a href="/disclaimer">disclaimer</a>.</p>
     <p id="finder-empty" class="muted" hidden>No waterfalls matched. Try another city or <a href="/states">browse by state</a>.</p>
     <noscript>
       <p>Nearby results need JavaScript. You can still <a href="/states">browse waterfalls by state</a> or <a href="/search">search the directory</a>.</p>
@@ -87,8 +88,10 @@ const description = `See the closest waterfalls to your location, sorted by dist
   .finder-card h2 a { color: var(--slate-dark); text-decoration: none; }
   .finder-card h2 a:hover { color: var(--forest); text-decoration: underline; }
   .finder-meta { margin: 0; color: var(--slate-soft); font-size: 0.9rem; }
-  .finder-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .finder-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; align-items: center; }
   .finder-actions .btn { padding: 8px 14px; font-size: 0.86rem; }
+  .finder-stays { font-size: 0.86rem; font-weight: 600; }
+  .stay-finder-note { margin-top: 18px; }
   @media (max-width: 960px) {
     .filter-panel { grid-template-columns: 1fr 1fr; }
     .finder-grid { grid-template-columns: minmax(0, 1fr); }
