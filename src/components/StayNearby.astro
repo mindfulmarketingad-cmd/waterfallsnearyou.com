@@ -1,0 +1,94 @@
+---
+// Lodging map for a waterfall page. Sits after directions so it stays below the fold.
+// The iframe src is assigned only when the reserved frame nears the viewport.
+import { stay22AllezUrl, stay22EmbedUrl, stayIntro, stayAddress, hasStayCoords, STAY22_CAMPAIGN, STAY22_EMBED_HEIGHT } from '../lib/stay22.mjs';
+
+interface Props { listing: any }
+const { listing: l } = Astro.props;
+const ready = hasStayCoords(l.lat, l.lng);
+const embed = ready ? stay22EmbedUrl({ lat: l.lat, lng: l.lng, campaign: STAY22_CAMPAIGN.waterfallPage, address: stayAddress(l), name: l.name }) : null;
+const allez = ready ? stay22AllezUrl({ lat: l.lat, lng: l.lng, campaign: STAY22_CAMPAIGN.waterfallPage }) : null;
+---
+{ready && embed && allez && (
+  <section class="stay-nearby" id="where-to-stay" aria-labelledby="stay-nearby-h">
+    <h2 id="stay-nearby-h">Where to Stay Near {l.name}</h2>
+    <p>{stayIntro(l)}</p>
+    <div class="stay-nearby-frame" data-stay-embed>
+      <iframe
+        class="stay-nearby-map stay-js"
+        data-stay-src={embed}
+        title={`Places to stay near ${l.name}`}
+        width="100%"
+        height={STAY22_EMBED_HEIGHT}
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+      <noscript>
+        <style is:inline>.stay-js{display:none!important}</style>
+        <iframe
+          class="stay-nearby-map"
+          src={embed}
+          title={`Places to stay near ${l.name}`}
+          width="100%"
+          height={STAY22_EMBED_HEIGHT}
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </noscript>
+    </div>
+    <p class="stay-nearby-cta">
+      <a class="btn btn-green" href={allez} rel="sponsored nofollow noopener" target="_blank">See stays near {l.name}</a>
+    </p>
+    <p class="stay-nearby-note">Stay links are affiliate links. If you book through Stay22 we may earn a commission at no extra cost to you. See our <a href="/disclaimer">disclaimer</a>.</p>
+  </section>
+)}
+
+<style>
+  .stay-nearby { margin: 36px 0; }
+  .stay-nearby-frame {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    min-height: 420px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--mist);
+    overflow: hidden;
+  }
+  .stay-nearby-map {
+    display: block;
+    width: 100%;
+    height: 420px;
+    border: 0;
+    background: var(--mist);
+  }
+  .stay-nearby-cta { margin: 16px 0 8px; }
+  .stay-nearby-note { margin: 0; font-size: 0.8rem; color: var(--slate-soft); }
+  @media (max-width: 560px) {
+    .stay-nearby-frame, .stay-nearby-map { height: 360px; min-height: 360px; }
+  }
+</style>
+
+<script>
+  const frames = document.querySelectorAll<HTMLElement>('[data-stay-embed]');
+  const load = (frame: HTMLElement) => {
+    const iframe = frame.querySelector<HTMLIFrameElement>('iframe[data-stay-src]');
+    const src = iframe?.dataset.staySrc;
+    if (!iframe || !src || iframe.getAttribute('src')) return;
+    iframe.src = src;
+  };
+  if (frames.length) {
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          load(entry.target as HTMLElement);
+          io.unobserve(entry.target);
+        }
+      }, { rootMargin: '240px' });
+      frames.forEach((frame) => io.observe(frame));
+    } else {
+      frames.forEach(load);
+    }
+  }
+</script>

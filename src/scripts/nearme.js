@@ -130,6 +130,17 @@ function card({ row, d }) {
   dir.target = '_blank';
   dir.textContent = 'Directions';
   actions.append(detail, dir);
+  const lat = Number(row[4]);
+  const lng = Number(row[5]);
+  if (Number.isFinite(lat) && Number.isFinite(lng) && !(lat === 0 && lng === 0)) {
+    const stays = document.createElement('a');
+    stays.className = 'finder-stays';
+    stays.href = `https://www.stay22.com/allez/roam?aid=mindfulmarketingagen&lat=${lat.toFixed(5)}&lng=${lng.toFixed(5)}&campaign=nearme_card`;
+    stays.rel = 'sponsored nofollow noopener';
+    stays.target = '_blank';
+    stays.textContent = 'Stays nearby';
+    actions.append(stays);
+  }
 
   body.append(title, meta, actions);
   article.append(img, body);

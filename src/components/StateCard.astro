@@ -6,6 +6,7 @@ import { stars, fmtNum, addressText, hoursSummary, directionsUrl, countyUrl, rat
 import { features, perfectFor, cardSummary, FEATURES } from '../lib/cards.mjs';
 import { heightOf, fmtHeight } from '../lib/heights.mjs';
 import { cityHref, listingHref } from '../lib/publish.mjs';
+import { hasStayCoords, stay22AllezUrl, STAY22_CAMPAIGN } from '../lib/stay22.mjs';
 interface Props { listing: any; rank: number }
 const { listing: l, rank } = Astro.props;
 const href = listingHref(l);
@@ -16,6 +17,7 @@ const hours = hoursSummary(l.os);
 const height = heightOf(l);
 const tags = (l.os?.reviewTags || []).slice(0, 4);
 const onerror = photo.fallback ? `this.onerror=null;this.src='${photo.fallback}'` : undefined;
+const staysHref = hasStayCoords(l.lat, l.lng) ? stay22AllezUrl({ lat: l.lat, lng: l.lng, campaign: STAY22_CAMPAIGN.stateHub }) : null;
 ---
 <li
   class="sc"
@@ -56,6 +58,7 @@ const onerror = photo.fallback ? `this.onerror=null;this.src='${photo.fallback}'
       {l.os?.site && <><a href={l.os.site} rel="nofollow noopener ugc" target="_blank">Visit website</a><span class="sep">·</span></>}
       {l.os?.photosCount > 0 && l.os.locationLink && <><a href={l.os.locationLink} rel="nofollow noopener" target="_blank">Photos ({fmtNum(l.os.photosCount)})</a><span class="sep">·</span></>}
       <a href={directionsUrl(l)} rel="nofollow noopener" target="_blank">Directions</a>
+      {staysHref && <><span class="sep">·</span><a href={staysHref} rel="sponsored nofollow noopener" target="_blank">Stays nearby</a></>}
     </p>
     <p class:list={['sc-hours', { open: hours }]}>{hours || 'Hours not listed. Confirm before you go.'}</p>
     <p class="sc-perfect">{perfectFor(l, feats)}</p>
