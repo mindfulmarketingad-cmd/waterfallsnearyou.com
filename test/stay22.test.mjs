@@ -88,11 +88,16 @@ test('Stay22 is wired into listing pages, nearme cards and state hubs without SE
   assert.match(stay, /rel="sponsored nofollow noopener"/);
   assert.match(stay, /loading="lazy"/);
   assert.match(stay, /data-stay-src/);
+  assert.match(stay, /id="where-to-stay"/);
+  assert.match(stay, /scroll-margin-top/);
+  assert.match(stay, /location\.hash === '#where-to-stay'/);
   assert.match(nearme, /Stays nearby/);
   assert.match(nearme, /campaign=nearme_card/);
   assert.match(nearme, /sponsored nofollow noopener/);
-  assert.match(stateCard, /Stays nearby/);
-  assert.match(stateCard, /STAY22_CAMPAIGN\.stateHub/);
+  assert.match(stateCard, /Places to stay near \{l\.name\}/);
+  assert.match(stateCard, /#where-to-stay/);
+  assert.equal(stateCard.includes('stay22.com'), false);
+  assert.equal(stateCard.includes('sponsored'), false);
   const vercel = readFileSync('vercel.json', 'utf8');
   assert.match(vercel, /stay22\.com/);
   const disclaimer = readFileSync('src/pages/disclaimer.astro', 'utf8');
