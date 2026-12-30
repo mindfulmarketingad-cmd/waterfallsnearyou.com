@@ -1,6 +1,6 @@
 ---
-title: "Largest Waterfalls in the United States, by State"
-description: "The tallest US waterfalls by a sourced height, the largest by volume, and a state-by-state list that leaves unsourced heights blank."
+title: "Highest Waterfall in the US: Tallest and Largest Falls by State"
+description: "The highest waterfall in the US by sourced height, the largest by volume, and every state's tallest falls, with unsourced heights left blank."
 pubDate: 2026-10-02
 updatedDate: 2026-11-19
 category: "Data"

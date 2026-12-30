@@ -61,7 +61,7 @@ const schema = [
     </figure>
     <Byline published={post.date} updated={post.date} minutes={post.minutes} />
 
-    <p class="hub-back">Part of our national guide: <a href={HUB_URL}>Largest Waterfalls in the United States, by State</a>{post.stateUrl && <> · <a href={post.stateUrl}>All waterfalls in {post.name}</a></>}</p>
+    <p class="hub-back">Part of our national guide: <a href={HUB_URL}>Highest Waterfall in the US: Tallest and Largest Falls by State</a>{post.stateUrl && <> · <a href={post.stateUrl}>All waterfalls in {post.name}</a></>}</p>
 
     <div class="prose">
       {post.intro.map((p) => <p set:html={p} />)}
@@ -115,7 +115,7 @@ const schema = [
       )}
 
       <h2 id="more">More largest-waterfall guides</h2>
-      <p>Back to the hub: <a href={HUB_URL}>Largest Waterfalls in the United States, by State</a>. Neighboring states: {post.neighbors.map((n, i) => <>{i ? ', ' : ''}<a href={n.url}>Largest Waterfalls in {n.name} 2026</a></>)}.</p>
+      <p>Back to the hub: <a href={HUB_URL}>Highest Waterfall in the US: Tallest and Largest Falls by State</a>. Neighboring states: {post.neighbors.map((n, i) => <>{i ? ', ' : ''}<a href={n.url}>Largest Waterfalls in {n.name} 2026</a></>)}.</p>
     </div>
   </article>
 </Base>
