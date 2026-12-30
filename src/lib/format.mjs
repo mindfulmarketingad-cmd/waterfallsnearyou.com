@@ -1,5 +1,6 @@
 import { hoursSummary } from './core.mjs';
 import { listingPhoto } from './photos.mjs';
+import { googleDirectionsUrl, appleDirectionsUrl } from './directions.mjs';
 
 export const fmtMiles = (m) => (m < 0.1 ? 'under 0.1 mi' : m < 10 ? `${m.toFixed(1)} mi` : `${Math.round(m)} mi`);
 export const fmtNum = (n) => Number(n).toLocaleString('en-US');
@@ -8,8 +9,8 @@ export const stars = (r) => {
   return '★★★★★'.slice(0, full) + '☆☆☆☆☆'.slice(0, 5 - full);
 };
 export const gnisUrl = (id) => `https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/${id}`;
-export const directionsUrl = (l) => `https://www.google.com/maps/dir/?api=1&destination=${l.lat},${l.lng}`;
-export const appleMapsUrl = (l) => `https://maps.apple.com/?daddr=${l.lat},${l.lng}&q=${encodeURIComponent(l.name)}`;
+export const directionsUrl = (l) => googleDirectionsUrl(l);
+export const appleMapsUrl = (l) => appleDirectionsUrl(l);
 export const osmUrl = (l) => `https://www.openstreetmap.org/?mlat=${l.lat}&mlon=${l.lng}#map=15/${l.lat}/${l.lng}`;
 export const osmEmbed = (l, d = 0.02) =>
   `https://www.openstreetmap.org/export/embed.html?bbox=${(l.lng - d * 1.6).toFixed(5)}%2C${(l.lat - d).toFixed(5)}%2C${(l.lng + d * 1.6).toFixed(5)}%2C${(l.lat + d).toFixed(5)}&layer=mapnik&marker=${l.lat}%2C${l.lng}`;

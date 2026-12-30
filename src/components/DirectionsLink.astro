@@ -1,0 +1,31 @@
+---
+// Universal Google Maps directions href, plus data attributes the shared script
+// uses to open Apple Maps on iPhone and iPad. Desktop keeps target=_blank.
+import { directionsUrl } from '../lib/format.mjs';
+import { listingAddress } from '../lib/directions.mjs';
+import { hasListingCoords } from '../lib/listing-map.mjs';
+
+interface Props {
+  listing: any;
+  class?: string;
+}
+const { listing: l, class: className } = Astro.props;
+const href = directionsUrl(l);
+const coords = hasListingCoords(l?.lat, l?.lng);
+const address = listingAddress(l);
+---
+{href && (
+  <a
+    class={className}
+    href={href}
+    rel="nofollow noopener"
+    target="_blank"
+    data-directions
+    data-lat={coords ? String(l.lat) : undefined}
+    data-lng={coords ? String(l.lng) : undefined}
+    data-address={address || undefined}
+    data-name={l.name}
+  >
+    <slot />
+  </a>
+)}
