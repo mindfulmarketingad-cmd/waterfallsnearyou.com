@@ -1,7 +1,8 @@
 ---
 // Compact numbered entry for blog list posts, with an expandable full write-up.
 import { listingPhoto, sized } from '../lib/photos.mjs';
-import { stars, fmtNum, addressText, directionsUrl, countyUrl, ratingsUrl, mapUrl, displayName } from '../lib/format.mjs';
+import { stars, fmtNum, addressText, countyUrl, ratingsUrl, mapUrl, displayName } from '../lib/format.mjs';
+import DirectionsLink from './DirectionsLink.astro';
 import { features, FEATURES } from '../lib/cards.mjs';
 import { heightOf, fmtHeight } from '../lib/heights.mjs';
 import { cityHref, listingHref, publishedListing } from '../lib/publish.mjs';
@@ -48,7 +49,7 @@ const more = lead ? why : why.slice(1);
       )}
       <p class="pc-actions">
         <a class="btn btn-green" href={href}>{own ? 'View details' : 'On the state list'}</a>
-        <a class="btn btn-outline" href={directionsUrl(l)} rel="nofollow noopener" target="_blank">Directions</a>
+        <DirectionsLink listing={l} class="btn btn-outline">Directions</DirectionsLink>
       </p>
     </div>
   </div>

@@ -12,7 +12,7 @@ import { point } from '../../../lib/maps.mjs';
 import { listingPhoto, nearbyPhotos } from '../../../lib/photos.mjs';
 import { loadData, hoursSummary } from '../../../lib/core.mjs';
 import {
-  fmtMiles, fmtNum, stars, gnisUrl, directionsUrl, appleMapsUrl, osmUrl, topoUrl,
+  fmtMiles, fmtNum, stars, gnisUrl, appleMapsUrl, osmUrl, topoUrl,
   listingImageAlt, addressText, longSummary, nearText, listJoin,
 } from '../../../lib/format.mjs';
 import { SITE } from '../../../config.mjs';
@@ -26,6 +26,7 @@ import { hasListingCoords, listingMapLabel, googleMapsEmbedUrl } from '../../../
 import FishNearby from '../../../components/FishNearby.astro';
 import MapBookListingCta from '../../../components/MapBookListingCta.astro';
 import StayNearby from '../../../components/StayNearby.astro';
+import DirectionsLink from '../../../components/DirectionsLink.astro';
 
 export function getStaticPaths() {
   return loadData().listings.filter(publishedListing).map((l) => ({
@@ -141,7 +142,7 @@ const maxScore = os?.reviewsPerScore ? Math.max(...Object.values(os.reviewsPerSc
           <p class="rating unrated" title="No visitor ratings have been collected for this waterfall yet"><span class="stars empty" aria-hidden="true">☆☆☆☆☆</span><span class="count">Not yet rated</span></p>
         )}
         <div class="li-actions">
-          {hasMap && <a class="btn btn-green" href={directionsUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="route" />Get directions</a>}
+          {hasMap && <DirectionsLink listing={l} class="btn btn-green"><Icon name="route" />Get directions</DirectionsLink>}
           <MapBookListingCta stateSlug={l.stateSlug} />
           {hasMap && <a class="btn btn-outline" href="#map"><Icon name="map" />View map</a>}
           <a class="btn btn-outline" href="#weather"><Icon name="clock" />Weather</a>
@@ -231,7 +232,7 @@ const maxScore = os?.reviewsPerScore ? Math.max(...Object.values(os.reviewsPerSc
             <p class="small muted">Trail lines come from OpenStreetMap, a community-edited map, and may be incomplete or include unofficial paths. Check the land manager's current trail map and conditions before you go.</p>
           </div>
           <div class="li-actions" style="margin-top:14px">
-            <a class="btn btn-outline" href={directionsUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="route" />Get directions</a>
+            <DirectionsLink listing={l} class="btn btn-outline"><Icon name="route" />Get directions</DirectionsLink>
             <a class="btn btn-outline" href={appleMapsUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="pin" />Apple Maps</a>
             {os?.locationLink && <a class="btn btn-outline" href={os.locationLink} rel="nofollow noopener" target="_blank"><Icon name="pin" />Google Maps listing</a>}
             <a class="btn btn-outline" href={osmUrl(l)} rel="nofollow noopener" target="_blank"><Icon name="map" />OpenStreetMap</a>

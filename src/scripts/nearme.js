@@ -126,8 +126,12 @@ function card({ row, d }) {
   const dir = document.createElement('a');
   dir.className = 'btn btn-green';
   dir.href = `https://www.google.com/maps/dir/?api=1&destination=${row[4]},${row[5]}`;
-  dir.rel = 'noopener';
+  dir.rel = 'nofollow noopener';
   dir.target = '_blank';
+  dir.dataset.directions = '';
+  dir.dataset.lat = String(row[4]);
+  dir.dataset.lng = String(row[5]);
+  dir.dataset.name = row[0];
   dir.textContent = 'Directions';
   actions.append(detail, dir);
   const lat = Number(row[4]);

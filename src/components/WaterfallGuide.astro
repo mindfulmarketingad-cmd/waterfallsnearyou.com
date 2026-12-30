@@ -9,7 +9,8 @@ import Conditions from './Conditions.astro';
 import ListingCard from './ListingCard.astro';
 import { getGuides, GUIDES_PUBLISHED, mi } from '../lib/guides.mjs';
 import { listingPhoto } from '../lib/photos.mjs';
-import { stars, fmtNum, fmtMiles, listJoin, nearText, addressText, directionsUrl, appleMapsUrl, countyUrl, ratingsUrl, mapUrl, displayName } from '../lib/format.mjs';
+import { stars, fmtNum, fmtMiles, listJoin, nearText, addressText, appleMapsUrl, countyUrl, ratingsUrl, mapUrl, displayName } from '../lib/format.mjs';
+import DirectionsLink from './DirectionsLink.astro';
 import { listsForState, getCapitalLists } from '../lib/bestof.mjs';
 import { SITE } from '../config.mjs';
 
@@ -81,7 +82,7 @@ const schema = [
         {os?.fullAddress?.includes(',') ? ` Google lists the address as ${os.fullAddress}.` : ` Navigate to the coordinates ${l.lat.toFixed(5)}, ${l.lng.toFixed(5)}, which mark the waterfall itself; the trailhead or parking area may be some distance away.`}
         {diff && ` ${diff.note}`}
       </p>
-      <p>Open directions in <a href={directionsUrl(l)} rel="nofollow noopener" target="_blank">Google Maps</a> or <a href={appleMapsUrl(l)} rel="nofollow noopener" target="_blank">Apple Maps</a>, or view the <a href={mapUrl(l)}>map on the {l.name} listing</a>. Navigation apps sometimes route onto seasonal forest roads, so check road status if you are heading into the mountains.</p>
+      <p>Open directions in <DirectionsLink listing={l}>Google Maps</DirectionsLink> or <a href={appleMapsUrl(l)} rel="nofollow noopener" target="_blank">Apple Maps</a>, or view the <a href={mapUrl(l)}>map on the {l.name} listing</a>. Navigation apps sometimes route onto seasonal forest roads, so check road status if you are heading into the mountains.</p>
       {content?.planning && <p>{content.planning}</p>}
 
       <h2 id="bring">What to bring</h2>

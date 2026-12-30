@@ -113,6 +113,9 @@ const showAds = isProd && isIndexable(path) && path !== '/sitemap';
     {showAds && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous"></script>}
   </head>
   <body>
+    <script>
+      import '../scripts/directions.js';
+    </script>
     <a class="skip" href="#main">Skip to content</a>
     <PromoBanner />
     <Header />

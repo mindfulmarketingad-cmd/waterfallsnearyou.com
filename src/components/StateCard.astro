@@ -2,7 +2,8 @@
 // Compact numbered listing card used on state pages. Data attributes drive the client-side
 // search, filters, sorting, distance and map view.
 import { listingPhoto, sized } from '../lib/photos.mjs';
-import { stars, fmtNum, addressText, hoursSummary, directionsUrl, countyUrl, ratingsUrl, mapUrl } from '../lib/format.mjs';
+import { stars, fmtNum, addressText, hoursSummary, countyUrl, ratingsUrl, mapUrl } from '../lib/format.mjs';
+import DirectionsLink from './DirectionsLink.astro';
 import { features, perfectFor, cardSummary, FEATURES } from '../lib/cards.mjs';
 import { heightOf, fmtHeight } from '../lib/heights.mjs';
 import { cityHref, listingHref, publishedListing } from '../lib/publish.mjs';
@@ -57,7 +58,7 @@ const staysHref = publishedListing(l) && hasStayCoords(l.lat, l.lng) ? `${listin
       {l.os?.phone && <><a href={`tel:${l.os.phone.replace(/[^\d+]/g, '')}`}>{l.os.phone}</a><span class="sep">·</span></>}
       {l.os?.site && <><a href={l.os.site} rel="nofollow noopener ugc" target="_blank">Visit website</a><span class="sep">·</span></>}
       {l.os?.photosCount > 0 && l.os.locationLink && <><a href={l.os.locationLink} rel="nofollow noopener" target="_blank">Photos ({fmtNum(l.os.photosCount)})</a><span class="sep">·</span></>}
-      <a href={directionsUrl(l)} rel="nofollow noopener" target="_blank">Directions</a>
+      <DirectionsLink listing={l}>Directions</DirectionsLink>
       {staysHref && <><span class="sep">·</span><a href={staysHref}>Places to stay near {l.name}</a></>}
     </p>
     <p class:list={['sc-hours', { open: hours }]}>{hours || 'Hours not listed. Confirm before you go.'}</p>

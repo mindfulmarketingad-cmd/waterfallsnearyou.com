@@ -353,7 +353,7 @@ test('the state page offers the book beside the map, and the thank-you page is n
   assert.match(offer, /index with heights, hikes and GPS/);
   assert.match(offer, /previewPublicPath/);
   const listing = readFileSync('src/pages/[state]/[city]/[listing].astro', 'utf8');
-  const directionsAt = listing.indexOf('>Get directions</a>');
+  const directionsAt = listing.indexOf('>Get directions</DirectionsLink>');
   const ctaAt = listing.indexOf('<MapBookListingCta');
   const mapHeading = listing.indexOf('id="map"');
   assert.ok(directionsAt > 0 && ctaAt > directionsAt && ctaAt < mapHeading);
