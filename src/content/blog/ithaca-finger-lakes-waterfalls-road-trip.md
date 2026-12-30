@@ -116,6 +116,6 @@ Shale and wet stone in these gorges are slick even when they look dry. Stay on m
 
 ## Where to Go Next
 
-Browse every [waterfall in New York](/states/new-york) on the map, or compare this loop with our [Columbia River Gorge waterfalls road trip](/blog/columbia-river-gorge-waterfalls-road-trip) if you are collecting multi-fall driving days. If you are coming from a big East Coast city, start with [waterfalls near New York City](/waterfalls-near/new-york-city) and work your way upstate.
+Browse every [waterfall in New York](/states/new-york) on the map, or compare this loop with our [Columbia River Gorge waterfalls road trip](/blog/columbia-river-gorge-waterfalls-road-trip) if you are collecting multi-fall driving days. If you are coming from a big East Coast city, start with [waterfalls near New York City](/waterfalls-near/new-york-city) and work your way upstate. For an overnight base, see [where to stay near waterfalls](/blog/where-to-stay-near-waterfalls).
 
 Official sources to recheck before you drive: [Taughannock Falls State Park](https://parks.ny.gov/visit/state-parks/taughannock-falls-state-park), [Robert H. Treman State Park](https://parks.ny.gov/visit/state-parks/robert-h-treman-state-park) and [Watkins Glen State Park](https://parks.ny.gov/visit/state-parks/watkins-glen-state-park).

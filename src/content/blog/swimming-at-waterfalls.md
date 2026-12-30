@@ -121,7 +121,7 @@ You can enjoy the water at waterfalls without exposing yourself to the worst haz
 - **Soak your feet** on a stable, dry rock at the pool's edge.
 - **Choose designated swimming areas**, especially at state and local parks that manage sites specifically for swimming.
 - **Visit lakes or developed swim beaches** on hot days, and save waterfalls for viewing and photography.
-- **Wear water shoes** with good grip if you plan to wade, and avoid walking on algae-covered rock.
+- **Wear water shoes** with good grip if you plan to wade, and avoid walking on algae-covered rock. Our guide to the [best water shoes for waterfall hikes](/blog/best-water-shoes-for-waterfall-hikes) covers closed toes, drainage and fit.
 - **Bring a life jacket** for children or weaker swimmers, even for wading.
 - **Time your trip.** Late summer often brings lower, gentler flows, though it can also bring afternoon thunderstorms in many regions.
 

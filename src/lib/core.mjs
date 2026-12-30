@@ -336,5 +336,5 @@ export { DAY_ORDER };
 export const imageFor = (url) => `/images/gen${url === '/' ? '/home' : url}.webp`;
 
 export function staticPagePaths() {
-  return ['/', '/states', '/national-parks', '/blog', '/fish-species', '/search', '/about', '/contact', '/disclaimer', '/privacy', '/terms', '/sitemap', '/maps', '/maps/thank-you'];
+  return ['/', '/states', '/national-parks', '/blog', '/fish-species', '/search', '/about', '/contact', '/disclaimer', '/affiliate-disclosure', '/privacy', '/terms', '/sitemap', '/maps', '/maps/thank-you'];
 }

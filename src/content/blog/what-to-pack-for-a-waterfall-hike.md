@@ -43,11 +43,11 @@ More waterfall trips go wrong because of footwear than any other gear decision. 
 - **Good fit and support,** especially on steep descents into gorges.
 - **Waterproof or quick-drying construction.** Waterproof boots keep feet dry through mud and shallow puddles; breathable, non-waterproof shoes dry faster after a crossing. Both approaches work; choose based on season and terrain.
 
-No sole grips reliably on algae-covered rock near the falls, so good shoes are not a license to climb on wet ledges. Our [waterfall safety tips](/blog/waterfall-safety-tips) explain why those surfaces are so treacherous.
+No sole grips reliably on algae-covered rock near the falls, so good shoes are not a license to climb on wet ledges. Our [waterfall safety tips](/blog/waterfall-safety-tips) explain why those surfaces are so treacherous. For a longer buying guide, see [best waterproof hiking shoes for waterfall hikes](/blog/best-waterproof-hiking-shoes-for-waterfall-hikes).
 
 ### Optional footwear
 
-- **Water shoes** with closed toes are useful if you plan to wade where it is calm and permitted. They protect against sharp rocks and broken glass.
+- **Water shoes** with closed toes are useful if you plan to wade where it is calm and permitted. They protect against sharp rocks and broken glass. See [best water shoes for waterfall hikes](/blog/best-water-shoes-for-waterfall-hikes).
 - **Gaiters** keep mud and water out of your boots on wet trails.
 - **Traction devices** such as microspikes slip over boots and make icy trails far safer in winter.
 

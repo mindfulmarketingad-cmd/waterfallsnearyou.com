@@ -39,3 +39,6 @@ date | slug | primary keyword | GSC basis
 2026-11-06 | waterfall-density-by-state | waterfall density by state | Friday data study #1 (per 1,000 sq mi and per resident)
 2026-11-10 | blue-ridge-parkway-waterfalls | blue ridge parkway waterfalls | no GSC data (content-gap list: waterfall road trips; NPS/USFS sources)
 2026-11-11 | shenandoah-national-park-waterfalls | shenandoah national park waterfalls | no GSC data (content-gap list: national park guides; NPS sources)
+2026-12-30 | best-waterproof-hiking-shoes-for-waterfall-hikes | best waterproof hiking shoes for waterfall hikes | no GSC gear queries; affiliate gap vs packing list
+2026-12-30 | best-water-shoes-for-waterfall-hikes | best water shoes for waterfall hikes | no GSC gear queries; affiliate gap vs swimming and packing posts
+2026-12-30 | where-to-stay-near-waterfalls | where to stay near waterfalls | GSC "how to stay waterfall" 3 impressions, pos 9.3; Stay22 lodging intent
