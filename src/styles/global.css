@@ -200,6 +200,15 @@ p { margin: 0 0 1em; }
 .prose figure { margin: 1.4em 0 1.6em; }
 .prose figure img { width: 100%; height: auto; border-radius: 12px; display: block; background: var(--mist); }
 .prose figcaption { font-size: 0.85rem; color: var(--slate); margin-top: 8px; }
+.aff-disclosure { background: var(--mist); border: 1px solid var(--line, #d9e2dd); border-radius: 12px; padding: 12px 16px; font-size: 0.92rem; color: var(--slate); margin: 0 0 1.2em; }
+.prose .aff-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 1.2em 0 1.6em; }
+.prose .aff-card { background: #fff; border: 1px solid var(--line, #d9e2dd); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+.prose .aff-card h3 { margin: 0; font-size: 1.05rem; }
+.prose .aff-card p { margin: 0; font-size: 0.93rem; color: var(--slate); flex: 1; }
+.prose .aff-card .btn { align-self: flex-start; margin-top: 4px; }
+.prose .stay-links { list-style: none; padding-left: 0; display: grid; gap: 10px; }
+.prose .stay-links li { border: 1px solid var(--line, #d9e2dd); border-radius: 12px; padding: 12px 14px; background: #fff; }
+@media (max-width: 640px) { .prose .aff-grid { grid-template-columns: minmax(0, 1fr); } }
 .map-frame { width: 100%; aspect-ratio: 16 / 10; border: 0; border-radius: var(--radius); background: var(--mist); }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
 .gallery img { border-radius: 10px; aspect-ratio: 4 / 3; object-fit: cover; width: 100%; background: var(--mist); }

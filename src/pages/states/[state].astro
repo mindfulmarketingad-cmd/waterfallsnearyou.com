@@ -40,7 +40,7 @@ const capitalPost = getCapitalLists().find((p) => p.state === state);
 const guides = [...(capitalPost ? [capitalPost] : []), ...lists];
 const aboutState = postsLinkingTo(state.url);
 const pillar = getPosts().find((p) => p.slug === 'largest-waterfalls-in-the-us-by-state');
-const generalGuides = getPosts().filter((p) => !aboutState.includes(p)).filter((p) => ['best-time-to-visit-waterfalls', 'waterfall-safety-tips', 'what-to-pack-for-a-waterfall-hike', 'waterfall-hikes-with-kids', 'swimming-at-waterfalls', 'waterfall-photography-tips'].includes(p.slug));
+const generalGuides = getPosts().filter((p) => !aboutState.includes(p)).filter((p) => ['best-time-to-visit-waterfalls', 'waterfall-safety-tips', 'what-to-pack-for-a-waterfall-hike', 'waterfall-hikes-with-kids', 'swimming-at-waterfalls', 'waterfall-photography-tips', 'best-waterproof-hiking-shoes-for-waterfall-hikes', 'best-water-shoes-for-waterfall-hikes', 'where-to-stay-near-waterfalls'].includes(p.slug));
 const ordinal = (n) => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 const n = ins.count;
 const gnisN = state.listings.filter((l) => l.source === 'gnis').length;

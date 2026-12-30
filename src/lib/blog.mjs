@@ -28,7 +28,9 @@ export function getPosts() {
       renderer.link = function ({ href, title, tokens }) {
         const text = this.parser.parseInline(tokens);
         const external = /^https?:\/\//.test(href);
-        return `<a href="${href}"${title ? ` title="${title}"` : ''}${external ? ' rel="noopener" target="_blank"' : ''}>${text}</a>`;
+        const affiliate = /(?:^https?:\/\/(?:www\.)?(?:amazon\.com|amzn\.to|stay22\.com)\b)/i.test(href);
+        const rel = affiliate ? 'sponsored nofollow noopener' : 'noopener';
+        return `<a href="${href}"${title ? ` title="${title}"` : ''}${external ? ` rel="${rel}" target="_blank"` : ''}>${text}</a>`;
       };
       const html = marked.parse(body, { renderer, gfm: true });
       const words = Number.isFinite(Number(data.wordCount)) ? Number(data.wordCount) : body.split(/\s+/).filter(Boolean).length;
@@ -43,6 +45,7 @@ export function getPosts() {
         category: data.category,
         imageAlt: data.imageAlt,
         featuredWaterfall: data.featuredWaterfall || null,
+        affiliate: Boolean(data.affiliate),
         faqs: data.faqs || [],
         date,
         updated: data.updatedDate ? new Date(data.updatedDate) : date,
